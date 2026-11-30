@@ -9,7 +9,7 @@
 
 ![Claude Code Skill](https://img.shields.io/badge/Claude_Code-Skill-D97757?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge)
-![Input](https://img.shields.io/badge/Input-فارسی_%7C_English-2ea44f?style=for-the-badge)
+![Input](https://img.shields.io/badge/Input-Persian_%7C_English-2ea44f?style=for-the-badge)
 ![Output](https://img.shields.io/badge/Scenes-English-8957e5?style=for-the-badge)
 
 **Nano Banana · VEO · Runway · Kling · Luma · Blender · Physical crew**
@@ -29,7 +29,7 @@ A professional **Claude Code skill** that turns Persian (or English) historical 
 | 📜 | **Fidelity first** | Segmentation preserves every name, date and event. No plot invention, no anachronism. |
 | 🏛️ | **Visual reconstruction** | Period‑accurate environment, architecture, props, light, texture and camera — inside the established era only. |
 | 👤 | **Character‑reference workflow** | No costume or face description for named characters (you supply image references); focus on posture, action, micro‑expression. |
-| ✅ | **Proven in production** | Flagship example: the **Sasanian opening** (scenes 1–9, user‑approved 2026‑11‑29) with real Nano Banana stills and a validated `timeline.json`. |
+| ✅ | **Proven in production** | Flagship example: the **Sasanian opening** (scenes 1–9, user‑approved 2026‑11‑29) with per‑scene Nano Banana prompts, a shot list and a validated `timeline.json`. *(Generated stills are not included in this repo.)* |
 
 ---
 
@@ -95,7 +95,7 @@ Muse reads `SKILL.md` → loads only the referenced modules → returns the numb
 
 ### 3 · Add references
 
-Drop sheets into `uploads/` (or tell Muse their paths) and declare them once:
+The `uploads/` folder ships empty (only a README) — drop your own sheets into it, or tell Muse their paths, and declare them once:
 
 | File | Role in prompts |
 |---|---|
@@ -104,7 +104,8 @@ Drop sheets into `uploads/` (or tell Muse their paths) and declare them once:
 | `uploads/کاخ اردشیر بابکان محل شاه.jpg` | 🏛️ Palace of Ardashir — royal hall |
 | `uploads/سرباز ساسانی.jpg` | Sasanian equipment |
 | `uploads/ساسانیان.png` | Sasanian flag (as physical fabric) |
-| `uploads/image-1.png` … `image-12.png` | Cinematic style — composition only |
+| `uploads/image-1.png` … `image-11.png` | Cinematic style — composition only |
+| `uploads/image-12.png` | Surena death‑scene base (separate from the style refs) |
 
 > The skill enforces **reference roles**: composition / light / proximity references never leak into costume, symbols or geography of another era.
 > Surena / Orodes / Artabanus sheets exist separately — do not substitute style‑reference faces.
@@ -265,7 +266,7 @@ Before/after vertical reframe of a 2.39:1 open‑movie scene: captions hold, OTS
 python scripts/cdcheck.py selftest      # package integrity
 python scripts/cdcheck.py lint          # style lint
 python scripts/cdcheck.py timeline examples/sasanian_opening/timeline.json
-python scripts/cdcheck.py timeline examples/tears_of_steel/timeline.json
+python scripts/cdcheck.py timeline examples/tears_of_steel/timeline.json   # 0 errors, 1 DOF-budget warning
 ```
 
 ---
@@ -285,7 +286,7 @@ python scripts/cdcheck.py timeline examples/tears_of_steel/timeline.json
 
 - Engine, structure, adapters and 18 principles derive from **[cinematography-director](https://github.com/jayaprakash-pixel/cinematography-director)** by [Jayaprakash](https://github.com/jayaprakash-pixel) — Apache‑2.0. Upstream revision pinned in `docs/workspace-maintenance.json` (`0005e0ad8`). Upstream `.git`/`docs` demo media were replaced by provenance notes; scripts, templates, examples and the [Tears of Steel](https://mango.blender.org) demo remain with credit (Blender Foundation, CC BY 3.0).
 - **Historical task spec, approved lessons, reference doctrine and section notes** are the user's production knowledge (`prompts/historical-documentary/`), preserved verbatim and listed as provenance.
-- Flagship still `visual-tests/scene-08-ardashir-own-cavalry.png` is the user's strongest approved commander/cavalry anchor — retained as example reference, not a historical claim.
+- The approved scene‑08 still (Ardashir with his own cavalry) was the user's strongest commander/cavalry anchor; the image file itself is **not** included in this repo — only its prompt (`examples/sasanian_opening/nano_prompts/scene_08.txt`).
 - **No chat history, credentials or running environment** are included.
 
 ## 📄 License
