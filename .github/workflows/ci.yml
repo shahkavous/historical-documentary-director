@@ -1,0 +1,30 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: cdcheck selftest
+        run: python scripts/cdcheck.py selftest
+      - name: cdcheck lint
+        run: python scripts/cdcheck.py lint .
+      - name: cdcheck timelines
+        run: |
+          python scripts/cdcheck.py timeline examples/sasanian_opening/timeline.json
+          python scripts/cdcheck.py timeline examples/tears_of_steel/timeline.json
+          python scripts/cdcheck.py timeline examples_upstream/tears_of_steel/timeline.json
+          python scripts/cdcheck.py timeline examples_upstream/example_timeline.json
+      - name: skill frontmatter size
+        run: |
+          test $(wc -l < SKILL.md) -lt 500 || (echo "SKILL.md >= 500 lines" && exit 1)
+          echo "SKILL.md $(wc -l < SKILL.md) lines — ok"
