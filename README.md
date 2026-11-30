@@ -70,13 +70,20 @@ Every numbered item is exactly **two lines**:
 
 ### 1 · Install (Claude Code)
 
-```bash
-# from a Claude Code session
-/install https://github.com/<you>/historical-documentary-director
+Claude Code loads a skill from any folder that contains a `SKILL.md`. Clone this repo into your skills directory:
 
-# or copy this folder to:
-~/.claude/skills/historical-documentary-director/
+```bash
+# personal skill — available in every project
+git clone https://github.com/shahkavous/historical-documentary-director.git \
+  ~/.claude/skills/historical-documentary-director
+
+# or project-only skill — run inside your project folder
+git clone https://github.com/shahkavous/historical-documentary-director.git \
+  .claude/skills/historical-documentary-director
 ```
+
+Restart Claude Code (or open a new session) and the skill is picked up automatically from its `SKILL.md` triggers.
+To update later: `git -C ~/.claude/skills/historical-documentary-director pull`.
 
 ### 2 · Minimal call
 
