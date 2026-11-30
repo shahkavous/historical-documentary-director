@@ -1,270 +1,184 @@
-# Historical Documentary Director
+![Historical Documentary Director — cinematic repository banner](assets/repository-hero.svg)
 
 <p align="center">
-  <strong>Persian narration → cinematic shot lists → production-ready AI prompts</strong>
-  <br />
-  A history-first direction workflow for turning documentary narration into visually coherent, historically grounded scenes.
+  <strong>Turn historical narration into cinematic, historically grounded productions.</strong><br/>
+  Persian storytelling · English visual prompts · AI-assisted production
 </p>
 
 <p align="center">
-  <a href="https://github.com/shahkavous/historical-documentary-director"><img alt="Repository" src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github" /></a>
-  <a href="LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" /></a>
-  <img alt="Primary language" src="https://img.shields.io/badge/Language-Persian%20%2B%20English-7c3aed" />
-  <img alt="Workflow" src="https://img.shields.io/badge/Workflow-Documentary%20Production-c08a45" />
+  <a href="https://github.com/shahkavous/historical-documentary-director"><img src="https://img.shields.io/badge/GitHub-Repository-20232a?style=for-the-badge&logo=github" alt="GitHub repository"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-b68a52?style=for-the-badge" alt="Apache 2.0 license"/></a>
+  <img src="https://img.shields.io/badge/Focus-Historical%20Documentary-34495e?style=for-the-badge" alt="Historical documentary"/>
+  <img src="https://img.shields.io/badge/Prompts-English-536878?style=for-the-badge" alt="English prompts"/>
 </p>
 
-<p align="center"><em>Story before spectacle — every frame has a reason.</em></p>
+<p align="center"><em>History before spectacle. Every frame has a reason.</em></p>
 
 ---
 
-## At a glance
+## What this project does
 
-| Input | Direction process | Deliverables |
-|---|---|---|
-| Persian or English historical narration | Historical analysis · scene segmentation · visual direction · cinematography · continuity | Numbered shot list · English scene prompts · production blueprint · `timeline.json` |
+Historical Documentary Director is a modular direction system for transforming Persian or English historical narration into a coherent visual production plan. It combines historical analysis, scene segmentation, cinematography, reference management, and tool-specific prompt adaptation.
 
-**Designed for:** documentary creators, historical storytellers, and AI-assisted production workflows using **Nano Banana, Veo, Runway, Kling, Luma, Blender**, and conventional camera crews.
+<table>
+<tr>
+<td width="33%" align="center">
+<h3>01 · Understand</h3>
+Historical context, chronology, source boundaries and narrative intent
+</td>
+<td width="33%" align="center">
+<h3>02 · Direct</h3>
+Scene design, camera language, lighting, composition and continuity
+</td>
+<td width="33%" align="center">
+<h3>03 · Produce</h3>
+Shot lists, English prompts, production notes and structured timelines
+</td>
+</tr>
+</table>
 
-### Core principles
-
-- **Historical fidelity first.** Preserve names, dates, events, and causal relationships. Never invent story events or introduce anachronisms.
-- **Every shot has a purpose.** Camera, lens, lighting, composition, and movement must serve the story.
-- **Reference-led consistency.** Character sheets define identity; environment sheets define place; equipment references define objects.
-- **Production-aware output.** Prompts and instructions are adapted to the capabilities of the intended tool.
-- **Validated timelines.** Structured timelines can be checked with the included Python validator.
-
----
-
-## How it works
+## Production pipeline
 
 ```mermaid
-flowchart TD
-    A["Historical narration"] --> B["Segment into visual beats"]
-    B --> C["Preserve facts, names and chronology"]
-    C --> D["Choose visual strategy and references"]
-    D --> E["Direct camera, light, composition and action"]
-    E --> F["Adapt for the production tool"]
-    F --> G["Shot list + AI prompts + timeline.json"]
-    G --> H["Validate with cdcheck.py"]
+flowchart LR
+    A["Narration"] --> B["Historical analysis"]
+    B --> C["Scene segmentation"]
+    C --> D["Visual direction"]
+    D --> E["Cinematography"]
+    E --> F["Tool-specific prompts"]
+    F --> G["Shot list + timeline"]
 ```
 
-Each numbered item follows a compact output contract:
+**Core deliverables**
+- Numbered `Sentence / Scene` shot list
+- English scene prompts for visual-generation tools
+- Character, environment and prop reference guidance
+- Camera, lens, lighting, composition and movement direction
+- Structured `timeline.json` with a Python validation script
 
-```text
-[N] | Sentence: <same language as the narration, 3–15 words>
-- Scene: (Camera Angle) [Civilization | Year | Subject | Location] <English scene description>
-```
+## Featured work · Sasanian opening
 
-The narration line stays in its original language. The scene description is written in English for production tools.
+The repository includes a production example built around the rise of Ardashir and the early Sasanian period.
 
----
+| Explore | What you'll find |
+|---|---|
+| [Production brief](examples/sasanian_opening/brief.md) | Creative intent, scope and constraints |
+| [Shot list](examples/sasanian_opening/shot_list.md) | Numbered scenes and visual direction |
+| [Nano Banana prompts](examples/sasanian_opening/nano_prompts/) | Scene-by-scene image prompts |
+| [Timeline](examples/sasanian_opening/timeline.json) | Structured sequence and timing data |
+| [Example guide](examples/sasanian_opening/README.md) | Overview of the production sample |
+
+> The example is intended to demonstrate the workflow and reference continuity. Historical claims should still be checked against the project's research and source notes.
 
 ## Quick start
-
-### 1. Install
-
-Clone the repository:
 
 ```bash
 git clone https://github.com/shahkavous/historical-documentary-director.git
 cd historical-documentary-director
 ```
 
-For Claude Code, install the skill from this repository or copy the folder to:
+For Claude Code, install the skill from this repository or copy the project folder to:
 
 ```text
 ~/.claude/skills/historical-documentary-director/
 ```
 
-### 2. Give it a narration
+Then provide a historical narration and ask the workflow to convert it into the project's `Sentence / Scene` format.
 
-Example:
+### Example input
 
-> این روایت را طبق `SYSTEM_PROMPT.md` به شات‌لیست تبدیل کن:
+> این روایت را طبق دستورالعمل پروژه به شات‌لیست تبدیل کن:
 >
 > در سال ۲۲۴ میلادی، اردشیر بابکان در نبرد هرمزدگان، اردوان چهارم را شکست داد.
 
-The skill reads `SKILL.md`, loads the relevant modules, and produces the numbered `Sentence / Scene` output.
+The narration remains in its original language; visual scene descriptions are written in English for production tools.
 
-### 3. Add visual references (optional)
+## Designed for multiple production methods
 
-Place reference sheets in `uploads/` or provide their paths. Declare each reference's role explicitly:
-
-| Reference | Intended role |
+| Production target | Adapter |
 |---|---|
-| Ardashir character sheet | Identity and pose |
-| Palace exterior / royal hall | Environment layout and continuity |
-| Sasanian soldier sheet | Equipment and military appearance |
-| Flag reference | Fabric and flag design |
-| Cinematic style references | Composition and lighting only |
+| AI image generation | [AI stills](adapters/ai_stills.md) |
+| AI video generation | [AI video](adapters/ai_video.md) |
+| Blender scenes and virtual cameras | [Blender](adapters/blender.md) |
+| 2D and motion graphics | [2D motion graphics](adapters/motion_graphics_2d.md) |
+| Physical camera crews | [Physical camera](adapters/physical_camera.md) |
+| Editing and post-production | [DaVinci Resolve](adapters/edit_resolve.md) |
 
-Reference roles must not bleed into one another. A style reference, for example, must not redefine historical costume, symbols, or geography.
+## Direction principles
 
----
-
-## Featured production: Sasanian opening
-
-<p align="center"><strong>Flagship example · Ardashir-era scenes · 3rd century CE</strong></p>
-
-The Sasanian opening is the project's main approved production example. It includes scenes **1, 2A/2B, and 3–9**, with real Nano Banana stills and a validated timeline.
-
-It demonstrates:
-
-- Reference continuity between the palace exterior and royal hall.
-- A deliberate two-prompt exception for one narration beat: Achaemenid remains and Sasanian grandeur.
-- Clear distinction between frontier and commander scenes.
-- A roadside composition using lateral foreground movement and a large city in the background.
-
-**Explore the example:**
-- [Production brief](examples/sasanian_opening/brief.md)
-- [Shot list](examples/sasanian_opening/shot_list.md)
-- [Example README](examples/sasanian_opening/README.md)
-- [Timeline](examples/sasanian_opening/timeline.json)
-- [Nano Banana prompts](examples/sasanian_opening/nano_prompts/)
-
----
-
-## The direction workflow
-
-The system follows eight stages. It loads only the modules needed for the current task.
-
-| Stage | Purpose | Main output |
-|---|---|---|
-| 01 · Understand | Identify era, intent, references, format, and target | Brief card |
-| 02 · Structure | Break narration into meaningful visual beats | Beat map |
-| 03 · Emotion | Identify dominant emotion and intensity | Emotional direction |
-| 04 · Visual strategy | Decide what the audience must see, infer, or not see | Visual plan and colour direction |
-| 05 · Shot decisions | Select framing, lens, composition, and action | Shot list |
-| 06 · Timing | Sequence shots and establish duration | `timeline.json` |
-| 07 · Validate | Audit continuity and timeline structure | Validation report |
-| 08 · Deliver | Adapt instructions to the target tool | Production-ready prompts |
-
-### Non-negotiable cinematography rules
-
-1. Every camera movement needs a motivation: reveal, follow, approach, withdraw, relate, orient, subjective perspective, or rhythm.
-2. A zoom is a change in looking; a dolly is movement into or through space.
-3. Shallow depth of field is a deliberate choice, not a default.
-4. Choose camera distance before choosing the lens.
-5. Keep physical-camera and virtual-camera instructions distinct.
-6. Check the target tool's capabilities instead of assuming it supports every instruction.
-7. Avoid repeating the same camera setup in consecutive scenes.
-8. If era, location, or identity is uncertain, ask rather than fabricate.
-
----
+- **Historical fidelity:** preserve chronology, identity, geography and causal relationships; do not invent events.
+- **Motivated cinematography:** every framing choice and camera movement must serve the scene.
+- **Reference discipline:** character, environment, equipment and style references have separate roles.
+- **Visual continuity:** maintain spatial, costume, prop and character consistency across shots.
+- **Production awareness:** adapt instructions to the actual capabilities of the target tool.
 
 ## Reference system
 
-| Reference type | Defines | Does not define |
+| Reference sheet | Controls | Must not override |
 |---|---|---|
-| Character sheet | Identity, posture, action | Unprovided historical costume details |
-| Environment sheet | Layout, proportions, openings, fixed furnishings | A different location or era |
-| Soldier / flag reference | Equipment or fabric design | Unverified historical certainty |
-| Style reference | Composition, lighting, proximity | Identity, costume, symbols, geography |
-
-Character and environment markers reset for each scene. They are production anchors, not graphics to render into the image.
+| Character | Identity, posture and action | Unprovided historical facts |
+| Environment | Architecture, layout and spatial continuity | The identity of another location |
+| Soldier / equipment | Visible equipment and design | Unverified historical certainty |
+| Style | Mood, lighting and composition | Costume, symbols or geography |
 
 <details>
-<summary><strong>Reference files and approved production notes</strong></summary>
+<summary><strong>Open the project direction documents</strong></summary>
 
-The following project notes contain the current approved direction and constraints:
-
-- [Authoritative system prompt](prompts/historical-documentary/SYSTEM_PROMPT.md)
+- [System prompt](prompts/historical-documentary/SYSTEM_PROMPT.md) — authoritative task specification
 - [Visual direction](prompts/historical-documentary/VISUAL_DIRECTION.md)
 - [Approved creative lessons](prompts/historical-documentary/APPROVED_CREATIVE_LESSONS.md)
 - [Sasanian section notes](prompts/historical-documentary/SASANIAN_SECTION_NOTES.md)
 - [Armenia section notes](prompts/historical-documentary/ARMENIA_SECTION_NOTES.md)
 
-**Important:** `SYSTEM_PROMPT.md` is the authoritative task specification and is intentionally preserved verbatim. Its output format takes precedence over optional report formats.
-
 </details>
-
----
-
-## Production adapters
-
-Choose the adapter for the tool or production method you are using.
-
-| Target | Guide | Use |
-|---|---|---|
-| **AI still images** | [`ai_stills.md`](adapters/ai_stills.md) | Reference-conditioned still generation |
-| **AI video** | [`ai_video.md`](adapters/ai_video.md) | Veo, Runway, Kling, and Luma camera/action prompts |
-| **Blender** | [`blender.md`](adapters/blender.md) | Virtual camera, focal length, depth of field, keyframes |
-| **2D / motion graphics** | [`motion_graphics_2d.md`](adapters/motion_graphics_2d.md) | 2D camera calls, scales, and easing |
-| **Physical camera crew** | [`physical_camera.md`](adapters/physical_camera.md) | Lens, rig, aperture, and lighting setup |
-| **DaVinci Resolve** | [`edit_resolve.md`](adapters/edit_resolve.md) | Cut list, J/L cuts, punch-ins, and speed ramps |
-
----
 
 ## Validation
 
-Run the checks from the repository root:
+Run from the repository root:
 
 ```bash
 python scripts/cdcheck.py selftest
 python scripts/cdcheck.py lint
 python scripts/cdcheck.py timeline examples/sasanian_opening/timeline.json
-python scripts/cdcheck.py timeline examples/tears_of_steel/timeline.json
 ```
 
-The timeline validator uses Python's standard library; no third-party package is required for these checks.
-
----
-
-## Project map
+## Repository map
 
 <details>
-<summary><strong>Show repository structure</strong></summary>
+<summary><strong>Show the module structure</strong></summary>
 
 ```text
 historical-documentary-director/
 ├── SKILL.md
-├── README.md
-├── LICENSE
-├── prompts/historical-documentary/
-│   ├── SYSTEM_PROMPT.md
-│   ├── VISUAL_DIRECTION.md
-│   ├── APPROVED_CREATIVE_LESSONS.md
-│   ├── SASANIAN_SECTION_NOTES.md
-│   └── ARMENIA_SECTION_NOTES.md
-├── core/                 # Historical fidelity, segmentation, visual storytelling
-├── modes/                # Historical documentary and format-specific modes
-├── workflows/            # Narration-to-shot-list and visual-audit workflows
-├── camera/               # Lens language, shots, angles, movement
+├── prompts/       # Historical direction and approved production notes
+├── core/          # Historical fidelity, analysis and segmentation
+├── modes/         # Documentary and format-specific modes
+├── workflows/     # Narration-to-shot-list workflows
+├── camera/        # Shots, angles, lenses and movement
 ├── composition/
 ├── lighting/
 ├── colour/
 ├── focus/
-├── direction/            # Blocking, continuity, sequencing, rhythm
-├── adapters/             # AI stills, AI video, Blender, crew, editing
-├── templates/            # Shot blueprint, reports, timeline schema
-├── references/           # Historical boundaries and research references
-├── examples/
-│   ├── sasanian_opening/ # Flagship approved production
-│   └── tears_of_steel/   # Upstream Blender demo
-├── scripts/
-│   └── cdcheck.py        # Timeline and package validator
-├── uploads/              # User-provided visual references
-└── docs/                 # Provenance and maintenance notes
+├── direction/     # Blocking, continuity and rhythm
+├── adapters/      # AI, Blender, camera crew and editing
+├── templates/     # Shot blueprint and timeline schema
+├── references/    # Research and historical boundaries
+├── examples/      # Sasanian opening and Tears of Steel
+├── scripts/       # Validation tools
+└── assets/        # Repository presentation artwork
 ```
 
 </details>
 
----
+## Attribution
 
-## Attribution & provenance
-
-- The engine structure, adapters, and cinematography principles derive from [cinematography-director](https://github.com/jayaprakash-pixel/cinematography-director) by [Jayaprakash](https://github.com/jayaprakash-pixel), under Apache-2.0. The upstream revision is recorded in `docs/workspace-maintenance.json`.
-- The historical task specification, approved creative lessons, reference doctrine, and section notes are the project owner's production knowledge, maintained under `prompts/historical-documentary/`.
-- The [Tears of Steel](https://mango.blender.org) example is credited to the Blender Foundation and distributed under CC BY 3.0.
+The engine structure, adapters and cinematography principles derive from [cinematography-director](https://github.com/jayaprakash-pixel/cinematography-director) by Jayaprakash, under Apache-2.0. The historical direction specification and approved production knowledge are maintained in this repository. The Tears of Steel example is credited to the Blender Foundation under CC BY 3.0.
 
 ## License
 
-This project is distributed under the [Apache License 2.0](LICENSE). Review the attribution and provenance notes above when reusing or redistributing material.
-
----
+[Apache License 2.0](LICENSE).
 
 <p align="center">
-  <strong>Built for historically grounded stories and cinematic images.</strong>
-  <br />
-  <sub>Persian narration by default · English scene prompts · history before spectacle</sub>
+  <strong>Built for historically grounded stories and cinematic images.</strong><br/>
+  <sub>Persian narration · English scene prompts · history before spectacle</sub>
 </p>
