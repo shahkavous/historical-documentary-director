@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">Historical Documentary Director</title>
+<desc id="desc">A cinematic dark bronze and midnight-blue banner with an ancient Persian-inspired arch, sun disc, mountain silhouettes and production workflow marks.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101923"/><stop offset=".55" stop-color="#1b2932"/><stop offset="1" stop-color="#34271f"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2d69a"/><stop offset=".55" stop-color="#c18b49"/><stop offset="1" stop-color="#80552e"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#d8a65d" stop-opacity=".28"/><stop offset="1" stop-color="#d8a65d" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#d7bd91" stroke-opacity=".07" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="560" rx="28" fill="url(#bg)"/>
+<rect width="1600" height="560" rx="28" fill="url(#grid)"/>
+<circle cx="1240" cy="250" r="310" fill="url(#glow)"/>
+<path d="M950 560V270C950 105 1080 38 1245 38s295 67 295 232v290" fill="none" stroke="url(#gold)" stroke-width="9" opacity=".8"/>
+<path d="M1000 560V280c0-137 104-195 245-195s245 58 245 195v280" fill="none" stroke="#d8b77c" stroke-opacity=".35" stroke-width="2"/>
+<circle cx="1245" cy="218" r="108" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<circle cx="1245" cy="218" r="82" fill="none" stroke="#e8c98e" stroke-opacity=".45" stroke-width="2"/>
+<path d="M1245 93v250M1120 218h250M1157 130l176 176M1333 130l-176 176" stroke="#e8c98e" stroke-opacity=".32" stroke-width="2"/>
+<path d="M900 560l120-95 95 40 95-115 100 72 105-115 185 213" fill="#0c141b" opacity=".82"/>
+<path d="M900 560l120-95 95 40 95-115 100 72 105-115 185 213" fill="none" stroke="#c18b49" stroke-opacity=".65" stroke-width="3"/>
+<g fill="none" stroke="#d8b77c" stroke-width="2" opacity=".72">
+<path d="M1100 390h290M1130 415h240M1160 440h190"/>
+<path d="M1050 478h390"/>
+</g>
+<g fill="#e9d4ae" opacity=".82" font-family="Georgia,serif">
+<text x="110" y="185" font-size="22" letter-spacing="7">A HISTORY-FIRST CINEMATIC WORKFLOW</text>
+<text x="105" y="280" font-size="70" font-weight="bold">HISTORICAL</text>
+<text x="105" y="360" font-size="70" font-weight="bold">DOCUMENTARY</text>
+<text x="108" y="430" font-size="38" letter-spacing="5" fill="#d2a15e">DIRECTOR</text>
+</g>
+<path d="M110 465h580" stroke="#c18b49" stroke-width="3"/>
+<g fill="#e8d7ba" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">
+<text x="110" y="510">NARRATION  /  SHOT DESIGN  /  AI PRODUCTION</text>
+</g>
+<g fill="none" stroke="#d8b77c" stroke-width="2" opacity=".8">
+<circle cx="1435" cy="120" r="7"/><circle cx="1460" cy="145" r="4"/><circle cx="1408" cy="150" r="4"/>
+</g>
+</svg>
