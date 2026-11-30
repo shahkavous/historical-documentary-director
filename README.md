@@ -238,7 +238,7 @@ historical-documentary-director/
 │   └── tears_of_steel/             # upstream demo (Blender Foundation, CC BY 3.0)
 ├── scripts/cdcheck.py              # timeline validator (stdlib Python)
 ├── uploads/                        # drop your reference sheets here
-└── docs/                           # provenance notes
+└── docs/                           # provenance + narration-full.txt (full story, 67KB)
 ```
 
 ---

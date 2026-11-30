@@ -67,6 +67,15 @@
     "default_target": "adapters/ai_stills.md (Nano Banana 16:9)",
     "integration": "cinematography-director engine + historical fidelity/segmentation modules + Sasanian/Armenia section notes + approved lessons",
     "lint": "cdcheck.py lint: 0 errors (2026-11-30)",
-    "language": "Persian (narration) + English (Scene lines), per SYSTEM_PROMPT"
+    "language": "Persian (narration) + English (Scene lines), per SYSTEM_PROMPT",
+    "readme": "Cloud AI polish (centered header, mermaid, collapsible) + v2 merge"
+  },
+  "completeness_update": {
+    "date": "2026-11-30",
+    "added": [
+      "docs/narration-full.txt (67508 bytes, full export of تاریخ حکومت‌های ایران) for 100% textual fidelity"
+    ],
+    "merged_with": "0637878, 8f3bfea, fc215c8 (Cloud AI: README redesign, install fixes, claim corrections)",
+    "note": "All 105-file backup textual content now present verbatim; 58MB image binaries remain as documented placeholders per user choice (reversible)"
   }
 }
