@@ -1,0 +1,6 @@
+Ardashir standing near the royal dais inside the royal hall, weight settled with hands resting lightly at his sides, looking slightly past camera in calm founding resolve. The vaulted stone hall with carved openings and stepped dais recedes behind him at eye level, framed knees-up; deep focus keeps figure and architecture legible. Warm late-afternoon light raking the stone from high openings, cool shadow fill on the opposite wall. Muted limestone and amber textile palette, fine tactile grain, readable shadows.
+
+Negative prompt: text, watermark, logo, collage, white background, presentation panel, extra limbs, deformed hands
+
+References: character → uploads/اردشیر بابکان.png (identity only) | environment → uploads/کاخ اردشیر بابکان محل شاه.jpg (🏛️ royal hall layout)
+

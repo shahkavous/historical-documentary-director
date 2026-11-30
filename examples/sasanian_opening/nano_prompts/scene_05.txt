@@ -1,0 +1,6 @@
+Ardashir studying a document held by a standing official at a hall table while a seated clerk records and two further officials wait midground at distance; Ardashir leans over the sheet with eyes lowered, one hand steadying it. Medium close-up at eye level, foreground table / midground waiters / far wall distinctly layered. Even interior daylight with one warm practical, stone and textile detail.
+
+Negative prompt: text, watermark, logo, collage, white background, presentation panel, extra limbs
+
+References: character → uploads/اردشیر بابکان.png | environment → uploads/کاخ اردشیر بابکان محل شاه.jpg (🏛️ royal hall)
+

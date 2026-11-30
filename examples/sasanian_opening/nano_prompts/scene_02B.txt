@@ -1,0 +1,6 @@
+Ardashir on a low rise foreground-left in three-quarter view surveying a deep formation of Sasanian foot and mounted ranks in measured staggered depth across midground and background, hands clasped behind his back. Deep-focus long shot at eye level with progressively smaller distant files. Bright midday light with crisp short shadows, stone and earth surfaces tactile — order and scale, no battle.
+
+Negative prompt: text, watermark, collage, white background, extra limbs, deformed hands, cartoon style
+
+References: character → uploads/اردشیر بابکان.png | soldier equipment → uploads/سرباز ساسانی.jpg (equipment only)
+

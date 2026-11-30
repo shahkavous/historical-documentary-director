@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "duration": 82,
+  "fps": 24,
+  "mode": [
+    "historical_documentary"
+  ],
+  "adapter": "ai_stills",
+  "timing": "estimated",
+  "beats": [
+    {
+      "t": 0,
+      "kind": "context",
+      "label": "Founding intent on the dais",
+      "emotion": "anticipation",
+      "secondary": "awe",
+      "intensity": 3,
+      "word": "آغاز"
+    },
+    {
+      "t": 9,
+      "kind": "development",
+      "label": "Memory — Achaemenid remains",
+      "emotion": "contemplation",
+      "secondary": "melancholy",
+      "intensity": 2,
+      "word": "شکوه"
+    },
+    {
+      "t": 18,
+      "kind": "development",
+      "label": "Memory — Sasanian order",
+      "emotion": "confidence",
+      "secondary": "awe",
+      "intensity": 3,
+      "word": "سرمشق"
+    },
+    {
+      "t": 27,
+      "kind": "development",
+      "label": "Institution — king and priests",
+      "emotion": "reverence",
+      "secondary": "resolve",
+      "intensity": 3,
+      "word": "مشروعیت"
+    },
+    {
+      "t": 36,
+      "kind": "key_info",
+      "label": "Institution — closer exchange",
+      "emotion": "resolve",
+      "secondary": "curiosity",
+      "intensity": 3,
+      "word": "جایگاه"
+    },
+    {
+      "t": 44,
+      "kind": "key_info",
+      "label": "Governance tableau",
+      "emotion": "confidence",
+      "secondary": "clarity",
+      "intensity": 4,
+      "word": "تمرکز"
+    },
+    {
+      "t": 53,
+      "kind": "development",
+      "label": "Western frontier deployment",
+      "emotion": "tension",
+      "secondary": "anticipation",
+      "intensity": 3,
+      "word": "مرز"
+    },
+    {
+      "t": 62,
+      "kind": "reveal",
+      "label": "Armenia roadside reveal",
+      "emotion": "curiosity",
+      "secondary": "tension",
+      "intensity": 3,
+      "word": "ارمنستان"
+    },
+    {
+      "t": 71,
+      "kind": "context",
+      "label": "Two powers — face-off",
+      "emotion": "tension",
+      "secondary": "anticipation",
+      "intensity": 4,
+      "word": "دو قدرت"
+    },
+    {
+      "t": 77,
+      "kind": "resolution",
+      "label": "Armenian highland still inhabited",
+      "emotion": "contemplation",
+      "secondary": "anticipation",
+      "intensity": 2,
+      "word": "تقدیر"
+    }
+  ],
+  "geography": [
+    {
+      "scene": "Royal hall (Ardashir)",
+      "line": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "camera_side": -1
+    },
+    {
+      "scene": "Persepolis terrace (memory)",
+      "line": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "camera_side": -1
+    },
+    {
+      "scene": "Sasanian parade ground",
+      "line": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "camera_side": -1
+    },
+    {
+      "scene": "Frontier plain (Sasanian–Rome)",
+      "line": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "camera_side": -1
+    },
+    {
+      "scene": "Valley road (Armenia)",
+      "line": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "camera_side": -1
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "t0": 0,
+      "t1": 9,
+      "type": "MS",
+      "angle": "eye level",
+      "subject": "Ardashir near dais",
+      "scene": "Royal hall (Ardashir)",
+      "camera_xy": [
+        5,
+        -3
+      ],
+      "lens_mm": 40,
+      "distance_m": 4.5,
+      "dof": "deep",
+      "camera": [
+        {
+          "move": "static"
+        }
+      ]
+    },
+    {
+      "id": "S02A",
+      "t0": 9,
+      "t1": 18,
+      "type": "WS",
+      "angle": "low angle",
+      "subject": "Ardashir before Achaemenid remains",
+      "scene": "Persepolis terrace (memory)",
+      "camera_xy": [
+        4,
+        -3
+      ],
+      "lens_mm": 28,
+      "distance_m": 6,
+      "dof": "deep",
+      "camera": [
+        {
+          "move": "static"
+        }
+      ]
+    },
+    {
+      "id": "S02B",
+      "t0": 18,
+      "t1": 27,
+      "type": "FS",
+      "angle": "eye level",
+      "subject": "Ardashir surveying Sasanian ranks",
+      "scene": "Sasanian parade ground",
+      "camera_xy": [
+        3,
+        -4
+      ],
+      "lens_mm": 35,
+      "distance_m": 8,
+      "dof": "deep",
+      "camera": [
+        {
+          "move": "static"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "t0": 27,
+      "t1": 36,
+      "type": "MWS",
+      "angle": "eye level",
+      "subject": "Ardashir with priests around fire",
+      "scene": "Royal hall (Ardashir)",
+      "camera_xy": [
+        5,
+        -4
+      ],
+      "lens_mm": 35,
+      "distance_m": 5,
+      "dof": "deep",
+      "camera": [
+        {
+          "move": "static"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "t0": 36,
+      "t1": 44,
+      "type": "MS",
+      "angle": "eye level three-quarter",
+      "subject": "Ardashir and priest in closer exchange",
+      "scene": "Royal hall (Ardashir)",
+      "camera_xy": [
+        4,
+        -2.5
+      ],
+      "lens_mm": 50,
+      "distance_m": 2.8,
+      "dof": "moderate",
+      "camera": [
+        {
+          "t0": 36,
+          "t1": 42,
+          "move": "push_in",
+          "motivation": "APPROACH",
+          "reason": "close in as institutional exchange tightens",
+          "ease": "inOutSine"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "t0": 44,
+      "t1": 53,
+      "type": "MCU",
+      "angle": "eye level",
+      "subject": "Ardashir studying document with officials",
+      "scene": "Royal hall (Ardashir)",
+      "camera_xy": [
+        5,
+        -2.2
+      ],
+      "lens_mm": 50,
+      "distance_m": 2.5,
+      "dof": "moderate",
+      "camera": [
+        {
+          "move": "static"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "t0": 53,
+      "t1": 62,
+      "type": "WS",
+      "angle": "modest elevated flank",
+      "subject": "Sasanian frontier deployment",
+      "scene": "Frontier plain (Sasanian–Rome)",
+      "camera_xy": [
+        6,
+        -8
+      ],
+      "lens_mm": 35,
+      "distance_m": 18,
+      "dof": "deep",
+      "camera": [
+        {
+          "move": "static"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "t0": 62,
+      "t1": 71,
+      "type": "WS",
+      "angle": "eye level, roadside lateral",
+      "subject": "Caravan foreground / Armenian city background",
+      "scene": "Valley road (Armenia)",
+      "camera_xy": [
+        5,
+        -3
+      ],
+      "lens_mm": 32,
+      "distance_m": 10,
+      "dof": "deep",
+      "camera": [
+        {
+          "move": "static"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "t0": 71,
+      "t1": 77,
+      "type": "MS",
+      "angle": "eye level",
+      "subject": "Sasanian and Roman facing lines",
+      "scene": "Frontier plain (Sasanian–Rome)",
+      "camera_xy": [
+        4,
+        -3
+      ],
+      "lens_mm": 40,
+      "distance_m": 7,
+      "dof": "deep",
+      "camera": [
+        {
+          "move": "static"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "t0": 77,
+      "t1": 82,
+      "type": "EWS",
+      "angle": "eye level",
+      "subject": "Inhabited Armenian highland",
+      "scene": "Valley road (Armenia)",
+      "camera_xy": [
+        5,
+        -6
+      ],
+      "lens_mm": 28,
+      "distance_m": 20,
+      "dof": "deep",
+      "camera": [
+        {
+          "move": "static"
+        }
+      ]
+    }
+  ],
+  "music_hints": [
+    {
+      "t": 0,
+      "hint": "low, mysterious pulse — stone and breath"
+    },
+    {
+      "t": 27,
+      "hint": "warm fire bed — restrained, not triumphal"
+    },
+    {
+      "t": 53,
+      "hint": "open frontier — air and distance, no drums"
+    },
+    {
+      "t": 62,
+      "hint": "roadside geography — human scale before the city reveal"
+    }
+  ]
+}

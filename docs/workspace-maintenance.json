@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-29",
+  "source": "https://github.com/jayaprakash-pixel/cinematography-director",
+  "revision": "0005e0ad8ebf43b19368f2fb1609578d5afb9598",
+  "removed": [
+    {
+      "path": "skills/cinematography-director/.git",
+      "bytes": 30678753
+    },
+    {
+      "path": "skills/cinematography-director/docs",
+      "bytes": 30618226
+    }
+  ],
+  "preserved": "All user uploads, selected/unselected generated images, prompts, skill instructions, references, scripts, templates, examples, tests, README and LICENSE.",
+  "restore": "Recover deleted upstream demo media from the source repository at the recorded revision. Git metadata can be recreated by cloning the repository separately.",
+  "before_bytes": 105078205,
+  "after_bytes": 43781226,
+  "follow_up_optimizations": [
+    {
+      "date": "2026-11-29",
+      "scope": "Guide consolidation and workspace audit",
+      "guide_sizes": {
+        "prompts/historical-documentary/APPROVED_CREATIVE_LESSONS.md": {
+          "before_bytes": 10225,
+          "after_bytes": 7084
+        },
+        "prompts/historical-documentary/VISUAL_DIRECTION.md": {
+          "before_bytes": 4134,
+          "after_bytes": 3602
+        },
+        "AGENTS.md": {
+          "before_bytes": 5333,
+          "after_bytes": 5333
+        },
+        "prompts/historical-documentary/SYSTEM_PROMPT.md": {
+          "before_bytes": 14871,
+          "after_bytes": 14871
+        }
+      },
+      "protected_media_files_verified": 26,
+      "original_system_prompt_unchanged": true,
+      "deleted_media": [],
+      "deleted_other_files": [],
+      "audit": "No disposable caches or large exact duplicate files found. Most disk use is protected images; no lossy conversion or deletion performed. Earlier .git/docs cleanup was not repeated.",
+      "validation": "Skill selftest, lint and example timeline passed.",
+      "note": "Workspace optimization does not shorten conversation history."
+    },
+    {
+      "date": "2026-11-29",
+      "scope": "Latest Armenia revision state consolidated; stale source-read status corrected; workspace audit",
+      "file_count": 105,
+      "regular_file_bytes_at_audit": 61798404,
+      "large_exact_duplicates": [],
+      "disposable_caches_found": false,
+      "media_deleted_or_reencoded": false,
+      "original_system_prompt_modified": false,
+      "note": "No safe disposable bulk found; preserve uploaded/generated/unselected images and functional skill. No Drive files changed. No reduction of conversation history claimed."
+    }
+  ],
+  "unified_skill": {
+    "name": "historical-documentary-director",
+    "created": "2026-11-30",
+    "base_skill_revision": "0005e0ad8ebf43b19368f2fb1609578d5afb9598",
+    "historical_spec": "prompts/historical-documentary/SYSTEM_PROMPT.md (preserved verbatim)",
+    "flagship_example": "examples/sasanian_opening/",
+    "default_target": "adapters/ai_stills.md (Nano Banana 16:9)",
+    "integration": "cinematography-director engine + historical fidelity/segmentation modules + Sasanian/Armenia section notes + approved lessons",
+    "lint": "cdcheck.py lint: 0 errors (2026-11-30)",
+    "language": "Persian (narration) + English (Scene lines), per SYSTEM_PROMPT"
+  }
+}

@@ -1,0 +1,6 @@
+Ardashir beside two senior Zoroastrian priests flanking a contained ritual fire vessel on a low stone plinth inside the royal hall, all three facing the vessel at measured distance with restrained posture. Medium-wide still at eye level, fire vessel centered midground, vaulted hall behind. Warm fire glow on the lower half, cool daylight from hall openings above, restrained palette.
+
+Negative prompt: text, watermark, collage, white background, theatrical gesture, supernatural glow
+
+References: character → uploads/اردشیر بابکان.png | environment → uploads/کاخ اردشیر بابکان محل شاه.jpg (🏛️ royal hall fire precinct)
+

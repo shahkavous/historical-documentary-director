@@ -1,0 +1,6 @@
+Ardashir in closer exchange with a senior priest while the ritual vessel and a second priest remain legible behind; posture shifts forward slightly, gaze focused on the priest, hands steady. Medium shot knees-up at eye level, shallow depth isolating the two speakers, soft fire glow behind, warm-cool split.
+
+Negative prompt: text, watermark, collage, white background, extra limbs
+
+References: character → uploads/اردشیر بابکان.png | environment → uploads/کاخ اردشیر بابکان محل شاه.jpg
+

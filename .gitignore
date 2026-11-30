@@ -1,0 +1,28 @@
+# Skill local cache
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# User reference sheets are private unless explicitly opted-in
+# Uncomment to track them:
+# !uploads/
+
+# Generated timelines (keep examples only)
+timeline.json
+!examples/*/timeline.json
+!examples_upstream/*/timeline.json
+
+# Workspace chatter
+workspace/
+*_workspace.zip
+
+# Python venv
+.venv/
+venv/
+
+# Editor
+.vscode/
+.idea/
+*.swp
