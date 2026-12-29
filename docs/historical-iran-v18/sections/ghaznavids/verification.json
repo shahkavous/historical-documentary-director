@@ -1,0 +1,28 @@
+{
+  "status": "verified",
+  "checked_on": "2026-11-29",
+  "notes": [
+    "00_SOURCE_NARRATION.md",
+    "01_CLAIM_CHECK.md",
+    "02_HISTORY_PLACES.md",
+    "03_ARCHITECTURE_ENVIRONMENTS.md",
+    "04_PEOPLE_MILITARY_MATERIAL.md",
+    "05_REFERENCE_CATALOG.md",
+    "06_SOURCES_CHECKLIST.md",
+    "07_SECTION_DECISIONS.md",
+    "README.md"
+  ],
+  "downloaded_image_count": 6,
+  "downloaded_image_bytes": 1594951,
+  "checks": [
+    "Pillow verify",
+    "dimensions",
+    "byte counts",
+    "SHA-256",
+    "direct visual review"
+  ],
+  "link_only_reference_count": 1,
+  "failed_download": "Lashkari mural, HTTP403; not counted as downloaded",
+  "no_generated_images": true,
+  "no_remote_story_edits": true
+}

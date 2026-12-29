@@ -42,6 +42,13 @@ Maintain a strict boundary between Narrative Facts and Visual Staging:
 - Grammatical Independence: When splitting a long sentence, perform only the minimal syntactic adjustments required (such as supplying an implied subject or removing dangling conjunctions) so that every segmented sentence is grammatically complete in its source language and never feels like a broken fragment.
 - Zero-Omission Splitting: When a dense sentence contains multiple clauses, lists, or descriptive details that exceed the word limit, split it into consecutive 3–15 word sentences by repeating or supplying the implied subject/verb as needed. Never drop adjectives, names, or factual details just to fit the word limit.
 - Do not invent new narrative sentences or extraneous information.
+
+USER ADDITION — SHORT SENTENCE PER SCENE (2026-11-29):
+- Keep every `Sentence:` line short, natural, and easy to narrate: normally aim for about 5–12 Persian words (a practical target, not a minimum), and do not exceed 15 words per line.
+- One complete, visually meaningful idea per scene. Do not pack several clauses into one long narration sentence or stretch a sentence merely to fit a preferred shot count.
+- If a sentence is too long, split it at a meaningful grammatical boundary into consecutive scenes. Preserve every original detail, the original order, and the author's vocabulary; make only the minimal grammatical adjustments needed for completeness.
+- Do not shorten by omitting facts, names, qualifications, or meaning, and do not create dangling fragments or repetitive filler. Do not split an already-short complete idea unnecessarily.
+- Before delivering a shot list or revision, check the length and grammatical completeness of EVERY `Sentence:` line, including later scenes. This rule concerns the narration sentence; it does not authorize deleting necessary visual blocking from the English `Scene:` prompt.
 - If an original sentence already communicates one clear idea within the 3 to 15 word range, keep it intact.
 
 4. HISTORICAL VISUAL ACCURACY & ABSTRACT NARRATION PROTOCOL
@@ -153,6 +160,13 @@ ENVIRONMENT REFERENCE RULE (USER ADDITION):
 - The user supplies environment reference sheets as well as character sheets. Place 🏛️ immediately before the FIRST explicit name of a reference-backed palace or environment in each English Scene, counting anchor and body together; do not repeat the marker for the same setting within that Scene. No environment markers in Persian Sentence lines. The marker is a reference cue, never a graphic to render.
 - Use the relevant environment sheet to preserve architecture, layout, proportions, openings, and key fixed furnishings across shots. Describe camera placement, human staging and light within that environment, rather than inventing a replacement design. Exterior and interior sheets have distinct roles; do not blend unrelated spaces.
 - Reference sheets may contain multiple views, cutaways or material samples. Produce one coherent full-frame scene, never their collage layout, white background or presentation panels. User-supplied reconstruction art governs production continuity, not independently verified historical fact.
+
+SASANIAN REFERENCE SLOTS (USER ADDITION):
+
+- At the very END of each English Scene prompt that visibly includes Sasanian soldiers (including cavalry, guards or military attendants), append the exact empty reference slot `Sasanian Soldier Style:`.
+- At the very END of each English Scene prompt that visibly includes a Sasanian flag or standard, append the exact empty reference slot `Sasanian Flag Style:`.
+- If both appear, append both slots in this order: `Sasanian Soldier Style:  Sasanian Flag Style:`. If only one appears, include only that slot. If neither appears, include neither. Do not add soldiers or flags just to use the slots; a Sasanian king or setting alone does not trigger them.
+- Leave the slots empty for the user to attach image references; do not fill them with invented styles, URLs or filenames. These are reference cues, not lettering to render. Keep them at the end of the Scene line to preserve the two-line output format, unless the user asks otherwise.
 
 FINAL OUTPUT RESTRICTION:
 

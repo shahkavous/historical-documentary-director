@@ -1,0 +1,92 @@
+[
+  {
+    "file": "01_nader_c1740_vam.jpg",
+    "image_url": "https://framemark.vam.ac.uk/collections/2013GT1606/full/735,/0/default.jpg",
+    "source_url": "https://collections.vam.ac.uk/item/O120816/nadir-shah-painting-muhammad-panah/",
+    "limitations": "IM.237-1921,c1740,MuhammadPanah,Mughalportrait;nearcontemporarybutnotphotograph,notearly1726appearance. Userreferenceidentitystilltakespriority.",
+    "bytes": 117780,
+    "sha256": "2d961be4e70205b5986c7e31af36cf490cf6a9f8ecfb7a43d5458637ab4ff81d",
+    "dimensions": [
+      735,
+      1011
+    ],
+    "visually_reviewed": true,
+    "rights": "Research copy only; VAM image download terms restrict commercial reuse; Archnet rights not independently cleared.",
+    "review_date": "2026-11-29"
+  },
+  {
+    "file": "02_nader_posthumous_vam.jpg",
+    "image_url": "https://framemark.vam.ac.uk/collections/2006BD5629/full/735,/0/default.jpg",
+    "source_url": "https://collections.vam.ac.uk/item/O81782/portrait-of-nadir-shah-painting/",
+    "limitations": "IM.20-1919,currentVAM1780–1800POSTHUMOUS;Iranicafigurecaptionincorrectlysecondquarter18thc. Notcontemporaryevidence.",
+    "bytes": 102255,
+    "sha256": "2d7e9c8e1bdf924a4c97bd35f619a09fe72c6e287621406e070913b4d4947427",
+    "dimensions": [
+      735,
+      1023
+    ],
+    "visually_reviewed": true,
+    "rights": "Research copy only; VAM image download terms restrict commercial reuse; Archnet rights not independently cleared.",
+    "review_date": "2026-11-29"
+  },
+  {
+    "file": "03_delhi_diwan_am.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/e6aec53d-a864-4239-98c1-e3691b67234f/iiif",
+    "source_url": "https://www.archnet.org/sites/2544",
+    "limitations": "IHI0408;publicaudiencehallDelhiRedFort,NOTDiwanKhas/Agra. Surviving/restoredfabricnotall1739fittings.",
+    "bytes": 164841,
+    "sha256": "ee5d6a47de57459769e3f1dc28ef1252adae04657af47d0ef9e0fcdfc0daa99b",
+    "dimensions": [
+      1500,
+      1017
+    ],
+    "visually_reviewed": true,
+    "rights": "Research copy only; VAM image download terms restrict commercial reuse; Archnet rights not independently cleared.",
+    "review_date": "2026-11-29"
+  },
+  {
+    "file": "04_delhi_diwan_khas.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/49460c39-3244-4fc1-839e-b14d2fde04a8/iiif",
+    "source_url": "https://www.archnet.org/sites/5271",
+    "limitations": "IHI0399;privateaudiencehallDelhi. Originalsilver/goldceilingandimperialfittingsnotpreservedas1739scene. Siteevent1635inconsistentwithDelhicomplexchronology;donotcopydate.",
+    "bytes": 42290,
+    "sha256": "f4f08c9018abcd7f42e4251b7a8479546df3ec76098a3934d888f673b31bade4",
+    "dimensions": [
+      640,
+      431
+    ],
+    "visually_reviewed": true,
+    "rights": "Research copy only; VAM image download terms restrict commercial reuse; Archnet rights not independently cleared.",
+    "review_date": "2026-11-29"
+  },
+  {
+    "file": "05_nader_modern_memorial_NEGATIVE.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/c512c68f-57cc-48fa-b2d4-bd6729d1fe67/iiif",
+    "source_url": "https://www.archnet.org/sites/5577",
+    "limitations": "IMG12661,modernPahlavimemorial,Archnetevent1959;NOT1747deathplace/tombbuildinginNaderslifetime. Negativechronologyreferenceonly.",
+    "bytes": 45448,
+    "sha256": "8b595571c6d3f76dda5fc802e3da42d74b23a4f4f088f5075e14bece80de19ae",
+    "dimensions": [
+      436,
+      640
+    ],
+    "visually_reviewed": true,
+    "rights": "Research copy only; VAM image download terms restrict commercial reuse; Archnet rights not independently cleared.",
+    "review_date": "2026-11-29"
+  },
+  {
+    "file": "06_iranian_vambrace.jpg",
+    "image_url": "https://framemark.vam.ac.uk/collections/2020MR6860/full/735,/0/default.jpg",
+    "source_url": "https://collections.vam.ac.uk/item/O75340/vambrace-unknown/",
+    "limitations": "VAM970-1884,Iran,c1700–1800,broadcenturydatingdoesNOTproveNaderservice. Leftarmdefence,mittenmissing;luxuryinlaynotstandarduniform.",
+    "bytes": 54093,
+    "sha256": "2d3fae0d435c1ab50810bfbbfba6100d18f362a0e771567a82292ac7a4bde7a4",
+    "dimensions": [
+      735,
+      419
+    ],
+    "visually_reviewed": true,
+    "rights": "Research copy only; VAM image download terms restrict commercial reuse; Archnet rights not independently cleared.",
+    "review_date": "2026-11-29"
+  }
+]

@@ -18,6 +18,10 @@ timeline.json
 workspace/
 *_workspace.zip
 
+# Local Drive downloads and extracted snapshots (not published)
+.v18/
+google_drive/
+
 # Python venv
 .venv/
 venv/

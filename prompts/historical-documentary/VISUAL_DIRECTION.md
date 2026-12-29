@@ -1,8 +1,10 @@
 # Historical documentary: workflow and references
 Updated: 2026-11-29. Visual direction is not historical evidence.
 
+> Repository note (2026-12-29): the reference paths below are preserved from the original v18 workspace. Image binaries are not included in this public repository; see `docs/historical-iran-v18/MEDIA_POLICY.md`. Supply your own local reference sheets before production.
+
 ## Reading order
-1. `SYSTEM_PROMPT.md`: authoritative format, fidelity and historical rules; preserved original with user-added emoji rule.
+1. `SYSTEM_PROMPT.md`: active v18 authoritative format, fidelity, historical rules and user additions; the pre-brevity snapshot is preserved separately.
 2. This file: workflow and reference map.
 3. `APPROVED_CREATIVE_LESSONS.md`: current approval register, reusable staging principles and short checklist. Consult before scenes/revisions; do not infer approval from image selection alone.
 
@@ -39,3 +41,9 @@ User has references for Surena, Orodes and Artabanus, but separate character she
 Story Doc: `1aEqVfElZdiWjQS8u3FKZnkJI3TlugzFCFxtJAB-TnOM`.
 Outline Doc: `1N2UvCJwESGawVxql5yKPo55rGq2bqXZhI35fMBHUSo0`.
 Story successfully exported to `google_drive/تاریخ حکومت‌های ایران`; Sasanian section and following context read locally without truncation. Entire story and outline have not been fully reviewed; no remote edits. Latest section decisions: `SASANIAN_SECTION_NOTES.md` and `ARMENIA_SECTION_NOTES.md`.
+
+## Latest ninth-century section register
+Tahirid delivery and Saffarid splits/repetition rewrites are tracked in TAHIRID_SAFFARID_SECTION_NOTES.md. Latest book/Persian-writing insert replaces 4.2 dialogue; latest Yaqub death has plain white cloth and no object beneath head. Do not reuse superseded drafts. Full prompts remain in chat by user choice.
+
+## Latest Seljuq navigation
+Read seljuqs/07_SECTION_DECISIONS.md latest table for all22frames and rejection hierarchy, not the earlier draft summaries. User demands closer/more motivated camera placement.11one army ONLY close;15bloodied sword plus eleventh-century rag-paper letters;16court interior;21bright precise madrasa;22latest true overhead chamber. No final Seljuq visual approvals or generated media.

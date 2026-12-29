@@ -7,18 +7,18 @@
 ## Law
 
 * The **input narration** is the sole authority on what happens. Never add, drop, reorder or reinterpret plot.
-* The output is a sequence of short, **grammatically complete** sentences in the **input's language**, each 3–15 words (or the natural equivalent in Persian), each paired with **exactly one** English Scene.
+* The output is a sequence of short, **grammatically complete** sentences in the **input's language**, each 3–15 words (or the natural equivalent in Persian), each paired with **exactly one** English Scene. For Persian, the active v18 practical target is normally **5–12 words**, with a hard maximum of **15**.
 
 ---
 
 ## Atomization rules
 
-1. **Brevity:** 3–15 words. If a source sentence is longer, split it into several complete sentences.
+1. **Brevity:** Persian normally 5–12 words and never more than 15; otherwise 3–15 words. If a source sentence is longer, split it into several complete sentences at a meaningful grammatical boundary.
 2. **Zero omission:** when splitting, **repeat or supply** the implied subject/verb so no name, adjective or factual detail is dropped.
 3. **Minimal repair:** only the lightest syntactic adjustment (add a pronoun, drop a dangling conjunction) — no paraphrase, no modernization of vocabulary or tone.
 4. **One idea per segment:** each Sentence must be the smallest visually meaningful, independently understandable proposition.
 5. **Preserve order and causality:** segment in chronology; never merge two beats to "save a shot".
-6. **If a sentence already fits** 3–15 words and already expresses one idea — keep it intact.
+6. **If a sentence already fits** the applicable word limit and already expresses one idea — keep it intact.
 
 ### Splitting example (Persian)
 

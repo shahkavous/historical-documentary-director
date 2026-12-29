@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-29",
+  "status": "research_and_scene_decisions_updated",
+  "narration_exact_match": true,
+  "narration_sha256": "f7a0bc8e9f96406615dd5bfc80c936eff2030f50276bfa1deae63c65c25a34b9",
+  "markdown_files": 9,
+  "image_files": 6,
+  "institutional_sources": 14,
+  "all_images_decoded_and_visually_reviewed": true,
+  "remote_document_edited": false,
+  "ai_images_generated": false,
+  "new_backup_created": false,
+  "covered_by_v14": false,
+  "files": [
+    {
+      "path": "00_SOURCE_NARRATION.md",
+      "bytes": 2489,
+      "sha256": "f7a0bc8e9f96406615dd5bfc80c936eff2030f50276bfa1deae63c65c25a34b9"
+    },
+    {
+      "path": "01_HISTORICAL_REVIEW.md",
+      "bytes": 6648,
+      "sha256": "75d30682e8e5072d6b1d291fc0b1d49198d4614903ae3c221900760fc4d20177"
+    },
+    {
+      "path": "02_TIMELINE_LOCATIONS.md",
+      "bytes": 4234,
+      "sha256": "14294bbb327f6202e4360671f9aad1ee522e30b9d2eb1392f226f8324c1b5460"
+    },
+    {
+      "path": "03_ARCHITECTURE_ENVIRONMENTS.md",
+      "bytes": 6750,
+      "sha256": "cb90cc4262921ab5945e77c2f3b63d2c8473415a812f13d3c705030b4ba69f28"
+    },
+    {
+      "path": "04_CHARACTERS_MATERIAL_CULTURE.md",
+      "bytes": 7765,
+      "sha256": "38b14a809052523cc584cf48d91b2f2b522184b7382d028b1361a9ebce6305d1"
+    },
+    {
+      "path": "05_REFERENCE_CATALOG.md",
+      "bytes": 3583,
+      "sha256": "3d038010d4662345543be1bc2312f2fe0b08b681300010fdbd4536396f6d80a1"
+    },
+    {
+      "path": "06_SOURCES_CHECKLIST.md",
+      "bytes": 5172,
+      "sha256": "b8cbb1134ad1735372e52c372154c5b768b8b408c9e5149d5ed8aa6a5e122a48"
+    },
+    {
+      "path": "07_SECTION_DECISIONS.md",
+      "bytes": 13125,
+      "sha256": "677425e09ea384ffabcef2201daede3b44ff56fd9b0f04f40ce83076081aad74"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4672,
+      "sha256": "80baefbc04840c949c6bbf3d505442b6cc5bc562304f3d239f2eeddb747993c4"
+    },
+    {
+      "path": "character-reference-assets.json",
+      "bytes": 1929,
+      "sha256": "51b6bd4a7ecc853146ca20ed8b4f090fbef653397cc778ed37fc3e39df3dee41"
+    },
+    {
+      "path": "references/01_nader_c1740_vam.jpg",
+      "bytes": 117780,
+      "sha256": "2d961be4e70205b5986c7e31af36cf490cf6a9f8ecfb7a43d5458637ab4ff81d"
+    },
+    {
+      "path": "references/02_nader_posthumous_vam.jpg",
+      "bytes": 102255,
+      "sha256": "2d7e9c8e1bdf924a4c97bd35f619a09fe72c6e287621406e070913b4d4947427"
+    },
+    {
+      "path": "references/03_delhi_diwan_am.jpg",
+      "bytes": 164841,
+      "sha256": "ee5d6a47de57459769e3f1dc28ef1252adae04657af47d0ef9e0fcdfc0daa99b"
+    },
+    {
+      "path": "references/04_delhi_diwan_khas.jpg",
+      "bytes": 42290,
+      "sha256": "f4f08c9018abcd7f42e4251b7a8479546df3ec76098a3934d888f673b31bade4"
+    },
+    {
+      "path": "references/05_nader_modern_memorial_NEGATIVE.jpg",
+      "bytes": 45448,
+      "sha256": "8b595571c6d3f76dda5fc802e3da42d74b23a4f4f088f5075e14bece80de19ae"
+    },
+    {
+      "path": "references/06_iranian_vambrace.jpg",
+      "bytes": 54093,
+      "sha256": "2d3fae0d435c1ab50810bfbbfba6100d18f362a0e771567a82292ac7a4bde7a4"
+    },
+    {
+      "path": "references/manifest.json",
+      "bytes": 4459,
+      "sha256": "8c7342579221b6bcb1c1ef80a174dff8bedf1ea2fd52641ce10c935c3e30c6d7"
+    }
+  ],
+  "source_narration_unchanged": true,
+  "user_character_sheets_verified": 5,
+  "delivered_scene_counts": {
+    "A": 9,
+    "B": 12,
+    "C": 9
+  },
+  "blanket_scene_approval": false,
+  "backup_requested": "v15; check backups/latest-backup.json for actual completion"
+}

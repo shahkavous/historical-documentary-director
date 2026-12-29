@@ -1,0 +1,77 @@
+[
+  {
+    "file": "01_ali_qapu_exterior.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/a4a7492f-b452-44e3-bb9e-5dd71b72c6e7/iiif",
+    "source_url": "https://www.archnet.org/sites/2712",
+    "bytes": 194948,
+    "sha256": "cdb7110018f254a34b794990a4418e2bcb083a59122f643bb31cecde9b4ce839",
+    "dimensions": [
+      1500,
+      789
+    ],
+    "limitations": "Exterior from SE; present talar possibly1643underAbbasII,NOT safe completed facade for AbbasI/1598;modern restoration.",
+    "visually_reviewed": true,
+    "rights": "Institutional research copy; check specific rights before reuse.",
+    "visual_observation": "Modern SE exterior: scaffold, bicycles, lawns, street fittings and modern dress; preserve facade geometry only after phase check."
+  },
+  {
+    "file": "02_shah_mosque_plan.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/52d17eba-b809-4f91-8977-53346d5252a3/iiif",
+    "source_url": "https://www.archnet.org/sites/1622",
+    "bytes": 66875,
+    "sha256": "483f4e9f6bebaaf81eb8cf7cbe5991b60d8ab6daf52c35b95c25d4b093117ef3",
+    "dimensions": [
+      640,
+      562
+    ],
+    "limitations": "Architectural drawing IMG28756; verify actual image type before use; mosque begun1611,completionlater;NOT portrait/environment photograph.",
+    "visually_reviewed": true,
+    "rights": "Institutional research copy; check specific rights before reuse.",
+    "visual_observation": "Black-white plan: bent entry from square into rotated four-iwan courtyard; no north arrow; do not infer compass from page-up."
+  },
+  {
+    "file": "03_shah_mosque_view.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/e3559c81-0bd4-48bc-a857-2976f2cfeb04/iiif",
+    "source_url": "https://www.archnet.org/sites/1622",
+    "bytes": 285889,
+    "sha256": "e0700e0bed22d5e404a669e57e828c222673db98ac4bb0c41a1bd1e75c7f71cf",
+    "dimensions": [
+      1500,
+      1006
+    ],
+    "limitations": "Photograph IMG28774; actual viewpoint to inspect;modern/restored phases,not1611completed mosque.",
+    "visually_reviewed": true,
+    "rights": "Institutional research copy; check specific rights before reuse.",
+    "visual_observation": "Modern panorama looking south: Lotfollah left/east, Shah Mosque ahead/south, Ali Qapu right/west; cars/buses/roads/lawns are modern."
+  },
+  {
+    "file": "04_turban_helmet.jpg",
+    "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/21976/60204/main-image",
+    "source_url": "https://www.metmuseum.org/art/collection/search/21976",
+    "bytes": 135184,
+    "sha256": "389c660d6c48d81634e83b83e10889999e5d6707cc0cf3b501e965a039b0c946",
+    "dimensions": [
+      1199,
+      1200
+    ],
+    "limitations": "Met04.3.210,late15th–16thc;Turkish possiblyIstanbul Turkman-style,NOT verified Qizilbash red taj or standard uniform.",
+    "visually_reviewed": true,
+    "rights": "Institutional research copy; check specific rights before reuse.",
+    "visual_observation": "Fluted bulbous metal turban helmet with inscriptions; red felt Haydari taj NOT shown."
+  },
+  {
+    "file": "05_composite_horse_armor.jpg",
+    "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/23360/60583/main-image",
+    "source_url": "https://www.metmuseum.org/art/collection/search/23360",
+    "bytes": 151114,
+    "sha256": "7c79f4258e6e830d7dfb3d516c90519ac129001aa744670db2a0da4b63e22101",
+    "dimensions": [
+      999,
+      1200
+    ],
+    "limitations": "Met32.75.248a–e,g–l;museum assembly of pieces from multiple sources ca1450–1550,including later1525–50shaffron;NOT exact Chaldiran1514or Safavid uniform.",
+    "visually_reviewed": true,
+    "rights": "Institutional research copy; check specific rights before reuse.",
+    "visual_observation": "ACTUAL downloaded image is ONLY HORSE SHAFFRON, not complete composite man-and-horse armor. Plate and mail connectors visible. Catalogue association must not substitute for image content. Likely component dated1525–50; DO NOT use to authenticate1514."
+  }
+]

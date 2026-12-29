@@ -1,0 +1,143 @@
+[
+  {
+    "file": "01_jurjir_portal.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/6ef410d7-cdbb-48b7-9ff2-7465a17c9408/iiif",
+    "source_page": "https://www.archnet.org/sites/1618",
+    "title": "Jurjir portal: close color photograph of relief/brick/stucco detail",
+    "date_context": "976–985 CE per Archnet site record; later incorporation in seventeenth-century Hakim mosque",
+    "use_limit": "Architecture fragment, not a surviving complete Buyid palace or tenth-century Baghdad gate",
+    "rights": "Archnet source media; individual photographer/license not established in fetched site text; reference only",
+    "dimensions": [
+      954,
+      1440
+    ],
+    "bytes": 146724,
+    "sha256": "94c5edbb0f3c7e15efc0f1531e78ff78262d36e7824cdd7240f8f4b545a48556",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Close detail only; not full portal elevation"
+  },
+  {
+    "file": "02_jurjir_archival.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/37837a28-afa6-4ce2-8fdb-9d70538f3635/iiif",
+    "source_page": "https://www.archnet.org/sites/1618",
+    "title": "Jurjir portal: black-and-white detail of decorated jambs",
+    "date_context": "Late tenth-century fragment, photograph date unconfirmed",
+    "use_limit": "Compare visible brick/stucco fabric only; do not import later setting as Buyid",
+    "rights": "Archnet source media; individual rights/photographer not established; reference only",
+    "dimensions": [
+      620,
+      640
+    ],
+    "bytes": 95557,
+    "sha256": "e8ae206dfb7c7dadbfce2b4995d009c62056a8d452ac48f3268c63ff0ff9b5aa",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Photograph acquisition date/photographer unconfirmed; do not call this an authentic medieval image"
+  },
+  {
+    "file": "03_nain_plan.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/bf9d2315-e081-4c69-80c4-902a13ae6121/iiif",
+    "source_page": "https://www.archnet.org/sites/1644",
+    "title": "Nain Great Mosque: plan with courtyard and rows of supports",
+    "date_context": "Late tenth-century core; earlier remnants and later additions",
+    "use_limit": "Existing-building plan, NOT a phase-separated reconstruction of Baghdad/945",
+    "rights": "Archnet source media; drawing author and license not established in site extract; reference only",
+    "dimensions": [
+      640,
+      496
+    ],
+    "bytes": 65362,
+    "sha256": "cda25000ff7f359443af7cf9fdc43b704890005755ad58996de7bc9ed27f1547",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Existing-building drawing; phases not distinguished"
+  },
+  {
+    "file": "04_nain_photo.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/01c5723b-9f91-4385-a3a2-fc7fe836b7b6/iiif",
+    "source_page": "https://www.archnet.org/sites/1644",
+    "title": "Nain: distant historic-town view with mosque/minaret on skyline",
+    "date_context": "Late tenth-century core with later interventions; photo date unknown",
+    "use_limit": "Comparative hypostyle/brick/stucco reference in IRAN, not actual Baghdad mosque",
+    "rights": "Archnet source media; individual rights unconfirmed; reference only",
+    "dimensions": [
+      640,
+      420
+    ],
+    "bytes": 41422,
+    "sha256": "9fb8882c42486f3cf038ad012e703374be8fd00b127d43b0e5a9498d58f724d7",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Context-only. Not an interior photograph, costume reference or untouched tenth-century city"
+  },
+  {
+    "file": "05_iraqi_textile_32-129-2.jpg",
+    "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/448689/908007/main-image",
+    "source_page": "https://www.metmuseum.org/art/collection/search/448689",
+    "title": "Inscribed cotton textile; Met 32.129.2",
+    "date_context": "Tenth–eleventh century, probably Iraq",
+    "use_limit": "Small fragment possibly handkerchief; not authenticated Buyid royal robe or army uniform",
+    "rights": "Met collection image; item-level reuse rights unconfirmed; verify before publication",
+    "dimensions": [
+      1200,
+      1044
+    ],
+    "bytes": 416058,
+    "sha256": "d28491201b93e975dd493df5fa100a131dd0ef7388f2604aff159ebe42140462",
+    "status": "downloaded_verified",
+    "visually_reviewed": true
+  },
+  {
+    "file": "06_bastam_coin_39-40-127-35.jpg",
+    "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/457107/903474/main-image",
+    "source_page": "https://www.metmuseum.org/art/collection/search/457107",
+    "title": "Silver coin minted in Bastam; Met 39.40.127.35",
+    "date_context": "Object record: 373 AH/983–84; Met essay differs (376 AH/986–87)",
+    "use_limit": "Source date discrepancy retained; NOT a Muizz al-Dawla coin of Baghdad 945",
+    "rights": "Met collection image; item-level rights not independently confirmed",
+    "dimensions": [
+      1200,
+      1141
+    ],
+    "bytes": 277865,
+    "sha256": "11191f460284f0641a08234974b1077ffec9a5ef26b3f2350d5ffb2dcc923c0b",
+    "status": "downloaded_verified",
+    "visually_reviewed": true
+  },
+  {
+    "file": "07_ibn_al_bawwab_quran_1000.jpg",
+    "image_url": "https://images.museumwnf.org/zoom/objects/epm/ir/21/5/1.jpg",
+    "source_page": "https://islamicart.museumwnf.org/database_item.php?id=object%3BEPM%3Bir%3BMus21%3B5%3Ben",
+    "title": "Ibn al-Bawwab Quran; Chester Beatty CBL Is 1431",
+    "date_context": "391 AH/1000–01 CE, Baghdad, classified Abbasid in source",
+    "use_limit": "Real Quranic manuscript under Buyid-era Baghdad; Arabic, NOT Persian; not proof of particular patronage meeting",
+    "rights": "Copyright Chester Beatty Library/Trustees as credited by associated collection sources; no free commercial reuse assumed",
+    "dimensions": [
+      1280,
+      898
+    ],
+    "bytes": 211608,
+    "sha256": "866f58292178e2cf3af177ff4de3bdf247828d36d2e5e3b72ddf2ea3c0448df8",
+    "status": "downloaded_verified",
+    "visually_reviewed": true
+  },
+  {
+    "file": "08_nain_architecture.jpg",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/1540d749-bbf0-4894-a730-45fc9597e775/iiif",
+    "source_page": "https://www.archnet.org/sites/1644",
+    "title": "Nain Great Mosque: present-day exterior with minaret and street",
+    "date_context": "Late tenth-century core with subsequent additions; image date not established",
+    "use_limit": "Comparative Iranian mosque architecture, not Baghdad; phase attribution not established for every visible part",
+    "rights": "Archnet source media; photographer and item-level reuse rights unconfirmed",
+    "dimensions": [
+      640,
+      440
+    ],
+    "bytes": 43809,
+    "sha256": "a54e8436a10cfb1df8100d042410026405314fc45dda8102470307b2df145f01",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Context-only; visible modern lamps, wires, poles and later fabric; NOT a clean Buyid-period environment reference"
+  }
+]

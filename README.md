@@ -37,7 +37,7 @@ A professional **Claude Code skill** that turns Persian (or English) historical 
 
 ```mermaid
 flowchart LR
-    A["📖 Persian narration<br/>history · battle · court · road"] --> B["✂️ Segmentation<br/>3–15 words, cause→effect kept"]
+    A["📖 Persian narration<br/>history · battle · court · road"] --> B["✂️ Segmentation<br/>5–12 target · max 15 · cause→effect kept"]
     B --> C["📝 Sentence line<br/>+ English Scene with Visual Anchor"]
     C --> D["🖼️ Reference roles<br/>character · palace · soldier/flag"]
     D --> E["🎥 Cinematography<br/>shot · lens · light · blocking"]
@@ -45,7 +45,7 @@ flowchart LR
     F --> G["✅ Prompts + blueprint<br/>+ timeline.json (cdcheck-clean)"]
 ```
 
-> 📌 `SYSTEM_PROMPT.md` is preserved **verbatim** as the authoritative task spec — this README never rewrites it.
+> 📌 `SYSTEM_PROMPT.md` is the **active v18 authoritative task spec** — user additions are preserved; this README never rewrites it.
 
 ---
 
@@ -54,7 +54,7 @@ flowchart LR
 Every numbered item is exactly **two lines**:
 
 ```text
-[N] | Sentence: <same language as input, 3–15 words>
+[N] | Sentence: <same language as input; Persian target: 5–12, max 15>
 - Scene: (Camera Angle) [Civilization | Year | Subject | Location] <English scene>
 ```
 
@@ -131,11 +131,14 @@ Ask Muse to use this skill for:
 
 | File | Role |
 |---|---|
-| [`SYSTEM_PROMPT.md`](prompts/historical-documentary/SYSTEM_PROMPT.md) | **Authoritative** task spec: segmentation, language protocol, hallucination boundary, Visual Anchor, diversity rules, abstract‑visualization routes, output format, emoji rules. Preserved verbatim. |
+| [`SYSTEM_PROMPT.md`](prompts/historical-documentary/SYSTEM_PROMPT.md) | **Active v18 authoritative** task spec: segmentation, language protocol, hallucination boundary, Visual Anchor, diversity rules, abstract‑visualization routes, output format, emoji rules and user additions. |
 | [`VISUAL_DIRECTION.md`](prompts/historical-documentary/VISUAL_DIRECTION.md) | Workflow + reference map + historical boundaries: which sheet does what, what not to invent. |
 | [`APPROVED_CREATIVE_LESSONS.md`](prompts/historical-documentary/APPROVED_CREATIVE_LESSONS.md) | What was actually approved, reusable camera/blocking principles, the 8‑point pre‑generation checklist. Read before new scenes. |
 | [`SASANIAN_SECTION_NOTES.md`](prompts/historical-documentary/SASANIAN_SECTION_NOTES.md) | Latest approved opening (scenes 1, 2A/2B, 3–9) and why. |
 | [`ARMENIA_SECTION_NOTES.md`](prompts/historical-documentary/ARMENIA_SECTION_NOTES.md) | Latest requested Armenia states (298 CE treaty ≠ 363, Tiridates seating, church vs court, …). |
+| [`CURRENT_BRIEF.md`](prompts/historical-documentary/CURRENT_BRIEF.md) / [`PROJECT_INDEX.md`](prompts/historical-documentary/PROJECT_INDEX.md) | Active quick brief and section-aware navigation for the v18 production workspace. |
+| [`LATE_SASANIAN_SECTION_NOTES.md`](prompts/historical-documentary/LATE_SASANIAN_SECTION_NOTES.md) / [`TAHIRID_SAFFARID_SECTION_NOTES.md`](prompts/historical-documentary/TAHIRID_SAFFARID_SECTION_NOTES.md) | Later Sasanian and Tahirid/Saffarid revision registers. |
+| [`Historical Iran v18 archive`](docs/historical-iran-v18/README.md) | Professional, sectioned research, decision and source-metadata archive. |
 
 > **Rule:** when generating a historical shot list, the **SYSTEM_PROMPT output format beats the skill's default report.** Extra formats are opt‑in only.
 
@@ -221,11 +224,15 @@ historical-documentary-director/
 ├── README.md                       # this file
 ├── LICENSE                         # Apache-2.0 (upstream)
 ├── prompts/historical-documentary/ # authoritative prompt + approved knowledge
-│   ├── SYSTEM_PROMPT.md            #   preserved verbatim
+│   ├── SYSTEM_PROMPT.md            #   active v18 specification
 │   ├── VISUAL_DIRECTION.md
 │   ├── APPROVED_CREATIVE_LESSONS.md
 │   ├── SASANIAN_SECTION_NOTES.md
-│   └── ARMENIA_SECTION_NOTES.md
+│   ├── ARMENIA_SECTION_NOTES.md
+│   ├── CURRENT_BRIEF.md / PROJECT_INDEX.md
+│   ├── LATE_SASANIAN_SECTION_NOTES.md
+│   ├── TAHIRID_SAFFARID_SECTION_NOTES.md
+│   └── SYSTEM_PROMPT_BEFORE_BREVITY_RULE.md
 ├── core/                           # fidelity, segmentation, decision, storytelling, analysis
 ├── modes/                          # historical_documentary (+ shorts / long_form)
 ├── workflows/                      # narration_to_shotlist, scene_to_shotlist, final_visual_audit …
@@ -239,7 +246,16 @@ historical-documentary-director/
 ├── scripts/cdcheck.py              # timeline validator (stdlib Python)
 ├── uploads/                        # drop your reference sheets here
 └── docs/                           # provenance + narration-full.txt (full story, 67KB)
+    └── historical-iran-v18/         # sectioned v18 research, decisions + verification
 ```
+
+---
+
+## 🗂️ Historical Iran v18 — sectioned project archive
+
+The verified v18 Drive snapshot has been consolidated into a professional, sectioned text/metadata archive: [start here](docs/historical-iran-v18/README.md) · [section register](docs/historical-iran-v18/SECTION_REGISTER.md) · [verification](docs/historical-iran-v18/VERIFICATION.json).
+
+It includes the dynasty research packs and compact production decisions, while preserving the original narration in `docs/narration-full.txt`. Image binaries, private uploads, backup ZIPs and full chat history are **not** published; see [media policy](docs/historical-iran-v18/MEDIA_POLICY.md).
 
 ---
 
@@ -285,7 +301,7 @@ python scripts/cdcheck.py timeline examples/tears_of_steel/timeline.json   # 0 e
 ## 🙏 Attribution & history
 
 - Engine, structure, adapters and 18 principles derive from **[cinematography-director](https://github.com/jayaprakash-pixel/cinematography-director)** by [Jayaprakash](https://github.com/jayaprakash-pixel) — Apache‑2.0. Upstream revision pinned in `docs/workspace-maintenance.json` (`0005e0ad8`). Upstream `.git`/`docs` demo media were replaced by provenance notes; scripts, templates, examples and the [Tears of Steel](https://mango.blender.org) demo remain with credit (Blender Foundation, CC BY 3.0).
-- **Historical task spec, approved lessons, reference doctrine and section notes** are the user's production knowledge (`prompts/historical-documentary/`), preserved verbatim and listed as provenance.
+- **Historical task spec, approved lessons, reference doctrine and section notes** are the user's production knowledge (`prompts/historical-documentary/`). The active v18 additions are preserved; frozen source snapshots and the sectioned v18 archive are listed as provenance.
 - The approved scene‑08 still (Ardashir with his own cavalry) was the user's strongest commander/cavalry anchor; the image file itself is **not** included in this repo — only its prompt (`examples/sasanian_opening/nano_prompts/scene_08.txt`).
 - **No chat history, credentials or running environment** are included.
 

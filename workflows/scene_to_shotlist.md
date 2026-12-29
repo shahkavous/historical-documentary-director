@@ -11,4 +11,4 @@ Use for a single narration sentence or "how do I shoot this one beat?".
 7. Adapter prompt: translate the same decisions into the target adapter's prompt template (positive phrasing, Negative field, continuity line, reference binding).
 8. One rejected alternative for this beat + reason, and a coverage note for edit (what extra frame to grab if batch-generating).
 
-No `timeline.json` required for a single still; add one only when timing matters. Keep the Sentence as 3–15 words in the input language.
+No `timeline.json` required for a single still; add one only when timing matters. Keep the Sentence within the active `SYSTEM_PROMPT.md` limit: Persian normally 5–12 words, maximum 15; otherwise 3–15 words in the input language.

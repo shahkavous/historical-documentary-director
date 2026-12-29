@@ -1,0 +1,94 @@
+{
+  "stage": "research_and_compact_scene_decisions",
+  "date": "2026-11-29",
+  "source_sha256": "118265ebcdba9001bd9806c33b32d646b299358b31b90ff312fa63f7615f8478",
+  "source_characters": 2717,
+  "source_register_entries": 19,
+  "downloaded_images": 6,
+  "individually_reviewed_images": 6,
+  "negative_reference_count": 1,
+  "cloud_document_modified": false,
+  "user_character_references_confirmed": false,
+  "backup": "v17 requested; latest-backup.json is completion authority",
+  "sequences": {
+    "A": 9,
+    "B": 8,
+    "C": 11,
+    "D": 6,
+    "E": 8,
+    "F": 13
+  },
+  "active_frame_count": 55,
+  "narration_split": {
+    "E3": [
+      "3.1",
+      "3.2"
+    ]
+  },
+  "all_scenes_approved": false,
+  "new_ai_images_generated": false,
+  "latest_revisions": [
+    "B5",
+    "E3.1",
+    "E3.2",
+    "E6",
+    "F4",
+    "F9",
+    "F11",
+    "F12"
+  ],
+  "files": [
+    {
+      "path": "00_SOURCE_NARRATION.md",
+      "sha256": "118265ebcdba9001bd9806c33b32d646b299358b31b90ff312fa63f7615f8478"
+    },
+    {
+      "path": "01_RESEARCH_REQUIREMENTS.md",
+      "sha256": "1e53e934154ddbf9522b2190dc738aaf138cfeb2d852dcdcc1e4e307eeeb893d"
+    },
+    {
+      "path": "06_SOURCE_REGISTER.md",
+      "sha256": "cd1a8b0dab2c8f1a2b69894baf5408cab925bdcd7543500cedd4925d793b1a36"
+    },
+    {
+      "path": "07_SECTION_DECISIONS.md",
+      "sha256": "a17ed4eaede87286c23204d2930998d084e6e3b486f9f251d593f2eaec4e3543"
+    },
+    {
+      "path": "README.md",
+      "sha256": "7a4a735c01d301810daf120a38893e196331397ae32a1ce952645b8088827536"
+    },
+    {
+      "path": "references/01_fath_ali_shah_vam.jpg",
+      "sha256": "4b12298f2c3e2e06f694bb112d0a231c7f9719b035aebebea80d30d92b23b844"
+    },
+    {
+      "path": "references/02_abbas_mirza_iamm.jpg",
+      "sha256": "a711b2045c2e9f4cc3f8a1990cb831ec8e9000f6462a9db9af7b76136da947a8"
+    },
+    {
+      "path": "references/03_mahd_olya_archive.jpg",
+      "sha256": "ceb8fa73c25204c5cb1269d45b2237a250ca890f733de37baef15d0e978628da"
+    },
+    {
+      "path": "references/04_golestan_1813_map.jpg",
+      "sha256": "a71089f893ac8babbb9533c7d8457bdcd4681ff82926c18c078470efa5624162"
+    },
+    {
+      "path": "references/05_naser_later_1871_negative.webp",
+      "sha256": "cde3b364e6b62e43c7fa059e1ecdcb2b78b1a560ac961ef8e7051217d66c39fa"
+    },
+    {
+      "path": "references/06_fin_plan_archnet.jpg",
+      "sha256": "c7aee9e025d27eed0d44f72a6b209a867d5d23c748e5f20f418c6b62b6dfa4f7"
+    },
+    {
+      "path": "references/manifest.json",
+      "sha256": "3fff7f3f3ab61b3a0ab9fc5f3661860e9449c6410e428325ec878c96c2c9e0cc"
+    },
+    {
+      "path": "register-research.py",
+      "sha256": "eb0efb4935092735d2d52264f8feb6175068e74ed241da8f802c1f5e94f97346"
+    }
+  ]
+}

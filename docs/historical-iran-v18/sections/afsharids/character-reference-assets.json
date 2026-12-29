@@ -1,0 +1,66 @@
+{
+  "allowed_age_markers": [
+    20,
+    30,
+    45,
+    50
+  ],
+  "marker_means": "selected available age reference, NOT exact historical age",
+  "assets": [
+    {
+      "path": "uploads/image-16.png",
+      "sha256": "2de839d670efb16f30928a828d2df200f8a2624af4af4c8d713eab012afea35e",
+      "bytes": 2822464,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "role": "User-supplied Nader character reference sheet",
+      "exact_age_mapping": "not explicitly confirmed for individual file"
+    },
+    {
+      "path": "uploads/image-17.png",
+      "sha256": "a99b4a7197ead5f6b7fa2bb050def8ad65ace55a90049ab9a2bfce2ecb2165cf",
+      "bytes": 2780137,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "role": "User-supplied Nader character reference sheet",
+      "exact_age_mapping": "not explicitly confirmed for individual file"
+    },
+    {
+      "path": "uploads/image-18.png",
+      "sha256": "2c9cd8349de27a327a200275ffe141ed4b4f91f6cb1c7ff9c0d9e7d540f5df7e",
+      "bytes": 2739122,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "role": "User-supplied Nader character reference sheet",
+      "exact_age_mapping": "not explicitly confirmed for individual file"
+    },
+    {
+      "path": "uploads/image-19.png",
+      "sha256": "1f4b3b801aca963f1341bddee3fbfb843bb6743651598f9fd81d2834698b2e37",
+      "bytes": 2816531,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "role": "User-supplied Nader character reference sheet",
+      "exact_age_mapping": "not explicitly confirmed for individual file"
+    },
+    {
+      "path": "uploads/image-20.png",
+      "sha256": "d65e90d3bb32ed7a919a6ec47d441b63ab4159ce508cf06e39cff99ceb356181",
+      "bytes": 2975393,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "role": "User-supplied Nader character reference sheet",
+      "exact_age_mapping": "not explicitly confirmed for individual file"
+    }
+  ]
+}

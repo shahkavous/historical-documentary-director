@@ -1,0 +1,50 @@
+[
+  {
+    "file": "02_pahlavi_cap_c1930.jpg",
+    "url": "https://www.iranicaonline.org/wp-content/uploads/2024/10/v5f7a014_f95_300.jpg",
+    "bytes": 31188,
+    "sha256": "23a23574e7f96eee32643125addfaf3869338d63f9e12ca25fb78f5264e7bbe5",
+    "width": 421,
+    "height": 641
+  },
+  {
+    "file": "03_mohammad_reza_1949.jpg",
+    "url": "https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/73/73-3137.jpg",
+    "bytes": 213200,
+    "sha256": "7a4bfb5b90cc4e39dd0a7993ac23c069814d0262d70606502f2484ec74854522",
+    "width": 800,
+    "height": 639
+  },
+  {
+    "file": "04_mosaddeq_us_visit_1951.jpg",
+    "url": "https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/66/66-8006.jpg",
+    "bytes": 148084,
+    "sha256": "9eb0f8322c602a41b5dab5cc8652be517e4e4cfa75530c92cc38ec99f406f0a7",
+    "width": 800,
+    "height": 637
+  },
+  {
+    "file": "05_women_demonstrators_1979.jpg",
+    "url": "https://www.iranicaonline.org/uploads/files/Clothing/v5f7a014_f96_300.jpg",
+    "bytes": 128421,
+    "sha256": "87135c80f5d6a103395368ea23986a310a84d024a8e9f8bcda16537501dd9731",
+    "width": 1221,
+    "height": 914
+  },
+  {
+    "file": "07_pahlavi_crown.jpg",
+    "url": "https://www.iranicaonline.org/uploads/files/Crown/v6f4a022_f29_300.jpg",
+    "bytes": 47268,
+    "sha256": "abe801e785b87b8234563c3328488b9c413eb55d05aea07c7832efc606ee7f8e",
+    "width": 421,
+    "height": 648
+  },
+  {
+    "file": "08_reza_shah_britannica_undated.jpg",
+    "url": "https://cdn.britannica.com/91/9591-050-0726A51D/Reza-Shah-Pahlavi-Iran.jpg",
+    "bytes": 138365,
+    "sha256": "8df02bf1bfd2e6919f0a9f14ee2112da134dd98f73e1dc8687282237c1165fc5",
+    "width": 999,
+    "height": 1600
+  }
+]

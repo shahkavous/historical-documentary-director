@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-29",
+  "status": "narration_and_compact_scene_decisions_saved",
+  "source_origin": "direct user message; original wording preserved, Markdown heading normalized to plain text",
+  "source_sha256": "34ee073d69b8918f24e451312054e0c8c21ad59841ec9c6b0990a81395621eb5",
+  "delivered_scenes": 15,
+  "latest_revisions": [
+    5,
+    7
+  ],
+  "all_scenes_approved": false,
+  "new_research_pack_completed": false,
+  "new_character_or_environment_sheet_confirmed": false,
+  "new_images_generated": false,
+  "remote_doc_edited": false,
+  "files": [
+    {
+      "path": "00_SOURCE_NARRATION.md",
+      "bytes": 958,
+      "sha256": "34ee073d69b8918f24e451312054e0c8c21ad59841ec9c6b0990a81395621eb5"
+    },
+    {
+      "path": "07_SECTION_DECISIONS.md",
+      "bytes": 9494,
+      "sha256": "fd051a9daa68dde81a0ede177c28b4e06975c48d7996f69e94106864bdf92eaa"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1499,
+      "sha256": "88ed56139159feb984c30e5cc6f39a570abeb32a7581bd4f688eaca3a4ded691"
+    }
+  ]
+}
