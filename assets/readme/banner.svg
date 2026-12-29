@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 410" width="1280" height="410" role="img" aria-labelledby="t d">
+<title id="t">Historical Documentary Director</title>
+<desc id="d">Persian narration to cinematic shot list to AI-ready prompts. A Claude Code skill with the sectioned Historical Iran v18 archive, from the Sasanians to the Pahlavis.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c2b2f"/><stop offset=".55" stop-color="#113b3e"/><stop offset="1" stop-color="#0a2226"/></linearGradient>
+<radialGradient id="glow" cx="1010" cy="190" r="330" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d9b77a" stop-opacity=".30"/><stop offset=".55" stop-color="#d9b77a" stop-opacity=".07"/><stop offset="1" stop-color="#d9b77a" stop-opacity="0"/></radialGradient>
+<pattern id="stars" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M28 6l6.4 15.6L50 28l-15.6 6.4L28 50l-6.4-15.6L6 28l15.6-6.4Z" fill="none" stroke="#ffffff" stroke-opacity=".045"/><path d="M28 12l11.3 4.7L44 28l-4.7 11.3L28 44l-11.3-4.7L12 28l4.7-11.3Z" fill="none" stroke="#ffffff" stroke-opacity=".03"/></pattern>
+<clipPath id="card"><rect width="1280" height="410" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1280" height="410" fill="url(#bg)"/>
+<rect width="1280" height="410" fill="url(#stars)"/>
+<rect width="1280" height="410" fill="url(#glow)"/>
+<rect x="0" y="0" width="7" height="410" fill="#d9b77a"/>
+</g>
+<rect x=".75" y=".75" width="1278.5" height="408.5" rx="25.5" fill="none" stroke="#d9b77a" stroke-opacity=".28" stroke-width="1.5"/>
+
+<!-- viewfinder + iwan line art -->
+<g fill="none" stroke="#e6cf9f" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke-width="2.4"><path d="M836 78v-26h26M1184 52h26v26M1210 286v26h-26M862 312h-26v-26"/></g>
+  <g stroke-width=".8" stroke-opacity=".35" stroke-dasharray="3 7"><path d="M960.7 52v260M1085.3 52v260M836 138.7h374M836 225.3h374"/></g>
+  <g stroke-width="1.5">
+    <circle cx="1023" cy="150" r="88" stroke-opacity=".35"/>
+    <path d="M872 296h302"/>
+    <path d="M934 296V112h178v184"/>
+    <path d="M946 296V124h154v172" stroke-opacity=".6"/>
+    <path d="M962 296V206q0-44 61-78q61 34 61 78v90"/>
+    <path d="M976 296V210q0-34 47-62q47 28 47 62v86" stroke-opacity=".6"/>
+    <path d="M928 112h190M940 102h166M934 112v-10M1112 112v-10"/>
+    <path d="M896 296V168h38M1112 168h38v128"/>
+    <path d="M904 296v-74q0-16 11-22q11 6 11 22v74M1120 296v-74q0-16 11-22q11 6 11 22v74"/>
+    <path d="M890 168h44M1112 168h44"/>
+    <path d="M1023 296v-52M1010 296v-40q0-8 13-14q13 6 13 14v40" stroke-opacity=".7"/>
+  </g>
+  <g stroke-width="1.2" stroke-opacity=".8"><path d="M1013 182h20M1023 172v20"/></g>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" fill="#e6cf9f" fill-opacity=".85" letter-spacing="1.4">
+  <text x="852" y="74">16:9 · EYE LEVEL</text>
+  <text x="1194" y="74" text-anchor="end">SCENE 01</text>
+  <text x="852" y="304" font-size="10">ONE SENTENCE</text>
+  <text x="1194" y="304" text-anchor="end" font-size="10">ONE SCENE</text>
+</g>
+
+<!-- copy -->
+<g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif">
+  <rect x="64" y="58" width="13" height="13" rx="3" fill="#d9b77a"/>
+  <text x="88" y="70" font-size="13.5" font-weight="600" letter-spacing="3.2" fill="#d9b77a">CLAUDE CODE SKILL  ·  HISTORICAL IRAN ARCHIVE v18</text>
+  <text x="62" y="148" font-family="Georgia,'Iowan Old Style','Times New Roman',serif" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="-.6">Historical Documentary</text>
+  <text x="62" y="210" font-family="Georgia,'Iowan Old Style','Times New Roman',serif" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="-.6">Director</text>
+  <text x="64" y="262" font-size="20.5" fill="#d6e7e3">Persian narration  →  cinematic shot list  →  AI-ready prompts</text>
+  <text x="64" y="296" font-family="Georgia,'Iowan Old Style','Times New Roman',serif" font-size="17.5" font-style="italic" fill="#d9b77a">Story before spectacle — every frame has a reason.</text>
+</g>
+
+<!-- timeline -->
+<path d="M64 356H1216" stroke="#d9b77a" stroke-opacity=".45" stroke-width="1.2"/>
+<circle cx="104.0" cy="356" r="3.2" fill="#d9b77a"/><text x="104.0" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">SASANIANS</text><circle cx="186.5" cy="356" r="3.2" fill="#d9b77a"/><text x="186.5" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">TAHIRIDS</text><circle cx="268.9" cy="356" r="3.2" fill="#d9b77a"/><text x="268.9" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">SAFFARIDS</text><circle cx="351.4" cy="356" r="3.2" fill="#d9b77a"/><text x="351.4" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">SAMANIDS</text><circle cx="433.8" cy="356" r="3.2" fill="#d9b77a"/><text x="433.8" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">BUYIDS</text><circle cx="516.3" cy="356" r="3.2" fill="#d9b77a"/><text x="516.3" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">GHAZNAVIDS</text><circle cx="598.8" cy="356" r="3.2" fill="#d9b77a"/><text x="598.8" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">SELJUQS</text><circle cx="681.2" cy="356" r="3.2" fill="#d9b77a"/><text x="681.2" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">MONGOLS</text><circle cx="763.7" cy="356" r="3.2" fill="#d9b77a"/><text x="763.7" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">ILKHANIDS</text><circle cx="846.2" cy="356" r="3.2" fill="#d9b77a"/><text x="846.2" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">SAFAVIDS</text><circle cx="928.6" cy="356" r="3.2" fill="#d9b77a"/><text x="928.6" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">AFSHARIDS</text><circle cx="1011.1" cy="356" r="3.2" fill="#d9b77a"/><text x="1011.1" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">ZANDS</text><circle cx="1093.5" cy="356" r="3.2" fill="#d9b77a"/><text x="1093.5" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">QAJARS</text><circle cx="1176.0" cy="356" r="3.2" fill="#d9b77a"/><text x="1176.0" y="381" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue','Noto Sans',Arial,sans-serif" font-size="9.8" letter-spacing=".9" fill="#9fbab5">PAHLAVIS</text>
+</svg>

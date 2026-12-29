@@ -9,6 +9,7 @@ All notable changes to this skill are documented here.
 - Added section-aware navigation, late Sasanian and Tahirid/Saffarid decision registers, and updated segmentation/audit workflows.
 - Added `docs/historical-iran-v18/`: professional Persian overview, section register, 12 section folders with documented research/decision gaps, reference metadata, media policy and sanitized verification manifest.
 - Preserved `docs/narration-full.txt` byte-for-byte against the v18 export. No image binaries, private uploads, backup ZIPs, remote story edits or new AI media were published/generated.
+- README v3: new front page with SVG banner and pipeline diagram (`assets/readme/`), "What's new" summary, at-a-glance figures, full 16-section v18 coverage table, reading order, all 26 principles, validation results, media/rights table, known gaps and an expanded Persian guide.
 
 ## [1.0.0] — 2026-11-30
 

@@ -1,76 +1,121 @@
 <div align="center">
 
-# 🎬 Historical Documentary Director
+<img src="assets/readme/banner.svg" width="100%" alt="Historical Documentary Director — Persian narration → cinematic shot list → AI-ready prompts">
 
 ### روایت تاریخی ← شات‌لیست سینمایی ← پرامپت آماده‌ی تولید
-**Persian narration → cinematic shot list → AI‑ready production prompts**
 
-*Story before spectacle — every frame has a reason.*
+**A Claude Code skill that turns historical narration into a production-ready shot list —<br>one self-contained, period-accurate, cinematographically motivated scene per sentence.**
 
-![Claude Code Skill](https://img.shields.io/badge/Claude_Code-Skill-D97757?style=for-the-badge)
-![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge)
-![Input](https://img.shields.io/badge/Input-Persian_%7C_English-2ea44f?style=for-the-badge)
-![Output](https://img.shields.io/badge/Scenes-English-8957e5?style=for-the-badge)
+[![Claude Code Skill](https://img.shields.io/badge/Claude_Code-Skill-D97757?style=for-the-badge)](SKILL.md)
+[![CI](https://img.shields.io/github/actions/workflow/status/shahkavous/historical-documentary-director/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/shahkavous/historical-documentary-director/actions/workflows/ci.yml)
+[![Archive](https://img.shields.io/badge/Archive-v18_verified-17665E?style=for-the-badge)](docs/historical-iran-v18/README.md)
+[![Sections](https://img.shields.io/badge/Sections-16-AD8550?style=for-the-badge)](docs/historical-iran-v18/SECTION_REGISTER.md)
+[![License](https://img.shields.io/badge/License-Apache_2.0-0969DA?style=for-the-badge)](LICENSE)
 
-**Nano Banana · VEO · Runway · Kling · Luma · Blender · Physical crew**
+**Nano Banana · Veo · Runway · Kling · Luma · Blender · Physical crew**
 
-[Quick start](#-quick-start) · [Output format](#-output-format) · [How it thinks](#-how-it-thinks) · [Adapters](#-adapters) · [Examples](#-examples) · [Validation](#-validation)
+[Quick start](#-quick-start) ·
+[Output contract](#-output-contract) ·
+[v18 coverage](#-historical-iran-v18-coverage) ·
+[How it thinks](#-how-it-thinks) ·
+[Adapters](#-adapters-and-modes) ·
+[Validation](#-validation-and-ci) ·
+[راهنمای فارسی](#fa)
 
 </div>
 
 ---
 
-## ✨ What is this?
+## 🆕 What's new
 
-A professional **Claude Code skill** that turns Persian (or English) historical narration into a production‑ready English shot list — **one self‑contained, historically accurate, cinematographically motivated scene per sentence**. Built for documentary creators who generate stills in Nano Banana / VEO / Runway / Kling / Luma and finish in edit.
+> [!NOTE]
+> **2026-12-29 — the verified v18 project archive is now part of this repository.**
+> The skill at the repository root is unchanged in purpose; what grew is the documented production knowledge around it.
 
-| | Principle | Meaning |
+| Area | What changed | Where |
 |---|---|---|
-| 📜 | **Fidelity first** | Segmentation preserves every name, date and event. No plot invention, no anachronism. |
-| 🏛️ | **Visual reconstruction** | Period‑accurate environment, architecture, props, light, texture and camera — inside the established era only. |
-| 👤 | **Character‑reference workflow** | No costume or face description for named characters (you supply image references); focus on posture, action, micro‑expression. |
-| ✅ | **Proven in production** | Flagship example: the **Sasanian opening** (scenes 1–9, user‑approved 2026‑11‑29) with per‑scene Nano Banana prompts, a shot list and a validated `timeline.json`. *(Generated stills are not included in this repo.)* |
+| **Sectioned archive** | 16 documented sections from the Sasanian opening to the Pahlavis, with 12 dynasty dossiers: source narration, claim checks, places, architecture, material culture, sources and compact production decisions. | [Archive guide](docs/historical-iran-v18/README.md) |
+| **Active specification** | `SYSTEM_PROMPT.md` is the active v18 spec: Persian brevity rule (normally 5–12 words, maximum 15) and conditional, intentionally empty soldier / flag reference slots. The earlier text is kept as a snapshot. | [Specification](prompts/historical-documentary/SYSTEM_PROMPT.md) · [earlier snapshot](prompts/historical-documentary/SYSTEM_PROMPT_BEFORE_BREVITY_RULE.md) |
+| **Navigation** | Section-aware brief and index; scene numbering resets per section. | [Brief](prompts/historical-documentary/CURRENT_BRIEF.md) · [Index](prompts/historical-documentary/PROJECT_INDEX.md) |
+| **Decision registers** | New late Sasanian and Tahirid / Saffarid registers, next to the Sasanian opening and Armenia notes. | [Section notes](prompts/historical-documentary/) |
+| **Verification** | Sanitised manifest of the v18 snapshot: 351 source files, 95 verified images, three complementary archives with matching hashes. | [Verification](docs/historical-iran-v18/VERIFICATION.json) |
+| **Media policy** | Text, research, decisions, metadata and hashes are published. Image binaries, private uploads and backup archives are not. | [Media policy](docs/historical-iran-v18/MEDIA_POLICY.md) |
+
+Full history: [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
 
-## 🧭 The pipeline in 60 seconds
+## ✨ Overview
 
-```mermaid
-flowchart LR
-    A["📖 Persian narration<br/>history · battle · court · road"] --> B["✂️ Segmentation<br/>5–12 target · max 15 · cause→effect kept"]
-    B --> C["📝 Sentence line<br/>+ English Scene with Visual Anchor"]
-    C --> D["🖼️ Reference roles<br/>character · palace · soldier/flag"]
-    D --> E["🎥 Cinematography<br/>shot · lens · light · blocking"]
-    E --> F["🔌 Adapter<br/>Nano Banana / VEO / Runway / …"]
-    F --> G["✅ Prompts + blueprint<br/>+ timeline.json (cdcheck-clean)"]
-```
+**Historical Documentary Director** is built for documentary creators who generate stills or clips with AI tools and finish in the edit. You give it narration; it returns a numbered `Sentence / Scene` list in which every scene can be generated on its own, belongs to a defensible era, and has a stated reason for its camera.
 
-> 📌 `SYSTEM_PROMPT.md` is the **active v18 authoritative task spec** — user additions are preserved; this README never rewrites it.
+| | Principle | What it means in practice |
+|:-:|---|---|
+| 📜 | **Fidelity first** | Segmentation preserves every name, date and event. No invented plot, no silent historical correction, no anachronism. |
+| 🏛️ | **Visual reconstruction** | Environment, architecture, props, light and texture stay inside the established era. Symbolic reconstructions are labelled as such. |
+| 👤 | **Character-reference workflow** | Named characters are never re-described — you supply the reference sheet; the scene describes posture, action, eyeline and micro-expression. |
+| 🎥 | **Motivated camera** | No move, lens or zoom "because it looks cinematic". Every choice has a reason and consecutive scenes never repeat the same camera. |
+| ✅ | **Honest status** | Requested, delivered, approved-in-writing and approved-as-image are recorded separately. A frame count is never an approval. |
+
+### At a glance
+
+| Area | Figures |
+|---|---|
+| **Skill engine** | 26 non-negotiable principles · 6 workflows · 9 modes · 6 target adapters |
+| **Historical coverage** | 16 documented sections · 12 dynasty dossiers · 132 archive text and metadata files |
+| **Research trail** | 59 research-image records across 10 dossiers (metadata only) · per-section source registers |
+| **Source narration** | [`docs/narration-full.txt`](docs/narration-full.txt) — 67,508 bytes, byte-identical to the v18 export |
+| **Validator** | [`scripts/cdcheck.py`](scripts/cdcheck.py) — Python standard library only, no network access |
+| **Languages** | Persian or English narration in · English scenes out · Persian-first documentation for the archive |
 
 ---
 
-## 📐 Output format
+## 🧭 Pipeline
 
-Every numbered item is exactly **two lines**:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/pipeline-dark.svg">
+  <img src="assets/readme/pipeline-light.svg" width="100%" alt="Pipeline: narration → segmentation → Sentence + Scene → reference roles → cinematography → adapter → deliver and validate">
+</picture>
+
+> [!IMPORTANT]
+> [`SYSTEM_PROMPT.md`](prompts/historical-documentary/SYSTEM_PROMPT.md) is the **authoritative task specification**. This README summarises it and never replaces it — when the two differ, the specification wins.
+
+---
+
+## 📐 Output contract
+
+Every numbered item is exactly **two lines**, with one blank line between items and no intro or outro text:
 
 ```text
-[N] | Sentence: <same language as input; Persian target: 5–12, max 15>
-- Scene: (Camera Angle) [Civilization | Year | Subject | Location] <English scene>
+N | Sentence: <the segment as authored, in the input language>
+- Scene: (Camera Angle) [Civilization | Period | Subject Context | Location] <English scene>
 ```
 
-| Marker | Rule |
+A real item from the approved [Sasanian opening](examples/sasanian_opening/shot_list.md):
+
+```text
+1 | Sentence: اردشیر بنیان حکومتی نو را آغاز کرد.
+- Scene: (Medium shot, eye level) [Sasanian Empire | 224 CE | 👨 Ardashir on the royal dais | 🏛️ Palace of Ardashir royal hall] 👨 Ardashir stands near the dais inside 🏛️ Palace of Ardashir royal hall, framed knees-up at eye level, weight settled with hands lightly resting at his sides as he looks slightly past camera; the hall's vaulted stone, carved openings and dais steps recede behind him but do not dwarf the figure; warm late-afternoon light through high openings rakes the stone texture, cool shadow fills the opposite wall; deep focus keeps both figure and hall legible.
+```
+
+| Element | Rule |
 |---|---|
-| 👨 / 👩 | First mention of a character per Scene marks identity (once per name per Scene; anchor + body = one count). |
-| 🏛️ | First mention per Scene marks a reference‑backed palace / environment (once per setting per Scene). |
-| ⚠️ | Markers never appear in `Sentence` lines and are never rendered as graphics. |
+| **Sentence** | Input language, original wording and order. Persian segments are normally **5–12 words, never more than 15**; split at a meaningful grammatical boundary without dropping a name, date or detail. |
+| **Visual Anchor** | Opens every Scene, in English: `(Camera) [Civilization \| Period \| Subject Context \| Location]`. Prefer the broadest defensible era over a false exact year. |
+| 👨 / 👩 | Marks a reference-backed named character — once per name per Scene (anchor and body count as one). |
+| 🏛️ | Marks a reference-backed palace or environment — once per setting per Scene, one coherent frame, never a collage. |
+| **Reference slots** | When Sasanian soldiers or flags are *visible*, the Scene ends with the exact empty slots `Sasanian Soldier Style:` and / or `Sasanian Flag Style:` (soldier first). They are left empty on purpose — you attach the reference. Never add soldiers or flags just to use a slot. The Safavid section applies the same pattern to Safavid / Qizilbash troops only. |
+| **Never** | Markers in `Sentence` lines, markers rendered as graphics, costume or face descriptions for named characters, plot the narration did not state. |
+
+Reports, blueprints and `timeline.json` are **opt-in** extras — see [`templates/`](templates/).
 
 ---
 
 ## 🚀 Quick start
 
-### 1 · Install (Claude Code)
+### 1 · Install
 
-Claude Code loads a skill from any folder that contains a `SKILL.md`. Clone this repo into your skills directory:
+Claude Code loads a skill from any folder that contains a `SKILL.md`. Clone the repository into your skills directory:
 
 ```bash
 # personal skill — available in every project
@@ -82,236 +127,405 @@ git clone https://github.com/shahkavous/historical-documentary-director.git \
   .claude/skills/historical-documentary-director
 ```
 
-Restart Claude Code (or open a new session) and the skill is picked up automatically from its `SKILL.md` triggers.
-To update later: `git -C ~/.claude/skills/historical-documentary-director pull`.
+Open a new Claude Code session and the skill is picked up from its `SKILL.md` triggers.
 
-### 2 · Minimal call
+```bash
+# verify the installation (optional)
+cd ~/.claude/skills/historical-documentary-director && python scripts/cdcheck.py selftest
+
+# update later
+git -C ~/.claude/skills/historical-documentary-director pull
+```
+
+> [!TIP]
+> Keep the folder name `historical-documentary-director`. The linter checks that the `name` in `SKILL.md` equals the folder name.
+
+### 2 · Ask for a shot list
 
 > «این روایت را به شات‌لیست تبدیل کن — خروجی طبق SYSTEM_PROMPT.md:»
 >
 > `در سال ۲۲۴ میلادی، اردشیر بابکان در نبرد هرمزدگان، اردوان چهارم را شکست داد.`
 
-Muse reads `SKILL.md` → loads only the referenced modules → returns the numbered `Sentence / Scene` list (narration language + English scenes).
+Claude reads `SKILL.md`, loads only the modules the request needs, and returns the numbered `Sentence / Scene` list — narration language for the sentence, English for the scene.
 
-### 3 · Add references
+Other ways to trigger it:
 
-The `uploads/` folder ships empty (only a README) — drop your own sheets into it, or tell Muse their paths, and declare them once:
+- `historical narration to shot list` · `turn my Persian history text into scenes`
+- `prompt for Nano Banana / Veo / Runway / Kling / Luma` for a historical shot
+- `review these historical stills — what to fix`
+- `make a historical documentary timeline`
+- or simply **"DoP this history narration"**
+
+### 3 · Bind your references
+
+[`uploads/`](uploads/README.md) ships empty on purpose. Drop your own sheets into it (or give their paths) and declare each one once:
 
 | File | Role in prompts |
 |---|---|
 | `uploads/اردشیر بابکان.png` | 👨 Ardashir — identity |
 | `uploads/کاخ اردشیر باباکان.jpg` | 🏛️ Palace of Ardashir — exterior |
 | `uploads/کاخ اردشیر بابکان محل شاه.jpg` | 🏛️ Palace of Ardashir — royal hall |
-| `uploads/سرباز ساسانی.jpg` | Sasanian equipment |
-| `uploads/ساسانیان.png` | Sasanian flag (as physical fabric) |
-| `uploads/image-1.png` … `image-11.png` | Cinematic style — composition only |
-| `uploads/image-12.png` | Surena death‑scene base (separate from the style refs) |
+| `uploads/سرباز ساسانی.jpg` | Sasanian equipment — not a face to clone |
+| `uploads/ساسانیان.png` | Sasanian flag — translated to physical fabric |
+| `uploads/image-1.png` … `image-11.png` | Cinematic style — composition, light and proximity only |
 
-> The skill enforces **reference roles**: composition / light / proximity references never leak into costume, symbols or geography of another era.
-> Surena / Orodes / Artabanus sheets exist separately — do not substitute style‑reference faces.
+Sheets you do not provide fall back to generic but defensible period staging. See [Reference workflow](#-reference-workflow).
 
----
+### 4 · Continue the Iran project
 
-## 🗣️ When to use
-
-Ask Muse to use this skill for:
-
-- `historical narration to shot list` · `turn my Persian history text into scenes`
-- `prompt for Nano Banana / VEO / Runway / Kling / Luma` for a historical shot
-- `shot list for Sasanian / Achaemenid / Parthian / Armenian` history
-- `review these historical stills — what to fix`
-- `make a historical documentary timeline`
-- or simply: **"DoP this history narration"**
-
-*Triggers in `SKILL.md` are intentionally English + Persian.*
+Working on the documented production rather than a new text? Follow the [reading order](#-reading-order) and open the section's `07_SECTION_DECISIONS.md` before writing a single scene.
 
 ---
 
-## 📚 The authoritative prompt
+## 📚 Reading order
 
-| File | Role |
-|---|---|
-| [`SYSTEM_PROMPT.md`](prompts/historical-documentary/SYSTEM_PROMPT.md) | **Active v18 authoritative** task spec: segmentation, language protocol, hallucination boundary, Visual Anchor, diversity rules, abstract‑visualization routes, output format, emoji rules and user additions. |
-| [`VISUAL_DIRECTION.md`](prompts/historical-documentary/VISUAL_DIRECTION.md) | Workflow + reference map + historical boundaries: which sheet does what, what not to invent. |
-| [`APPROVED_CREATIVE_LESSONS.md`](prompts/historical-documentary/APPROVED_CREATIVE_LESSONS.md) | What was actually approved, reusable camera/blocking principles, the 8‑point pre‑generation checklist. Read before new scenes. |
-| [`SASANIAN_SECTION_NOTES.md`](prompts/historical-documentary/SASANIAN_SECTION_NOTES.md) | Latest approved opening (scenes 1, 2A/2B, 3–9) and why. |
-| [`ARMENIA_SECTION_NOTES.md`](prompts/historical-documentary/ARMENIA_SECTION_NOTES.md) | Latest requested Armenia states (298 CE treaty ≠ 363, Tiridates seating, church vs court, …). |
-| [`CURRENT_BRIEF.md`](prompts/historical-documentary/CURRENT_BRIEF.md) / [`PROJECT_INDEX.md`](prompts/historical-documentary/PROJECT_INDEX.md) | Active quick brief and section-aware navigation for the v18 production workspace. |
-| [`LATE_SASANIAN_SECTION_NOTES.md`](prompts/historical-documentary/LATE_SASANIAN_SECTION_NOTES.md) / [`TAHIRID_SAFFARID_SECTION_NOTES.md`](prompts/historical-documentary/TAHIRID_SAFFARID_SECTION_NOTES.md) | Later Sasanian and Tahirid/Saffarid revision registers. |
-| [`Historical Iran v18 archive`](docs/historical-iran-v18/README.md) | Professional, sectioned research, decision and source-metadata archive. |
+The order the skill itself follows for historical work:
 
-> **Rule:** when generating a historical shot list, the **SYSTEM_PROMPT output format beats the skill's default report.** Extra formats are opt‑in only.
+| # | File | Why it is read |
+|:-:|---|---|
+| 1 | [`SKILL.md`](SKILL.md) | Routing, modes, targets and invocation rules. |
+| 2 | [`SYSTEM_PROMPT.md`](prompts/historical-documentary/SYSTEM_PROMPT.md) | **Authoritative v18 spec** — segmentation, language protocol, Visual Anchor, 1:1 mapping, hallucination boundary, camera diversity, abstract-visualisation routes, marker rules and user additions. |
+| 3 | [`VISUAL_DIRECTION.md`](prompts/historical-documentary/VISUAL_DIRECTION.md) | Workflow, reference map, historical boundaries, what not to invent. |
+| 4 | [`APPROVED_CREATIVE_LESSONS.md`](prompts/historical-documentary/APPROVED_CREATIVE_LESSONS.md) | What was actually approved, reusable camera and blocking principles, the pre-generation checklist. |
+| 5 | Section notes — [Sasanian opening](prompts/historical-documentary/SASANIAN_SECTION_NOTES.md) · [Armenia](prompts/historical-documentary/ARMENIA_SECTION_NOTES.md) · [late Sasanian](prompts/historical-documentary/LATE_SASANIAN_SECTION_NOTES.md) · [Tahirid / Saffarid](prompts/historical-documentary/TAHIRID_SAFFARID_SECTION_NOTES.md) | Latest staging and exclusions for those sections. |
+| 6 | [`PROJECT_INDEX.md`](prompts/historical-documentary/PROJECT_INDEX.md) + the section's `07_SECTION_DECISIONS.md` | Section-specific production state. Superseded versions must not be brought back. |
+
+For a fast re-entry, start with [`CURRENT_BRIEF.md`](prompts/historical-documentary/CURRENT_BRIEF.md).
 
 ---
 
-## 🧠 How it thinks
+## 🌍 Historical Iran v18 coverage
 
-Eight steps — the cinematography‑director engine, specialized for history:
+The verified v18 snapshot is consolidated into a sectioned text and metadata archive:
+**[start here](docs/historical-iran-v18/README.md)** · [section register](docs/historical-iran-v18/SECTION_REGISTER.md) · [section folders](docs/historical-iran-v18/sections/README.md) · [verification](docs/historical-iran-v18/VERIFICATION.json)
 
-| # | Step | Reads | Writes |
-|:-:|---|---|---|
-| 1 | **Understand** | `core/decision_engine.md` · `modes/historical_documentary.md` · adapter | Brief card (era, intent, refs, ratio 16:9) |
-| 2 | **Structure** | — | Beat map with word/meaning anchors |
-| 3 | **Emotion** | — | Dominant + secondary + intensity 0–5 |
-| 4 | **Visual strategy** | `core/visual_storytelling.md` · `colour/colour_direction.md` · `references/historical_boundaries.md` | Information ledger, see/hide, motifs, colour script, lens identity |
-| 5 | **Shot decisions** | Only the domain files each shot needs | Shot list (`templates/shot_blueprint.md`), one rejected alternative per key beat |
-| 6 | **Timing** | `direction/sequencing_and_rhythm.md` | `timeline.json` (`templates/timeline.schema.json`) |
-| 7 | **Validate** | `workflows/final_visual_audit.md` | `python scripts/cdcheck.py timeline timeline.json` → 0 errors |
-| 8 | **Deliver** | adapter | Per‑target prompts + Director's summary |
+| # | Section | Period | Recorded structure | Research records | Start here |
+|:-:|---|---|---|---|---|
+| 1 | **Sasanians — opening** | 3rd c. | Scenes 1, 2A/2B, 3–9 · written versions approved | — | [notes](prompts/historical-documentary/SASANIAN_SECTION_NOTES.md) · [example](examples/sasanian_opening/) |
+| 2 | **Armenia** | 3rd–4th c. | 10 written scenes | — | [notes](prompts/historical-documentary/ARMENIA_SECTION_NOTES.md) |
+| 3 | **Late Sasanians** | 4th–7th c. | Independent sequences: Shapur II, Kavad / Mazdak / Khosrow I, Khosrow II, Qadisiyyah, Nahavand, post-conquest bridge | — | [register](prompts/historical-documentary/LATE_SASANIAN_SECTION_NOTES.md) |
+| 4 | **Tahirids** | 9th c. | 7 delivered scenes | 5 research files | [dossier](docs/historical-iran-v18/sections/tahirids/README.md) |
+| 5 | **Saffarids** | 9th c. | 13 main beats · 3 and 4 split | — | [register](prompts/historical-documentary/TAHIRID_SAFFARID_SECTION_NOTES.md) |
+| 6 | **Samanids** | 9th–10th c. | 11 scenes | 6 images | [dossier](docs/historical-iran-v18/sections/samanids/README.md) |
+| 7 | **Buyids** | 10th–11th c. | 16 scenes | 8 images | [dossier](docs/historical-iran-v18/sections/buyids/README.md) |
+| 8 | **Ghaznavids** | 10th–12th c. | 14 frames · 5.1 / 5.2 | 6 images · 1 link-only | [dossier](docs/historical-iran-v18/sections/ghaznavids/README.md) |
+| 9 | **Seljuqs** | 11th–12th c. | 22 frames | 7 images | [dossier](docs/historical-iran-v18/sections/seljuqs/README.md) |
+| 10 | **Khwarazmshahs and the rise of the Mongols** | 13th c. | 27 initial frames with requested splits | 6 images | [dossier](docs/historical-iran-v18/sections/khwarazm-mongols/README.md) |
+| 11 | **Ilkhanids** | 13th–14th c. | 14 frames | 3 images | [dossier](docs/historical-iran-v18/sections/ilkhanids/README.md) |
+| 12 | **Safavids** | 16th–18th c. | Six sequences 9 / 9 / 13 / 20 / 9 / 19 = 79 frames | 5 images | [dossier](docs/historical-iran-v18/sections/safavids/README.md) |
+| 13 | **Afsharids** | 18th c. | A9 / B12 / C9 = 30 frames | 6 images · 5 user-sheet records | [dossier](docs/historical-iran-v18/sections/afsharids/README.md) |
+| 14 | **Zands** | 18th c. | 15 scenes | — | [dossier](docs/historical-iran-v18/sections/zands/README.md) |
+| 15 | **Qajars** | 18th–20th c. | A9 / B8 / C11 / D6 / E8 / F13 = 55 frames | 6 images · source register | [dossier](docs/historical-iran-v18/sections/qajars/README.md) |
+| 16 | **Pahlavis** | 20th c. | A6 / B10 / C8 / D8 / E5 / F6 / G8 / H7 / I5 = 63 frames | 6 images · 21 sources | [dossier](docs/historical-iran-v18/sections/pahlavis/README.md) |
 
-**Short paths:** one scene → `workflows/scene_to_shotlist.md` · critique frames → `core/visual_analysis.md`
-
-### Non‑negotiable principles
-
-1. No camera move without a motivation (FOLLOW / REVEAL / APPROACH / WITHDRAW / RELATE / ORIENT / SUBJECTIVE / RHYTHM).
-2. No zoom "for energy" — zoom is looking, dolly is entering space.
-3. Shallow DOF is budgeted, never default.
-4. Distance first, then lens — say why.
-5. Never mix physical/virtual instructions; name the target.
-6. Never assume an AI tool supports an instruction — check the adapter matrix.
-7. Never repeat the same camera in consecutive scenes; no 2–3‑shot loops.
-8. If era / location / identity is unknown — **ask**, don't fabricate.
+> [!WARNING]
+> **Read the numbers correctly.** Counts belong to their own section or sequence and are not meant to be added together. Splits such as 3.1 / 3.2 never renumber the scenes after them. A recorded frame is **not** an approved image, and "research records" are metadata — the image files themselves are not in this repository.
 
 <details>
-<summary><b>✔️ Pre‑generation checklist (from APPROVED_CREATIVE_LESSONS)</b></summary>
+<summary><b>What a dynasty dossier contains</b></summary>
 
-1. One beat, one visible instant?
-2. Dominant subject clear and unobstructed?
-3. Camera / orientation consistent?
-4. Distinct FG / MG / BG jobs?
-5. Scale readable?
-6. Anatomy and action plausible for animation?
-7. Reference roles explicit, no invented certainty?
-8. Approved parts preserved?
+<br>
+
+| File | Content |
+|---|---|
+| `00_SOURCE_NARRATION.md` | The source text for the section, without silent historical correction. |
+| `01` … `06` | Claim check or historical review, timeline and places, architecture and environments, people and material culture, reference catalogue, sources and checklist. |
+| `07_SECTION_DECISIONS.md` | Latest compact production decisions and the versions they supersede. |
+| `manifest.json` in the section's `references/` folder | Image metadata: source URL, dimensions, SHA-256, usage limits and probable rights. |
+| `verification.json` | Integrity of the source file and status of the research / production stage. |
+
+The structure is not identical everywhere — the exceptions are listed under [Status and known gaps](#-status-and-known-gaps).
 
 </details>
 
 ---
 
-## 🖼️ Reference workflow
+## 🧠 How it thinks
+
+Eight steps — a cinematography-director engine specialised for history ([`workflows/narration_to_shotlist.md`](workflows/narration_to_shotlist.md)):
+
+| # | Step | Reads | Produces |
+|:-:|---|---|---|
+| 1 | **Understand** | `core/decision_engine.md` · `core/historical_fidelity.md` · `core/segmentation.md` · mode · adapter | Brief card: intent, era bounds, reference inventory, ratio, target |
+| 2 | **Structure** | — | Beat map with a word / meaning anchor per segment |
+| 3 | **Emotion** | — | Dominant + secondary emotion, intensity 0–5 per beat |
+| 4 | **Visual strategy** | `core/visual_storytelling.md` · `colour/colour_direction.md` · `references/historical_boundaries.md` | Information ledger, see / hide, motifs, colour script, lens identity |
+| 5 | **Shot decisions** | Only the domain files each shot needs | Shot list, one rejected alternative on key beats |
+| 6 | **Timing** | `direction/sequencing_and_rhythm.md` | `timeline.json` against `templates/timeline.schema.json` |
+| 7 | **Validate** | `workflows/final_visual_audit.md` | `python scripts/cdcheck.py timeline timeline.json` → 0 errors |
+| 8 | **Deliver** | adapter | Per-target prompts + director's summary |
+
+**Short paths:** one sentence → [`workflows/scene_to_shotlist.md`](workflows/scene_to_shotlist.md) · critique frames → [`core/visual_analysis.md`](core/visual_analysis.md)
+
+<details>
+<summary><b>The 26 principles that never bend</b></summary>
+
+<br>
+
+**From the cinematography engine**
+
+1. No camera movement without a listed motivation — FOLLOW / REVEAL / APPROACH / WITHDRAW / RELATE / ORIENT / SUBJECTIVE / RHYTHM.
+2. No zoom "for energy" — zoom is looking, dolly is entering space.
+3. Shallow depth of field is budgeted, never default.
+4. Thirds is one option, chosen for a meaning.
+5. Distance first, then lens — say why.
+6. Narrative clarity over visual complexity.
+7. No cut without a reason: new information, emotion, time or rhythm.
+8. Check spatial and visual continuity on every consecutive pair.
+9. Never mix physical and virtual instructions; name the target.
+10. Never assume an AI tool supports an instruction — check the adapter matrix.
+11. Never invent facts, films, scenes or sources. Unknown means saying so.
+12. No single house look across genres.
+13. Avoid pattern loops; log alternatives on key beats.
+14. Decide what is seen, and when.
+15. Decide what stays hidden, and until when.
+16. Explain the important choices.
+17. Label TECHNICAL versus CREATIVE.
+18. Keep the user's narrative intent.
+
+**Historical additions**
+
+19. Segment by meaning, not by time — cause → effect preserved, zero omission.
+20. The Visual Anchor is mandatory and uses the most accurate defensible era.
+21. Never describe costume, face or hair for named characters.
+22. Reference-backed environments appear as one coherent frame; preserve the sheet's layout.
+23. Reference hygiene — each sheet has one role; style references never overwrite period costume, symbols or geography.
+24. No consecutive camera repeat and no 2–3-shot loop; vary scale, height and movement like an editor.
+25. Focal sync — the dominant subject of the camera is the grammatical subject or core action of the sentence.
+26. Ask before fabricating. If era, location or identity cannot be grounded, ask.
+
+Source: [`SKILL.md`](SKILL.md).
+
+</details>
+
+<details>
+<summary><b>Pre-generation checklist</b></summary>
+
+<br>
+
+1. One beat, one visible instant?
+2. Dominant subject clear and unobstructed?
+3. Camera and orientation consistent?
+4. Distinct foreground / midground / background jobs?
+5. Scale readable?
+6. Anatomy and action plausible for animation?
+7. Reference roles explicit, no invented certainty?
+8. Approved parts preserved?
+
+Source: [`APPROVED_CREATIVE_LESSONS.md`](prompts/historical-documentary/APPROVED_CREATIVE_LESSONS.md).
+
+</details>
+
+---
+
+## 🎯 Reference workflow
 
 | Reference type | Used for | Never used for |
 |---|---|---|
-| **Character sheet** | Identity only (posture / action) | Costume description |
-| **Environment sheet** | Layout, proportions, openings, fixed furnishings — one coherent frame | Collage |
-| **Soldier / flag** | Equipment and fabric | A face to clone, or a proven 224 CE design |
-| **Style refs** | Composition, light, proximity | Costume, symbols, geography |
+| **Character sheet** | Identity. The scene adds posture, action and eyeline. | A written costume, face or hair description |
+| **Environment sheet** | Layout, proportions, openings, fixed furnishings — one coherent frame | A collage, or a mix of periods |
+| **Soldier / flag sheet** | Equipment and fabric, attached to the empty reference slot | A face to clone, or proof of an exact dated design |
+| **Style references** | Composition, light, proximity | Costume, symbols or geography of another era |
+| **Research image** | Period comparison and negative examples of what came later | An approved production sheet, or a licence to republish |
 
 ---
 
-## 🔌 Adapters
+## 🔌 Adapters and modes
 
-Read **only** the one adapter you need.
+Read **only** the adapter for your target. The skill never emits an instruction the target cannot execute, and names the fallback.
 
 | Target | File | Primary use |
 |---|---|---|
-| 🍌 **Nano Banana / AI stills** | [`adapters/ai_stills.md`](adapters/ai_stills.md) | One still per narration segment, 16:9, reference‑conditioned |
-| 🎞️ **AI video** (Veo / Runway / Kling / Luma) | [`adapters/ai_video.md`](adapters/ai_video.md) | One continuous camera + action per generation; Veo/Runway/Kling matrices included |
-| 🧊 **Blender virtual camera** | [`adapters/blender.md`](adapters/blender.md) | Focal length, sensor, DOF, keyframes |
-| 🎨 **2D / motion graphics** | [`adapters/motion_graphics_2d.md`](adapters/motion_graphics_2d.md) | `cam()` calls, scales, eases |
+| 🍌 **AI stills** — Nano Banana | [`adapters/ai_stills.md`](adapters/ai_stills.md) | One still per narration segment, 16:9, reference-conditioned · **default for historical work** |
+| 🎞️ **AI video** — Veo / Runway / Kling / Luma | [`adapters/ai_video.md`](adapters/ai_video.md) | One continuous camera + action per generation |
+| 🧊 **Blender / 3D** | [`adapters/blender.md`](adapters/blender.md) | Focal length, sensor, depth of field, keyframes |
+| 🎨 **2D motion graphics** | [`adapters/motion_graphics_2d.md`](adapters/motion_graphics_2d.md) | `cam()` calls, scales, eases |
 | 🎥 **Physical crew** | [`adapters/physical_camera.md`](adapters/physical_camera.md) | Lens, rig, stop, lighting setup |
-| ✂️ **Edit (Resolve)** | [`adapters/edit_resolve.md`](adapters/edit_resolve.md) | Cut list, punch‑ins, J/L, speed ramps |
+| ✂️ **Edit only** — Resolve | [`adapters/edit_resolve.md`](adapters/edit_resolve.md) | Cut list, punch-ins, J / L cuts, speed ramps |
 
-**Common rules:** positive phrasing only · one shot = one generation · strict negative‑prompt field · continuity sheet pasted into every prompt.
+**Modes** — [`historical_documentary`](modes/historical_documentary.md) is the default. Add a second mode only when it changes timing or framing: [shorts](modes/m01_shorts.md) · [long form](modes/m02_long_form.md) · [animation](modes/m03_animation.md) · [personal](modes/m04_personal.md) · [cinematic](modes/m05_cinematic.md) · [educational](modes/m06_educational.md) · [commercial](modes/m07_commercial.md) · [documentary / music](modes/m08_documentary_music.md).
 
 ---
 
-## 🗂️ Project structure
+## 📁 Repository structure
 
 ```text
 historical-documentary-director/
-├── SKILL.md                        # entry point — cites every module
-├── README.md                       # this file
-├── LICENSE                         # Apache-2.0 (upstream)
-├── prompts/historical-documentary/ # authoritative prompt + approved knowledge
-│   ├── SYSTEM_PROMPT.md            #   active v18 specification
-│   ├── VISUAL_DIRECTION.md
-│   ├── APPROVED_CREATIVE_LESSONS.md
-│   ├── SASANIAN_SECTION_NOTES.md
-│   ├── ARMENIA_SECTION_NOTES.md
-│   ├── CURRENT_BRIEF.md / PROJECT_INDEX.md
-│   ├── LATE_SASANIAN_SECTION_NOTES.md
-│   ├── TAHIRID_SAFFARID_SECTION_NOTES.md
-│   └── SYSTEM_PROMPT_BEFORE_BREVITY_RULE.md
-├── core/                           # fidelity, segmentation, decision, storytelling, analysis
-├── modes/                          # historical_documentary (+ shorts / long_form)
-├── workflows/                      # narration_to_shotlist, scene_to_shotlist, final_visual_audit …
-├── camera/ lighting/ colour/ focus/ composition/ direction/
-├── adapters/                       # ai_stills, ai_video, blender, …
-├── templates/                      # shot_blueprint, cinematography_report, timeline.schema.json
-├── references/                     # historical_boundaries, cinematographers, film_analysis, research_sources
+├── SKILL.md                          entry point — routing, runbook, principles
+├── README.md · CHANGELOG.md          front page and release history
+├── CONTRIBUTING.md · SECURITY.md     contribution rules and reporting
+├── LICENSE                           Apache-2.0
+│
+├── prompts/historical-documentary/   AUTHORITATIVE production knowledge
+│   ├── SYSTEM_PROMPT.md                active v18 task specification
+│   ├── SYSTEM_PROMPT_BEFORE_BREVITY_RULE.md   preserved earlier snapshot
+│   ├── VISUAL_DIRECTION.md             workflow, reference map, boundaries
+│   ├── APPROVED_CREATIVE_LESSONS.md    what was approved + reusable principles
+│   ├── CURRENT_BRIEF.md · PROJECT_INDEX.md    re-entry brief and navigation
+│   └── *_SECTION_NOTES.md              Sasanian · Armenia · late Sasanian · Tahirid/Saffarid
+│
+├── core/                             fidelity, segmentation, decision engine, storytelling, analysis
+├── workflows/                        narration → shot list, scene → shot list, final audit …
+├── modes/                            historical documentary + eight general modes
+├── adapters/                         AI stills, AI video, Blender, 2D, physical, edit
+├── camera/ lighting/ colour/ focus/ composition/ direction/      craft modules
+├── references/                       historical boundaries, research sources, cinematographers
+├── templates/                        shot blueprint, report, storyboard, timeline schema
+├── scripts/cdcheck.py                validator — selftest · lint · timeline
+│
 ├── examples/
-│   ├── sasanian_opening/           # approved scenes 1–9 + timeline.json (flagship)
-│   └── tears_of_steel/             # upstream demo (Blender Foundation, CC BY 3.0)
-├── scripts/cdcheck.py              # timeline validator (stdlib Python)
-├── uploads/                        # drop your reference sheets here
-└── docs/                           # provenance + narration-full.txt (full story, 67KB)
-    └── historical-iran-v18/         # sectioned v18 research, decisions + verification
+│   ├── sasanian_opening/               flagship: approved written scenes + prompts + timeline
+│   └── tears_of_steel/                 upstream demo (Blender Foundation, CC BY 3.0)
+├── examples_upstream/                unmodified upstream examples, validated in CI
+│
+├── docs/
+│   ├── historical-iran-v18/            sectioned v18 archive
+│   │   ├── README.md · SECTION_REGISTER.md · MEDIA_POLICY.md · VERIFICATION.json
+│   │   ├── sections/                   12 dynasty dossiers
+│   │   └── source/                     frozen v18 originals — provenance, not instructions
+│   ├── narration-full.txt              complete narration
+│   └── workspace-maintenance.json      provenance and upstream revision
+│
+├── uploads/                          your reference sheets — ships empty
+├── assets/readme/                    banner and diagram used by this page
+└── .github/                          CI workflow, issue and pull-request templates
 ```
 
 ---
 
-## 🗂️ Historical Iran v18 — sectioned project archive
+## 🎬 Examples
 
-The verified v18 Drive snapshot has been consolidated into a professional, sectioned text/metadata archive: [start here](docs/historical-iran-v18/README.md) · [section register](docs/historical-iran-v18/SECTION_REGISTER.md) · [verification](docs/historical-iran-v18/VERIFICATION.json).
+### Sasanian opening — flagship · [`examples/sasanian_opening/`](examples/sasanian_opening/)
 
-It includes the dynasty research packs and compact production decisions, while preserving the original narration in `docs/narration-full.txt`. Image binaries, private uploads, backup ZIPs and full chat history are **not** published; see [media policy](docs/historical-iran-v18/MEDIA_POLICY.md).
+Written scenes **1, 2A / 2B, 3–9** of the founding sequence, explicitly approved in writing on 2026-11-29. The folder holds the canonical [`shot_list.md`](examples/sasanian_opening/shot_list.md), the [brief](examples/sasanian_opening/brief.md) behind it, one copy-paste prompt per scene in [`nano_prompts/`](examples/sasanian_opening/nano_prompts/) and a validator-clean [`timeline.json`](examples/sasanian_opening/timeline.json). It demonstrates:
 
----
+- **Two prompts for one sentence** (Achaemenid remains *and* Sasanian order) — an explicit, approved exception to 1:1.
+- **Environment-sheet continuity** — palace exterior versus royal hall.
+- **Scale by staging** — formation, spacing and crop carry size; adjectives do not.
+- **Roadside Scene 9** — lateral foreground against a large inhabited background.
 
-## 🎞️ Examples
+Generated stills are **not** part of this repository; the approval covers the written staging.
 
-### ⭐ Sasanian opening (flagship) — [`examples/sasanian_opening/`](examples/sasanian_opening/)
+### Tears of Steel — upstream demo · [`examples/tears_of_steel/`](examples/tears_of_steel/)
 
-Approved written scenes **1, 2A/2B, 3–9** from the founding sequence (third‑century frontier, Ardashir‑era governance, frontier‑to‑Armenia transition). Demonstrates:
-
-- **Two prompts for one sentence** (Achaemenid remains *and* Sasanian grandeur) — an explicit approved exception to 1:1.
-- 🏛️ **Environment‑sheet continuity** — palace exterior vs. royal hall.
-- **Frontier vs. commander** scene‑number disambiguation.
-- **Roadside Scene 9** — lateral foreground / large‑city background composition.
-
-### Tears of Steel (upstream demo) — [`examples/tears_of_steel/`](examples/tears_of_steel/)
-
-Before/after vertical reframe of a 2.39:1 open‑movie scene: captions hold, OTS→single conversion, robot hidden until the cut, zero punch‑in on an 800 px source. Proves the engine on real footage.
+A before / after vertical reframe of a 2.39:1 open-movie scene: captions hold, over-the-shoulder becomes single, the reveal is kept for the cut, and there is no punch-in on an 800 px source. It proves the engine on real footage.
 
 ---
 
-## 🧪 Validation
+## 🧪 Validation and CI
 
 ```bash
-python scripts/cdcheck.py selftest      # package integrity
-python scripts/cdcheck.py lint          # style lint
+python scripts/cdcheck.py selftest
+python scripts/cdcheck.py lint .
 python scripts/cdcheck.py timeline examples/sasanian_opening/timeline.json
-python scripts/cdcheck.py timeline examples/tears_of_steel/timeline.json   # 0 errors, 1 DOF-budget warning
+python scripts/cdcheck.py timeline examples/tears_of_steel/timeline.json
 ```
 
----
+| Check | Expected result |
+|---|---|
+| `selftest` | `selftest ok` |
+| `lint .` | `lint: 0 errors` |
+| Sasanian opening timeline | `timeline: 0 errors, 0 warnings` |
+| Tears of Steel timeline | `timeline: 0 errors, 1 warnings` — a deliberate depth-of-field budget warning |
 
-## 🇮🇷 خلاصه به فارسی
-
-این پروژه یک **Skill برای Claude Code** است که روایت تاریخی فارسی را به شات‌لیست سینمایی تبدیل می‌کند: برای هر جمله یک صحنه‌ی انگلیسی مستقل، با دقت تاریخی و تصمیم‌های دوربین/نور/ترکیب‌بندی. خروجی برای Nano Banana، VEO، Runway، Kling، Luma، Blender و گروه فیلمبرداری آماده است.
-
-- **وفاداری تاریخی:** هیچ نام، تاریخ یا رویدادی حذف یا اختراع نمی‌شود.
-- **مرجع تصویری:** برای شخصیت‌های نام‌دار لباس و چهره توصیف نمی‌شود؛ تصویر مرجع را شما می‌دهید.
-- **هر حرکت دوربین دلیل دارد:** زوم «برای انرژی» ممنوع است.
-- **قالب خروجی:** `N | Sentence` به‌علاوه‌ی `- Scene` با Visual Anchor.
+Every push and pull request to `main` runs the same checks on Python 3.11 through [`ci.yml`](.github/workflows/ci.yml), together with the upstream timelines and a size guard that keeps `SKILL.md` under 500 lines.
 
 ---
 
-## 🙏 Attribution & history
+## 🔒 Media, rights and privacy
 
-- Engine, structure, adapters and 18 principles derive from **[cinematography-director](https://github.com/jayaprakash-pixel/cinematography-director)** by [Jayaprakash](https://github.com/jayaprakash-pixel) — Apache‑2.0. Upstream revision pinned in `docs/workspace-maintenance.json` (`0005e0ad8`). Upstream `.git`/`docs` demo media were replaced by provenance notes; scripts, templates, examples and the [Tears of Steel](https://mango.blender.org) demo remain with credit (Blender Foundation, CC BY 3.0).
-- **Historical task spec, approved lessons, reference doctrine and section notes** are the user's production knowledge (`prompts/historical-documentary/`). The active v18 additions are preserved; frozen source snapshots and the sectioned v18 archive are listed as provenance.
-- The approved scene‑08 still (Ardashir with his own cavalry) was the user's strongest commander/cavalry anchor; the image file itself is **not** included in this repo — only its prompt (`examples/sasanian_opening/nano_prompts/scene_08.txt`).
-- **No chat history, credentials or running environment** are included.
+| Published here | Not published here |
+|---|---|
+| Narration, research, compact production decisions | The 95 images verified in the v18 snapshot — research images, uploads, visual tests |
+| Reference metadata: file name, source URL, dimensions, SHA-256, limits | Character sheets and reference environments |
+| Hashes and counts of the v18 snapshot | Backup archives, caches, credentials, temporary files |
+| The skill, its validator and examples | The chat history and the complete archive of every scene prompt |
+
+A file name or hash in a manifest does **not** mean the binary is on GitHub, and access to an image is not a licence to republish it. The v18 update produced no AI-generated historical imagery and edited no remote document; the banner and diagram on this page are hand-written SVG. Details: [`MEDIA_POLICY.md`](docs/historical-iran-v18/MEDIA_POLICY.md).
+
+---
+
+## 🚧 Status and known gaps
+
+The archive records five separate states: **requested → selected → delivered in writing → approved in writing → approved as a generated image**. Only explicit statements are recorded; there is no blanket approval of any section.
+
+- **Tahirids** — five research files, but no separate source-narration file, decision file or image pack; shared decisions live in the Tahirid / Saffarid register.
+- **Zands** — source narration, decisions and verification only; no independent research pack.
+- **Samanids** — the source narration is kept inside `01_SCRIPT_CONTEXT_AND_CAUTIONS.md`.
+- **Qajars and Pahlavis** — no approved character sheets yet; Pahlavi army colours and insignia remain open research questions.
+- **Symbolic reconstructions** are staging choices, not proof that an event or ceremony took place.
+- **Source verification** — the archive documents state and structure. Before final production, re-check each section's sources and reference gaps; it does not replace archival work.
+
+---
+
+<a name="fa"></a>
+
+## راهنمای فارسی 🇮🇷
+
+<div dir="rtl">
+
+**«کارگردان مستند تاریخی»** یک Skill برای Claude Code است که روایت تاریخی فارسی یا انگلیسی را به شات‌لیست آمادهٔ تولید تبدیل می‌کند: برای هر جمله، یک صحنهٔ انگلیسی مستقل با دقت تاریخی و تصمیم‌های مستدل دوربین، نور و ترکیب‌بندی. خروجی برای ابزارهای Nano Banana, Veo, Runway, Kling, Luma, Blender و همچنین گروه فیلم‌برداری قابل استفاده است.
+
+### چه چیزی تازه است؟
+
+- **آرشیو بخش‌بندی‌شدهٔ v18** با ۱۶ بخش مستند از آغاز ساسانیان تا پهلوی و ۱۲ پروندهٔ پژوهشی: [شروع از اینجا](docs/historical-iran-v18/README.md)
+- **دستور فعال v18** با قاعدهٔ کوتاه‌نویسی فارسی (معمولاً ۵ تا ۱۲ واژه، حداکثر ۱۵) و اسلات‌های خالی و شرطی سرباز و پرچم: [`SYSTEM_PROMPT.md`](prompts/historical-documentary/SYSTEM_PROMPT.md)
+- **فهرست راهنمای بخش‌محور** و ثبت تصمیم‌های ساسانیان متأخر و طاهریان/صفاریان: [`PROJECT_INDEX.md`](prompts/historical-documentary/PROJECT_INDEX.md)
+- **سند اصالت و سیاست رسانه**: [`VERIFICATION.json`](docs/historical-iran-v18/VERIFICATION.json) · [`MEDIA_POLICY.md`](docs/historical-iran-v18/MEDIA_POLICY.md)
+
+### قواعد اصلی
+
+| قاعده | توضیح |
+|---|---|
+| **وفاداری به روایت** | هیچ نام، تاریخ یا رویدادی حذف، اضافه یا بی‌صدا اصلاح نمی‌شود. |
+| **قالب خروجی** | یک خط `N \| Sentence:` به زبان روایت و یک خط `- Scene:` به انگلیسی که با Visual Anchor آغاز می‌شود. |
+| **رفرنس شخصیت** | چهره، مو، لباس و زره شخصیت نام‌دار توصیف نمی‌شود؛ تصویر مرجع را شما می‌دهید. |
+| **دوربین مستدل** | هر حرکت دوربین دلیل دارد؛ زوم «برای انرژی» و تکرار دوربین در صحنه‌های پیاپی ممنوع است. |
+| **وضعیت تأیید** | درخواست، تحویل نوشتاری، تأیید نوشتاری و تأیید تصویر جدا ثبت می‌شوند. تعداد قاب، تأیید نیست. |
+
+### شروع سریع
+
+۱. مخزن را در پوشهٔ skillهای Claude Code کلون کنید (دستورها در [Quick start](#-quick-start)).<br>
+۲. روایت را بدهید و بنویسید: «این روایت را به شات‌لیست تبدیل کن — خروجی طبق SYSTEM_PROMPT.md».<br>
+۳. شیت‌های شخصیت و محیط را در `uploads/` بگذارید و نقش هر کدام را یک بار اعلام کنید.<br>
+۴. برای ادامهٔ پروژهٔ ایران، از [`CURRENT_BRIEF.md`](prompts/historical-documentary/CURRENT_BRIEF.md) شروع کنید و `07_SECTION_DECISIONS.md` همان بخش را بخوانید.
+
+### چه چیزی در مخزن نیست؟
+
+تصاویر باینری، شیت‌های شخصیت، فایل‌های بکاپ و تاریخچهٔ گفت‌وگو منتشر نشده‌اند؛ فقط متن، پژوهش، تصمیم‌های تولید، metadata و hash آمده است. جدول کامل بخش‌ها در [v18 coverage](#-historical-iran-v18-coverage) و در [ثبت بخش‌ها](docs/historical-iran-v18/SECTION_REGISTER.md) است.
+
+</div>
+
+---
+
+## 🤝 Contributing
+
+History fidelity matters more than cleverness. In short:
+
+- **Do not edit `SYSTEM_PROMPT.md`** in a pull request — propose changes through an issue.
+- One sentence, one scene. Never add plot the narration did not state.
+- Run the three validator commands before every pull request.
+- New historical regions go into `references/historical_boundaries.md` first, then into section notes.
+
+Full rules: [`CONTRIBUTING.md`](CONTRIBUTING.md) · Sensitive reports: [`SECURITY.md`](SECURITY.md) · Releases: [`CHANGELOG.md`](CHANGELOG.md)
+
+---
+
+## 🙏 Attribution
+
+- The engine, structure, adapters and the first 18 principles derive from **[cinematography-director](https://github.com/jayaprakash-pixel/cinematography-director)** by [Jayaprakash](https://github.com/jayaprakash-pixel), Apache-2.0. The pinned upstream revision is recorded in [`docs/workspace-maintenance.json`](docs/workspace-maintenance.json).
+- The [Tears of Steel](https://mango.blender.org) demo remains with credit to the Blender Foundation, CC BY 3.0.
+- The historical task specification, approved lessons, reference doctrine, section notes and the v18 archive are the author's own production knowledge.
+- No chat history, credentials or running environment are included.
 
 ## 📄 License
 
-Apache License 2.0 — see [LICENSE](LICENSE). This skill is the user's own production workspace unified into a reusable project — **not** an installation on your machine or a platform‑registered Arena skill until you install it. You can copy, modify and share it; keep the attribution above.
+[Apache License 2.0](LICENSE). You may copy, modify and share the skill; keep the attribution above. Research images referenced by the manifests keep their own rights and are not covered by this licence.
 
 <div align="center">
+<br>
 
-*Communicates in Persian by default; English inside every `Scene` line.*
-*Ask about model / duration / aspect ratio only when it materially changes the prompt.*
+*Communicates in Persian by default · English inside every `Scene` line*<br>
+*Story before spectacle — every frame has a reason.*
 
 </div>
