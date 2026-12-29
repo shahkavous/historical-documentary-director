@@ -1,0 +1,25 @@
+{
+  "source_document_id": "1aEqVfElZdiWjQS8u3FKZnkJI3TlugzFCFxtJAB-TnOM",
+  "source_method": "Fresh Drive text/plain export; found Safavid heading in current Doc with find_text; extracted through before Afsharid heading.",
+  "source_sha256": "193fa4f9c17d2cd968db0bd22dc1e5775486288cc3af8f9d991b5a72c574076e",
+  "source_characters": 3650,
+  "source_modified": false,
+  "remote_edits": false,
+  "scenes_written": true,
+  "generated_images": 0,
+  "downloaded_reference_images": 5,
+  "all_images_decoded_and_directly_viewed": true,
+  "character_refs_status": "Unconfirmed; user-held refs must take priority, no appearance design yet",
+  "backup_included": false,
+  "delivered_sequence_counts": {
+    "A_origins": 9,
+    "B_Ismail": 9,
+    "C_Chaldiran": 13,
+    "D_Abbas": 20,
+    "E_decline": 9,
+    "F_fall": 19
+  },
+  "blanket_final_approval": false,
+  "explicit_concept_approval": "F18 exactly three letters on table",
+  "backup_target": 14
+}

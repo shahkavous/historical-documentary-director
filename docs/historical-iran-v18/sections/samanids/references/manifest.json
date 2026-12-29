@@ -1,0 +1,98 @@
+[
+  {
+    "file": "01_mausoleum_2006.jpg",
+    "image_url": "https://iranturan.leiden.edu/wp-content/gallery/bukhara-samanid-mausoleum/DSC03995.JPG",
+    "source_page": "https://iranturan.leiden.edu/cities/bukhara/samanid-mausoleum-892-943-bukhara/",
+    "title": "Samanid dynastic mausoleum, Bukhara; modern restored condition, photo 2006",
+    "rights": "Elena Paskaleva; CC BY-NC-ND 4.0 as credited on source; reference only, no assumption of commercial reuse permission",
+    "date_context": "late ninth/tenth century; exact attribution debated; modern photograph",
+    "use_limit": "Architecture/material reference ONLY; not a palace; do not copy park or modern fittings",
+    "bytes": 664575,
+    "sha256": "f7ceeac28e1cf97853322ead62b6c4d6d6284d7aa8591cae959acdc33c59cee1",
+    "dimensions": [
+      1793,
+      1200
+    ],
+    "status": "downloaded_image_verified"
+  },
+  {
+    "file": "02_mausoleum_pre_restoration.png",
+    "image_url": "https://iranturan.leiden.edu/wp-content/gallery/bukhara/Buchara-38a.png",
+    "source_page": "https://iranturan.leiden.edu/cities/bukhara/samanid-mausoleum-892-943-bukhara/",
+    "title": "Historic postcard of Samanid mausoleum, image dated 1922–1934",
+    "rights": "Topography House named after Ivan Fedorov, per source; image-specific reuse rights not established",
+    "date_context": "1922–1934 photograph, not Samanid-period surroundings",
+    "use_limit": "Comparison with modern restored monument; not direct evidence of tenth-century cemetery or street",
+    "bytes": 3078830,
+    "sha256": "313b74dae138b3180f2cc999c1ea7efd21e46cf88ef1d205021d2f7b25a69c41",
+    "dimensions": [
+      786,
+      1200
+    ],
+    "status": "downloaded_image_verified"
+  },
+  {
+    "file": "03_bowl_65-106-2.jpg",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP120823.jpg",
+    "source_page": "https://www.metmuseum.org/art/collection/search/451802",
+    "title": "Bowl with Arabic Inscription; Met 65.106.2",
+    "rights": "Met collection image; item-level rights not independently checked; reference use, verify Open Access before publication",
+    "date_context": "tenth century; Nishapur",
+    "use_limit": "White slip/black-slip decoration; ARABIC inscription, not proof of Persian-language text or Bukharan manufacture",
+    "bytes": 52573,
+    "sha256": "137b3c3d2459954fd56a521009db6fb36d757895043b6cfa90d6e8d34b3b7719",
+    "dimensions": [
+      600,
+      600
+    ],
+    "status": "downloaded_image_verified"
+  },
+  {
+    "file": "04_bowl_38-40-118.jpg",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP251984.jpg",
+    "source_page": "https://www.metmuseum.org/art/collection/search/449330",
+    "title": "Bowl: Sovereignty is God's; Met 38.40.118",
+    "rights": "Met collection image; item-level rights not independently checked; reference use, verify Open Access before publication",
+    "date_context": "late ninth–early tenth century; excavated Nishapur",
+    "use_limit": "Arabic inscription; regional object reference, not Samanid coat of arms",
+    "bytes": 44673,
+    "sha256": "8bd78920d4fde5c7c70dec50eaf711b180541e91cc8b718c077683f04bde4731",
+    "dimensions": [
+      516,
+      624
+    ],
+    "status": "downloaded_image_verified"
+  },
+  {
+    "file": "05_lantern_39-40-87.jpg",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP247349.jpg",
+    "source_page": "https://www.metmuseum.org/art/collection/search/449619",
+    "title": "Lantern for a Lamp; Met 39.40.87",
+    "rights": "Met collection image; item-level rights not independently checked; reference use, verify Open Access before publication",
+    "date_context": "ninth–tenth century; excavated Nishapur",
+    "use_limit": "Unglazed pierced earthenware; portable lamp housing, not glass medieval European lantern",
+    "bytes": 53068,
+    "sha256": "049399f25bb913f58901086b3d0dbaf4d7d0f0d17b4231bbac85d235ceaf8d92",
+    "dimensions": [
+      580,
+      624
+    ],
+    "status": "downloaded_image_verified"
+  },
+  {
+    "file": "06_persian_notes_905.jpeg",
+    "image_url": "https://invisibleeast.site.ox.ac.uk/sites/g/files/vzsiac2071/files/invisibleeast/images/media/karimi-nia_on_yahuda_ms.ar_.966_at_nli.jpeg",
+    "source_page": "https://invisibleeast.site.ox.ac.uk/timeline-landing-page",
+    "title": "Persian notes associated with Quranic booklets dated 292 AH/905, illustrated by Oxford Invisible East",
+    "rights": "Credit Oxford Invisible East / cited Kariminia and holding collections; underlying image rights not established, reference only",
+    "date_context": "905 manuscript/booklet dating as described by source; not Rudaki autograph",
+    "use_limit": "Language/script evidence, NOT a complete Persian poetry codex or authenticated Samanid royal-library volume",
+    "bytes": 85286,
+    "sha256": "30b44bff49f3f75b338bd75ca19bc838c52c6b4c9d72776b3f5886fc03d6de96",
+    "dimensions": [
+      515,
+      719
+    ],
+    "status": "downloaded_image_verified"
+  }
+]

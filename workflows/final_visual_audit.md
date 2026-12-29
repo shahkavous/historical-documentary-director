@@ -14,7 +14,7 @@ python scripts/cdcheck.py timeline timeline.json
 
 - [ ] **Historical fidelity** — no invented plot, no anachronism, Visual Anchor era is tightest defensible (`core/historical_fidelity.md` + `references/historical_boundaries.md`)
 - [ ] **Character / environment sheets** — no costume/face re-description; 🏛️/👨👩 first-mention per Scene only; reference roles not cross-leaked; one coherent frame (no collage)
-- [ ] **Segmentation** — every Sentence 3–15 words, grammatically complete, zero omission, focal sync with its Scene
+- [ ] **Segmentation** — every Sentence within the active limit (Persian normally 5–12, maximum 15; otherwise 3–15), grammatically complete, zero omission, focal sync with its Scene
 - [ ] **Camera motivation** — every move has a gate reason; no move during `hold_for_text`; no "energy zoom"
 - [ ] **Camera diversity** — no identical consecutive cameras; no 2–3-angle loop across the sequence
 - [ ] **Subject consistency** — same entity reads the same (AI: continuity sheet re-pasted)
@@ -30,6 +30,6 @@ python scripts/cdcheck.py timeline timeline.json
 ## C. Historical-documentary sign-off
 
 - [ ] `APPROVED_CREATIVE_LESSONS.md` pre-generation 8-point check walked
-- [ ] Active section notes (`SASANIAN_SECTION_NOTES.md` / `ARMENIA_SECTION_NOTES.md`) re-checked for superseded staging
+- [ ] `PROJECT_INDEX.md` and the active section's `07_SECTION_DECISIONS.md` re-checked for superseded staging and scene-number resets
 
 Write the outcome in report section 7. A reader who stops after section 0 ("Director's summary") must still know cdcheck result and open historical questions.

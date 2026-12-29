@@ -1,0 +1,801 @@
+{
+  "schema_version": 1,
+  "project": "Historical Iran documentary workspace",
+  "source_snapshot": "v18",
+  "source_folder": "بکاپ کامل پروژه تاریخ ایران — v18",
+  "snapshot_date": "2026-11-29",
+  "repository_review_date": "2026-12-29",
+  "source_status": "complete_verified",
+  "source_file_count": 351,
+  "source_image_count_verified": 95,
+  "source_scope": "All eligible workspace sources, original/selected/unselected media, functional skill, research, compact production decisions and prior small backup receipts/scripts. Excludes caches, credentials, temporary ZIP archives, current bookkeeping produced after freeze. Not a full chat archive or cloud files never downloaded. No remote story edits and no new generated AI images.",
+  "repository_publication_scope": "Text, research, compact production decisions, JSON metadata and hashes only; no image binaries or backup ZIPs.",
+  "narration": {
+    "repository_path": "docs/narration-full.txt",
+    "sha256": "72c89182870a7111f9bcb37b06a4cf80de66cbe3d809a9ff281b2cc2e256edcb",
+    "bytes": 67508,
+    "matches_v18_export": true
+  },
+  "source_archives": [
+    {
+      "part": 1,
+      "bytes": 30717181,
+      "md5": "233e9d87b44c2613a2b81fa9f2fa4101",
+      "sha256": "b8cc3fa4b7b3fc6baf9ef09a4a76af36111fbeb807cafe3de689c3f7b8e13316",
+      "restore": "Independent complementary ZIP; extract all parts of v18 into the same empty destination."
+    },
+    {
+      "part": 2,
+      "bytes": 30839280,
+      "md5": "ed413f7f1aa5a95e1b118d36836c2642",
+      "sha256": "edea5795da334af7795f40628aee5933471d5c9534c94f8d9e2c83dc19df675d",
+      "restore": "Independent complementary ZIP; extract all parts of v18 into the same empty destination."
+    },
+    {
+      "part": 3,
+      "bytes": 30709423,
+      "md5": "f5cddd6d650734e86706dcddca2b9dd9",
+      "sha256": "ce8cd0bc8e504af086ec7295761c87861e4132fc52d8aa0ca491ada0444654be",
+      "restore": "Independent complementary ZIP; extract all parts of v18 into the same empty destination."
+    }
+  ],
+  "functional_engine": {
+    "name": "historical-documentary-director",
+    "base_revision": "0005e0ad8ebf43b19368f2fb1609578d5afb9598",
+    "integration": "Unified at repository root; the v18 skills/cinematography-director directory is not duplicated."
+  },
+  "repository_adaptations": [
+    "CURRENT_BRIEF.md and PROJECT_INDEX.md are repository-adapted navigation files; original v18 versions are preserved under docs/historical-iran-v18/source/.",
+    "VISUAL_DIRECTION.md adds a repository note explaining that original workspace media paths are not published.",
+    "Section research files are copied from v18 with only the documented inline manifest-path formatting exceptions below.",
+    "Whitespace at line ends and extra blank lines at EOF was normalized in a small set of copied files; see source_copy_exceptions."
+  ],
+  "source_copy_exceptions": [
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/05_REFERENCE_CATALOG.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/README.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/README.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/00_SOURCE_NARRATION.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/01_CLAIM_CHECK.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/02_HISTORY_PLACES.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/03_ARCHITECTURE_ENVIRONMENTS.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/04_PEOPLE_MILITARY_MATERIAL.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/05_REFERENCE_CATALOG.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/06_SOURCES_CHECKLIST.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/README.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/pahlavis/01_RESEARCH_REQUIREMENTS.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/qajars/00_SOURCE_NARRATION.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/qajars/01_RESEARCH_REQUIREMENTS.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/qajars/README.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/00_SOURCE_NARRATION.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/samanids/05_REFERENCE_CATALOG.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/README.md",
+      "reason": "Repository formatting adaptation (inline manifest path and/or whitespace normalization); source wording is otherwise preserved."
+    },
+    {
+      "path": "docs/historical-iran-v18/source/PROJECT_INDEX.v18.md",
+      "reason": "Repository formatting adaptation for cdcheck compatibility; visible source wording is otherwise preserved."
+    }
+  ],
+  "media_policy": "See docs/historical-iran-v18/MEDIA_POLICY.md. Reference manifests contain metadata only; referenced image files are not present in this repository.",
+  "limitations": [
+    "Not a full chat archive or a full archive of every scene prompt; compact decisions were preserved by user preference.",
+    "Cloud files not downloaded and remote story edits are outside this snapshot/update.",
+    "No new AI media generation or remote story modification was performed for this repository update.",
+    "Pending/requested backup statements in frozen source notes describe their freeze-time state; this record is the v18 verification summary."
+  ],
+  "published_text_and_metadata_manifest": [
+    {
+      "path": "docs/historical-iran-v18/MEDIA_POLICY.md",
+      "bytes": 2381,
+      "sha256": "5dc5113a240f60acfe408155ef4ba12ad4c7e59baa06dea7181eb7e774faeddc"
+    },
+    {
+      "path": "docs/historical-iran-v18/README.md",
+      "bytes": 10650,
+      "sha256": "922cfdaa9b2f927bdb22b5e19297df84e8aae8274eaaa40a4a456ed3e3a7a404"
+    },
+    {
+      "path": "docs/historical-iran-v18/SECTION_REGISTER.md",
+      "bytes": 16479,
+      "sha256": "32c203d673e00924c8b0fb7c1b42af7022d77bf7a2d7711824f706ce1e8dbb00"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/README.md",
+      "bytes": 2354,
+      "sha256": "3497585b7d8b8035355d9bd573ae0b10a4dcd187b56bc145d76c523879bc11c3"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/00_SOURCE_NARRATION.md",
+      "bytes": 2489,
+      "sha256": "f7a0bc8e9f96406615dd5bfc80c936eff2030f50276bfa1deae63c65c25a34b9"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/01_HISTORICAL_REVIEW.md",
+      "bytes": 6648,
+      "sha256": "75d30682e8e5072d6b1d291fc0b1d49198d4614903ae3c221900760fc4d20177"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/02_TIMELINE_LOCATIONS.md",
+      "bytes": 4234,
+      "sha256": "14294bbb327f6202e4360671f9aad1ee522e30b9d2eb1392f226f8324c1b5460"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/03_ARCHITECTURE_ENVIRONMENTS.md",
+      "bytes": 6750,
+      "sha256": "cb90cc4262921ab5945e77c2f3b63d2c8473415a812f13d3c705030b4ba69f28"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/04_CHARACTERS_MATERIAL_CULTURE.md",
+      "bytes": 7765,
+      "sha256": "38b14a809052523cc584cf48d91b2f2b522184b7382d028b1361a9ebce6305d1"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/05_REFERENCE_CATALOG.md",
+      "bytes": 3585,
+      "sha256": "241d80a0c35607b4e8a7652b7cc5f27f6e57b7adfa5966749ada22dd25c92a71"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/06_SOURCES_CHECKLIST.md",
+      "bytes": 5172,
+      "sha256": "b8cbb1134ad1735372e52c372154c5b768b8b408c9e5149d5ed8aa6a5e122a48"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/07_SECTION_DECISIONS.md",
+      "bytes": 13125,
+      "sha256": "677425e09ea384ffabcef2201daede3b44ff56fd9b0f04f40ce83076081aad74"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/README.md",
+      "bytes": 4672,
+      "sha256": "80baefbc04840c949c6bbf3d505442b6cc5bc562304f3d239f2eeddb747993c4"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/character-reference-assets.json",
+      "bytes": 1929,
+      "sha256": "51b6bd4a7ecc853146ca20ed8b4f090fbef653397cc778ed37fc3e39df3dee41"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/references/manifest.json",
+      "bytes": 4459,
+      "sha256": "8c7342579221b6bcb1c1ef80a174dff8bedf1ea2fd52641ce10c935c3e30c6d7"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/afsharids/verification.json",
+      "bytes": 3528,
+      "sha256": "a02d538d9fa42d26cb7e2351f1a5592debc4736adcc028bc6e745c737163109a"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/00_SOURCE_NARRATION.md",
+      "bytes": 2373,
+      "sha256": "dc55f943417be167f51ad8108b2ebac2a79c7c169203d9a9572b65ecce8f8c6a"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/01_CLAIM_CHECK.md",
+      "bytes": 6097,
+      "sha256": "5d4cc6fdc9458329bb1c80d547001900755d42453ce34cfb5db4ae2dd037a232"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/02_HISTORY_PLACES.md",
+      "bytes": 3759,
+      "sha256": "0a28cd27ab3ea628b8ee1effb2f5a8e61b1946e2efc7f58bd183e0cf369f29c5"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/03_ARCHITECTURE_ENVIRONMENTS.md",
+      "bytes": 3952,
+      "sha256": "3b4ff5492bcb321e71401286ed41db84c207a7d4627de7ea8d0f86763cdea121"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/04_PEOPLE_MILITARY_MATERIAL.md",
+      "bytes": 5453,
+      "sha256": "5573060d3f2b1bcdee03825c9acf94c78df0e6d4924878d84c2f168fb6621fcb"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/05_REFERENCE_CATALOG.md",
+      "bytes": 5436,
+      "sha256": "a241af022f634a0ce1bab0ad816b2a28a3202e249f1288dc726b752a903a2e25"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/06_SOURCES_CHECKLIST.md",
+      "bytes": 6554,
+      "sha256": "53159f80bbbb4997d772559728e29a87a18f42cf395bd4da4ed11c7873073238"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/07_SECTION_DECISIONS.md",
+      "bytes": 5130,
+      "sha256": "b80289ced4cd513fd87f635a222d1938d583c2def9a6e2c14fd1d72c1827e26d"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/README.md",
+      "bytes": 4212,
+      "sha256": "44eb2280edc0913aa14cea50bd00d9855bc604cfa97a7a7f34874d4f95c6459e"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/references/manifest.json",
+      "bytes": 7240,
+      "sha256": "4c69f97b900348d4a714cc2707b11c7497278e568910f867c4af1751ecc9f3b5"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/buyids/verification.json",
+      "bytes": 986,
+      "sha256": "8d2d26715ec21ed514e603a6e74f7dd1c16e37a534c5313755fd499fddbdf3e4"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/00_SOURCE_NARRATION.md",
+      "bytes": 1522,
+      "sha256": "41fbfa5d3a850e71a5bf6c649e56e35f2dded6f33196f22ceebcff2526b9c14c"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/01_CLAIM_CHECK.md",
+      "bytes": 5116,
+      "sha256": "1f51cbf390da2c6f65ddc057897bd56773310e9a9d2c22afca0a2774ebfa0d9f"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/02_HISTORY_PLACES.md",
+      "bytes": 3582,
+      "sha256": "05c88d048996f460d24437a6e9b55bcf08a282ef7c45fa0c75a2e65da898b870"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/03_ARCHITECTURE_ENVIRONMENTS.md",
+      "bytes": 3466,
+      "sha256": "33fd5da6c5a25e7411aca0ee25fb9e46c041f5042b1e3cc7668e7450817b688a"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/04_PEOPLE_MILITARY_MATERIAL.md",
+      "bytes": 4556,
+      "sha256": "93184a43fc27362918e04178f6929ff86f0e2af5ba87733d6e1132ffad5cc5fc"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/05_REFERENCE_CATALOG.md",
+      "bytes": 4826,
+      "sha256": "072b149aeb12d517bb2f99d94dfd29f5478ff4d15d65be54932ad27265a46d3d"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/06_SOURCES_CHECKLIST.md",
+      "bytes": 5523,
+      "sha256": "8fd94a4ec7f719931c6d3610429f9828024f509f58bf56c091a82d010d20e930"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/07_SECTION_DECISIONS.md",
+      "bytes": 9169,
+      "sha256": "5fc188bef9a5e8fa859a1ffc6fa9a5eb530126a1fd7fc932d8e1414df01d2247"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/README.md",
+      "bytes": 4245,
+      "sha256": "2b30708eff59559d39b962aeb918f4423859dc8db94f447b0be57524ed4e36e8"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/references/manifest.json",
+      "bytes": 5884,
+      "sha256": "2bb0310277b4dd3d0bc074db9508a05b5742f95cd1fd9908ed16970df2c78625"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ghaznavids/verification.json",
+      "bytes": 704,
+      "sha256": "06e467970c5b6c9367bb04d08d3737d16d34d1321981a05b0d612bd942a903d9"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/00_SOURCE_NARRATION.md",
+      "bytes": 1284,
+      "sha256": "1d9a573ff82f0a1e22f729694715463350d6772a06fc0f4ffbd1f838a68c622e"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/01_CLAIM_CHECK.md",
+      "bytes": 3054,
+      "sha256": "add7c91b05ada5af2b7e6ce2e76c972b14f580a8abbe080009960dd33d5cdf7e"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/02_HISTORY_PLACES.md",
+      "bytes": 816,
+      "sha256": "4af5c3b3d6d6342f157ea783d09e46209a6f5a21a176ec2e82f276226ec5d738"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/03_ARCHITECTURE_ENVIRONMENTS.md",
+      "bytes": 1686,
+      "sha256": "fb9d7c22797e42588659ce04e18d9cf2565dd557556831dacc2dba380087ef55"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/04_PEOPLE_MILITARY_MATERIAL.md",
+      "bytes": 1480,
+      "sha256": "10733f6787ca4edf558e12841a47b38ed15a0c29740ba7688740e9747f5723d7"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/05_REFERENCE_CATALOG.md",
+      "bytes": 1396,
+      "sha256": "08746912393cc2ec71e4b30bc94a352cd6a7aa4840192c52ae825758ff75b50a"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/06_SOURCES_CHECKLIST.md",
+      "bytes": 2698,
+      "sha256": "98e5721eab1efbf3bb5efb1539bbd49e2a6fa7eeef9bebb80518deb567071b09"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/07_SECTION_DECISIONS.md",
+      "bytes": 11320,
+      "sha256": "d51100508280ac1dfc39a89d42847c5d6697c95c1c955a7110bd09fd224f9a39"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/README.md",
+      "bytes": 1540,
+      "sha256": "19667215002ebc34a423f3b0ccde107c9017918988d2ef246a445da906b15066"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/references/manifest.json",
+      "bytes": 2131,
+      "sha256": "ef70a3bc095b74096c69d947bdc84611b1d1ef9e47be4b07faacc2e678ac7d8c"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/ilkhanids/verification.json",
+      "bytes": 778,
+      "sha256": "7c91d81f433640b23de72041ef6ad9e5e15c32746722fb35517521f37a792b11"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/00_SOURCE_NARRATION.md",
+      "bytes": 2704,
+      "sha256": "5e79786249fefec8e30a6b23f2502c274129d6b03cc4552e8783cde3a2b1f0d3"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/01_CLAIM_CHECK.md",
+      "bytes": 5809,
+      "sha256": "6099605aec5cc7adf83508133469a363eaafd63ba33baf6f463409e88b6e6477"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/02_HISTORY_PLACES.md",
+      "bytes": 1877,
+      "sha256": "2869a1d7b8b85663fa1ba3608b7c4ca13f504464c768f210d1e86545dbbe9040"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/03_ARCHITECTURE_ENVIRONMENTS.md",
+      "bytes": 2425,
+      "sha256": "570dbda7aae48ea340b0a209f32ee1d8eef701e3317fbecf8b6f595b5e2325e5"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/04_PEOPLE_MILITARY_MATERIAL.md",
+      "bytes": 3466,
+      "sha256": "d5242b3e5a5757a791947579c14ec717f7177ec932aa64bf6554f693af6cf7bf"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/05_REFERENCE_CATALOG.md",
+      "bytes": 2844,
+      "sha256": "e94d8ed3ec0456c5dbbb7a16cf61819004739d179c764c538f5c4887d22031ca"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/06_SOURCES_CHECKLIST.md",
+      "bytes": 2893,
+      "sha256": "45909e0f024ab14aef0a26566900185664a7fee2e2c3f8f1f0300b9530f43f0a"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/07_SECTION_DECISIONS.md",
+      "bytes": 15214,
+      "sha256": "10895af3ce666a2f1cb002b5ef9fc20e1d05389afc685f853c3ad290f1cbc142"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/README.md",
+      "bytes": 2493,
+      "sha256": "cb07c6667f830e064fa0aaaf83c523819f5f34a8216655416c3d7b36a46a9549"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/references/manifest.json",
+      "bytes": 6178,
+      "sha256": "d0c3d42abc44e7f772054e2e1662e3ca0b12aac74afe0557bb598076bb67dbb2"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/khwarazm-mongols/verification.json",
+      "bytes": 1029,
+      "sha256": "43220e785683e6a40ac1db4a123ffd7ba2505c830c3c345c719cac9e3112f0a5"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/pahlavis/00_SOURCE_NARRATION.md",
+      "bytes": 4730,
+      "sha256": "5ab58531fb9762ba19a25d1f0459f35159c4567750d161b7955ea0249268e9c7"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/pahlavis/01_RESEARCH_REQUIREMENTS.md",
+      "bytes": 25884,
+      "sha256": "673a01851b50e07ad703a4ab54639983779c332ca34b01dc010ea8e99dac3f0d"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/pahlavis/06_SOURCE_REGISTER.md",
+      "bytes": 15677,
+      "sha256": "b55c1487be897f1ac3d0c65acd1bef1a3f8fb639419bf414f9e8f557c73af37f"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/pahlavis/07_SECTION_DECISIONS.md",
+      "bytes": 27351,
+      "sha256": "61f5fd7452543b03519905455e7e65387d92e47b659b22759be2e4c3fc3b3b0f"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/pahlavis/README.md",
+      "bytes": 4363,
+      "sha256": "27b286d3666b3de1eb691c8096fe1d3aa6aec2cabe986a137047972b2d3033e3"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/pahlavis/references/download-records.json",
+      "bytes": 1721,
+      "sha256": "7a9353272555ea137bb2c96c316f744c9c0f1580f86c4eafd9189d2bbb5e4e1c"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/pahlavis/references/manifest.json",
+      "bytes": 6881,
+      "sha256": "3d34d75748762f824998398105080fba60d86f77d924d7f3e34bf57229e0b26b"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/pahlavis/verification.json",
+      "bytes": 3517,
+      "sha256": "2265bcecdae1ca26cf7d083c237dbf80be4107c766399de949bc61d54fa57846"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/qajars/00_SOURCE_NARRATION.md",
+      "bytes": 4931,
+      "sha256": "06a5da1b470a5220d6a9434238055c4ae4dc100b294077a372ae7115a57eeaeb"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/qajars/01_RESEARCH_REQUIREMENTS.md",
+      "bytes": 17177,
+      "sha256": "3a8f504a057704ea50d0723455440d9335979fc62e88891a6f1d1a04076e2caa"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/qajars/06_SOURCE_REGISTER.md",
+      "bytes": 9590,
+      "sha256": "cd1a8b0dab2c8f1a2b69894baf5408cab925bdcd7543500cedd4925d793b1a36"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/qajars/07_SECTION_DECISIONS.md",
+      "bytes": 21910,
+      "sha256": "a17ed4eaede87286c23204d2930998d084e6e3b486f9f251d593f2eaec4e3543"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/qajars/README.md",
+      "bytes": 2606,
+      "sha256": "734a9297ea01997e7c9a8ab6608bda2711ef0bec0383fd36cec3eac4317891eb"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/qajars/references/manifest.json",
+      "bytes": 6668,
+      "sha256": "3fff7f3f3ab61b3a0ab9fc5f3661860e9449c6410e428325ec878c96c2c9e0cc"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/qajars/verification.json",
+      "bytes": 2718,
+      "sha256": "76c749312689b929d2f359d465270f7fc52c8a16b9fcf1d9de072adf406165f7"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/00_SOURCE_NARRATION.md",
+      "bytes": 6593,
+      "sha256": "37abb3ff24f87852fc5500d92d776158b16115708eacc99b3f0a6e0b14652e51"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/01_HISTORICAL_REVIEW.md",
+      "bytes": 7611,
+      "sha256": "df17c35b425984f3a6d1fcb5303288e925d7ded05c2caa65b813b11cd8dbe8bc"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/02_TIMELINE_LOCATIONS.md",
+      "bytes": 3768,
+      "sha256": "e3d7cd5ded4d6a3f046ac1cccd5e236577241e892382c5e0d5e340224bc54a79"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/03_ARCHITECTURE_ENVIRONMENTS.md",
+      "bytes": 3503,
+      "sha256": "2480dcf05d47e78201c6c1049c956464a33815788594f6a982daed44fbf26690"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/04_CHARACTERS_MATERIAL_CULTURE.md",
+      "bytes": 4189,
+      "sha256": "29521b19a816a31b8424224d7b8dc9d044dc0d0b6d93ae0281afc175f1364285"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/05_REFERENCE_CATALOG.md",
+      "bytes": 2855,
+      "sha256": "110034d04890333f355f63421f5849edfae6ef0611b7fc95a606768542a2538c"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/06_SOURCES_CHECKLIST.md",
+      "bytes": 2625,
+      "sha256": "36d6aabc07f0b2a86ad44e1f4eaaf4971992fedd98a9a0c82921d6fbfe3ef1e9"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/07_SECTION_DECISIONS.md",
+      "bytes": 8493,
+      "sha256": "359005d4f1ed04767b440a353e808d377a53162eca6dedf98a59f55f37f5e6e9"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/README.md",
+      "bytes": 2616,
+      "sha256": "31f0257bebd9dff3f5af20b4b2d44c857b1a412df4ff0007012a8170089c6610"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/references/manifest.json",
+      "bytes": 4128,
+      "sha256": "70bdde2ce6ce14536e064ed6dec77a020d4da4fc3be280c0ea91150581aea752"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/safavids/verification.json",
+      "bytes": 944,
+      "sha256": "2e6df9f0fe4fb6b6d61662166b6917f601a37b770d7be167a4c28f3b5415580b"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/samanids/01_SCRIPT_CONTEXT_AND_CAUTIONS.md",
+      "bytes": 6740,
+      "sha256": "29b56d2327f9d3fe9d64f70a15f34cf4fdc38fa43048576228c9b046fd7db5aa"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/samanids/02_HISTORY_PEOPLE_AND_PLACES.md",
+      "bytes": 7880,
+      "sha256": "4df5c11da1116eafcbe3659488852b35076fe75afd77577ffb17ee8b56c74291"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/samanids/03_ARCHITECTURE_AND_ENVIRONMENTS.md",
+      "bytes": 8200,
+      "sha256": "6db3ca40311f5241fa0a5b392f6603c198f1d761676b787d216d8c1259656e1f"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/samanids/04_PEOPLE_MILITARY_AND_MATERIALS.md",
+      "bytes": 9341,
+      "sha256": "628da41a729168fa54ce4f840ee4d5b3b3121ce41c50215d090fc1c7b6d07371"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/samanids/05_REFERENCE_CATALOG.md",
+      "bytes": 5275,
+      "sha256": "f7a57012b06f2af79648ecc6a5f0bc8f7b91d2e46687ac0ff03c6cb253f2becc"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/samanids/06_SOURCES_AND_PRODUCTION_CHECKLIST.md",
+      "bytes": 9729,
+      "sha256": "e914392b98434b8caf3876af5a0223a611ec7fe95433db1947adbd07bcca36a2"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/samanids/07_SECTION_DECISIONS.md",
+      "bytes": 10636,
+      "sha256": "cdbf6033be12aa0cd0ae6b88d4419f4dd1ba43590cb99fa7866a8a9fc309165b"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/samanids/README.md",
+      "bytes": 5667,
+      "sha256": "443dcec1b00fcc37497d5291868abd7b296c95adc24e8184694cba3d9ef34a15"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/samanids/references/manifest.json",
+      "bytes": 4986,
+      "sha256": "d8cf221d72fbb5f5f5dfd01639b47d50662e0b7b5da171bd6d3f2f57602681d1"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/00_SOURCE_NARRATION.md",
+      "bytes": 2142,
+      "sha256": "55bfe132ce9760ccced91465517f2d0194571d47f7ef7015bd41f90dc5753592"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/01_CLAIM_CHECK.md",
+      "bytes": 3427,
+      "sha256": "41db0a51cf5404eda85519941dd35d1403f3d232aa2b989db617ba1613b6ea1b"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/02_HISTORY_PLACES.md",
+      "bytes": 2375,
+      "sha256": "d0c93b39cf451089357eb27d7f122bdabbf278620efdbce4e4dcb97b111e1d47"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/03_ARCHITECTURE_ENVIRONMENTS.md",
+      "bytes": 3060,
+      "sha256": "e31871cfb59655bfea28b66c3c25c62fdfee746d2cacc2baa67f2af812d350c0"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/04_PEOPLE_MILITARY_MATERIAL.md",
+      "bytes": 3507,
+      "sha256": "57029affde33b1c3b70df952ce3e362c54750cbc50c09dee6835f4e62603272d"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/05_REFERENCE_CATALOG.md",
+      "bytes": 3839,
+      "sha256": "b1a8846b1a002c78ff93c12df0424ad3675dc0cfa5b5596736ee899570f4706f"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/06_SOURCES_CHECKLIST.md",
+      "bytes": 3348,
+      "sha256": "ddb271e3431093361dc20e9e40bd39c4d93f6057aa4dd74e7081d0955295dcc4"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/07_SECTION_DECISIONS.md",
+      "bytes": 13985,
+      "sha256": "e1d9ede9bde5396329614e90a2ae39c90ebaa33a0f49d7eaff00d3730522c018"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/README.md",
+      "bytes": 1844,
+      "sha256": "54706fd98d9c0004279d0ca754798b0a81c68cba0830a848d642a39edb44be2d"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/references/manifest.json",
+      "bytes": 7692,
+      "sha256": "af8d0b4eaadc6d8839f046ff6985327d3249624e3cf5b440b4d71e29ac28432f"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/seljuqs/verification.json",
+      "bytes": 1658,
+      "sha256": "4114b8d70b4d170faf719b5b8b8a4ea0ad7445f7d010ec7efd5b6b091145803f"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/tahirids/01_SCRIPT_CONTEXT.md",
+      "bytes": 3666,
+      "sha256": "cf45f0cdacd53593b9a47ba1bfe5dcf27c96e8f024a0d439a126e2f4f910cc0b"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/tahirids/02_HISTORY_AND_PLACES.md",
+      "bytes": 5128,
+      "sha256": "81942163d676c8e2a90b4d2023c4293385247ece4e16c784066dcf6a278ef58c"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/tahirids/03_ARCHITECTURE_AND_ENVIRONMENTS.md",
+      "bytes": 7332,
+      "sha256": "c0584df984c06a577f1b0f19861debfb51cee68b141ad665e379a04a9a190e50"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/tahirids/04_PEOPLE_MILITARY_AND_STYLE.md",
+      "bytes": 6710,
+      "sha256": "cee8ab0bac505227cd76a3068d83e29575ad69ba2caf56df4133acf7d84e3d9e"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/tahirids/05_SOURCES_AND_NEXT_STEPS.md",
+      "bytes": 4709,
+      "sha256": "200eafae6dbe62d44cfc98f1d5bf501c7c6efb43eeb20705ea97937f829e0e5a"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/tahirids/README.md",
+      "bytes": 2642,
+      "sha256": "7870f960b7af0950e7af32a62c9dee5c1a869dc99252c79626167088e73b0fe1"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/zands/00_SOURCE_NARRATION.md",
+      "bytes": 958,
+      "sha256": "34ee073d69b8918f24e451312054e0c8c21ad59841ec9c6b0990a81395621eb5"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/zands/07_SECTION_DECISIONS.md",
+      "bytes": 9494,
+      "sha256": "fd051a9daa68dde81a0ede177c28b4e06975c48d7996f69e94106864bdf92eaa"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/zands/README.md",
+      "bytes": 1499,
+      "sha256": "88ed56139159feb984c30e5cc6f39a570abeb32a7581bd4f688eaca3a4ded691"
+    },
+    {
+      "path": "docs/historical-iran-v18/sections/zands/verification.json",
+      "bytes": 1021,
+      "sha256": "3aafdd53733004842c1049aee9e31e2f27639bc02082b142cd71230afac75532"
+    },
+    {
+      "path": "docs/historical-iran-v18/source/CURRENT_BRIEF.v18.md",
+      "bytes": 11470,
+      "sha256": "ba63266c19095b1e666ac34e785da2cef59112bb8a3da1966117cde493b08685"
+    },
+    {
+      "path": "docs/historical-iran-v18/source/PROJECT_INDEX.v18.md",
+      "bytes": 10076,
+      "sha256": "561d38bef1f16dcfb37423a765005667dfe874a89f127a0b8ad42f824640a8f9"
+    },
+    {
+      "path": "docs/historical-iran-v18/source/README.md",
+      "bytes": 1105,
+      "sha256": "7b51e52ef5f457854bee6be0df609857e98f6c315b231e54756b0370bed2c025"
+    },
+    {
+      "path": "docs/historical-iran-v18/source/RESTORE.txt",
+      "bytes": 1045,
+      "sha256": "1a364ef6ffe3fbab67a2a2713f5652511430db0405b254c82da853615488c100"
+    },
+    {
+      "path": "docs/historical-iran-v18/source/WORKSPACE_GUIDE_HISTORY.md",
+      "bytes": 19852,
+      "sha256": "6e64c78713a47e5afcdc2a52c0369afbbe718c66a7968eaa5899dffae56e2a7b"
+    },
+    {
+      "path": "docs/narration-full.txt",
+      "bytes": 67508,
+      "sha256": "72c89182870a7111f9bcb37b06a4cf80de66cbe3d809a9ff281b2cc2e256edcb"
+    },
+    {
+      "path": "prompts/historical-documentary/APPROVED_CREATIVE_LESSONS.md",
+      "bytes": 33124,
+      "sha256": "9136d695b5ed2d562105f97f99bc3f6f640d80ba7f68a98ae15fd5cd64b7d78d"
+    },
+    {
+      "path": "prompts/historical-documentary/ARMENIA_SECTION_NOTES.md",
+      "bytes": 3402,
+      "sha256": "bdc4e51d149c081fa2ca794979aa400c06b90c77a97d0c747c3968c42c839b92"
+    },
+    {
+      "path": "prompts/historical-documentary/CURRENT_BRIEF.md",
+      "bytes": 7299,
+      "sha256": "1491c00b9fc6e7e8eeaba2f4b7058b1bef33b7f76a127f2f527e8c13e9643e09"
+    },
+    {
+      "path": "prompts/historical-documentary/LATE_SASANIAN_SECTION_NOTES.md",
+      "bytes": 15774,
+      "sha256": "a5c01f261f3981c3ca8206361ba15b359fd30e2c4cafabcb2f33e797eb6089d8"
+    },
+    {
+      "path": "prompts/historical-documentary/PROJECT_INDEX.md",
+      "bytes": 8062,
+      "sha256": "639f892b858760e996e4f7d490acb4a391710e0174f9c2197cbb8949874987c3"
+    },
+    {
+      "path": "prompts/historical-documentary/SASANIAN_SECTION_NOTES.md",
+      "bytes": 2717,
+      "sha256": "d0d1aea150a34c1f94276ee839a65447a0b487772cde106e157f4c57def8c6cd"
+    },
+    {
+      "path": "prompts/historical-documentary/SYSTEM_PROMPT.md",
+      "bytes": 18071,
+      "sha256": "7a025ebc66defade5ae78bcf3d7e81acd22ac2bb712a73b95c1c4bd405650444"
+    },
+    {
+      "path": "prompts/historical-documentary/SYSTEM_PROMPT_BEFORE_BREVITY_RULE.md",
+      "bytes": 16938,
+      "sha256": "d1801a4e51b63403f6eeb55d500a4b0c6c3c3c6cae933008ccbf573bc615a74c"
+    },
+    {
+      "path": "prompts/historical-documentary/TAHIRID_SAFFARID_SECTION_NOTES.md",
+      "bytes": 8246,
+      "sha256": "dabd3affce57af45ebdeaf586d7dc9da40e9ee0e9948c2479d1d1d4ffffb4863"
+    },
+    {
+      "path": "prompts/historical-documentary/VISUAL_DIRECTION.md",
+      "bytes": 5208,
+      "sha256": "7f25f5f5b2726c86561a72c375d04a86d64af47749cefd7960828047f9405a7f"
+    }
+  ],
+  "published_text_and_metadata_file_count": 132
+}

@@ -12,10 +12,10 @@
 Read in order:
 
 1. `SKILL.md` (this skill's routing)
-2. `prompts/historical-documentary/SYSTEM_PROMPT.md` — verbatim; do not paraphrase as spec
+2. `prompts/historical-documentary/SYSTEM_PROMPT.md` — active v18 spec; never paraphrase as spec
 3. `prompts/historical-documentary/VISUAL_DIRECTION.md` — reference map + what not to invent
 4. `prompts/historical-documentary/APPROVED_CREATIVE_LESSONS.md` — approvals, reusable principles, 8-point checklist
-5. For the active dynasty/region: `SASANIAN_SECTION_NOTES.md` or `ARMENIA_SECTION_NOTES.md` (whichever matches)
+5. `prompts/historical-documentary/PROJECT_INDEX.md` — locate the active dynasty/region, then read only its `07_SECTION_DECISIONS.md` and relevant section notes (including late Sasanian/Tahirid-Saffarid registers).
 
 Confirm:
 
@@ -49,7 +49,7 @@ Timing source: estimated @ ~150 wpm | measured words.json
 ## 2) Structure → Beat map
 
 * Read `core/segmentation.md`.
-* Split the **entire** narration into 3–15-word sentences, chronologically, zero omission, cause→effect preserved.
+* Split the **entire** narration chronologically with zero omission and cause→effect preserved. For Persian, use the v18 practical target of normally 5–12 words and a hard maximum of 15 (otherwise 3–15).
 * Each Sentence is one visual idea. Number sequentially.
 * Rare exception: Sasanian revival sentence is approved for **two** Scenes (2A / 2B) — label explicitly and note the exception.
 

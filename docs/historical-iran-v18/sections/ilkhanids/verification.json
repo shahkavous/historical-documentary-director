@@ -1,0 +1,25 @@
+{
+  "notes": 9,
+  "images": 3,
+  "image_bytes": 656855,
+  "all_decoded": true,
+  "sha256_verified": true,
+  "directly_visually_reviewed": true,
+  "character_refs_user_held": [
+    "Hulagu",
+    "Tusi",
+    "Abu Said"
+  ],
+  "locally_received_character_refs": false,
+  "scenes_delivered": true,
+  "backup_included": false,
+  "latest_completed_backup": 12,
+  "source_narration_sha256": "e62793a8b1165b58e7e330a67266a69f5322f54e494b6c610f3437776bfa2b1b",
+  "scene_count": 14,
+  "generated_images": 0,
+  "final_scene_approvals": false,
+  "latest_decisions_file": "07_SECTION_DECISIONS.md",
+  "backup_target_version": 13,
+  "backup_completion_receipt": "backups/latest-backup.json",
+  "note": "backup_included is the pre-freeze status; consult completion receipt for v13 outcome."
+}

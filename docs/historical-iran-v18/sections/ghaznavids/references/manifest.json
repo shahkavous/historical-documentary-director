@@ -1,0 +1,110 @@
+[
+  {
+    "file": "01_lashkari_south.jpg",
+    "source_page": "https://www.archnet.org/sites/19956",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/cab8563c-2fac-48a5-b0bf-e779874b5c37/iiif",
+    "title": "Photograph of an archaeological overall plan of the South Palace beside the Helmand",
+    "date_context": "Early eleventh-century core attributed to Mahmud; later building phases",
+    "use_limit": "At Bust/Helmand, NOT Ghazna. Individual surviving components have dating uncertainty.",
+    "rights": "Archnet source image; individual photographer/date/license not established in fetched site text; research reference only",
+    "dimensions": [
+      1495,
+      1500
+    ],
+    "bytes": 306160,
+    "sha256": "8b0d00479114ed9d4894e470f3642ac7c291de51a71b389ff0448cc28cdf94a0",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Photo of plan, NOT a photograph of an intact palace"
+  },
+  {
+    "file": "02_lashkari_south.jpg",
+    "source_page": "https://www.archnet.org/sites/19956",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/536f7034-4c0d-4154-909a-f944a5b542a5/iiif",
+    "title": "Photograph of an audience-hall plan with piers, canal and basin marked",
+    "date_context": "Early eleventh-century core, with later repairs",
+    "use_limit": "Site-specific architecture, not an authenticated Ghazna throne room.",
+    "rights": "Archnet source image; individual photographer/date/license not established in fetched site text; research reference only",
+    "dimensions": [
+      1492,
+      1500
+    ],
+    "bytes": 314100,
+    "sha256": "6e24ec90bacff8f389dd7ffb47e2f5b19834ea3e7e846098f15241b6192c31a1",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Architectural plan; not a surviving room photograph or certainty about every original surface"
+  },
+  {
+    "file": "03_lashkari_south.jpg",
+    "source_page": "https://www.archnet.org/sites/19956",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/fbce9b8b-b240-4e95-b5dd-b967248e3c71/iiif",
+    "title": "Black-and-white distant view of eroded mudbrick remains at Lashkari Bazar",
+    "date_context": "Ghaznavid and subsequent occupation",
+    "use_limit": "Ruins/documentation; visible content requires visual review.",
+    "rights": "Archnet source image; individual photographer/date/license not established in fetched site text; research reference only",
+    "dimensions": [
+      1493,
+      1500
+    ],
+    "bytes": 410773,
+    "sha256": "ca93c179f81f26cff74c559763e36ecefc1ac932ad986a616278ff278692ad1f",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Ruin/topography context; no clear costume or wall painting details"
+  },
+  {
+    "file": "04_ghazna_masud_iii_palace.jpg",
+    "source_page": "https://www.archnet.org/sites/3924",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/a1b255f0-fbbf-418a-93d9-2ddee108f07f/iiif",
+    "title": "Color view of low palace remains and a domed structure in Ghazni plain",
+    "date_context": "1112 CE / Masud III, son of Ibrahim",
+    "use_limit": "LATER comparative reference only. NOT Masud I son of Mahmud (1030–1040), NOT Sebuktegin palace.",
+    "rights": "Archnet source image; individual photographer/date/license not established in fetched site text; research reference only",
+    "dimensions": [
+      1491,
+      1500
+    ],
+    "bytes": 309362,
+    "sha256": "c4bd57631883d0a6c258e80831ad3262031733996d4f65e961bba08646985470",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Later shrine/occupation must not be incorporated as original1030 palace"
+  },
+  {
+    "file": "05_ghazna_masud_iii_tower.jpg",
+    "source_page": "https://www.archnet.org/sites/3925",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/746277f8-3271-4010-b3d9-85db62e2f324/iiif",
+    "title": "Historical photograph of two later Ghazni towers, settlement and people",
+    "date_context": "Late eleventh–early twelfth century",
+    "use_limit": "Do NOT insert this surviving later monument in skyline of 977 or 1030. Function as minaret/victory tower debated.",
+    "rights": "Archnet source image; individual photographer/date/license not established in fetched site text; research reference only",
+    "dimensions": [
+      640,
+      450
+    ],
+    "bytes": 51347,
+    "sha256": "8e10067cf92de3602f24a609d05c613d643d7fed23a3b53f69ac6938c865f9ae",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Modern-era protective roofs and surrounding fabric; not early-eleventh-century skyline"
+  },
+  {
+    "file": "06_marble_panel_83-163.jpg",
+    "source_page": "https://www.brooklynmuseum.org/objects/110520",
+    "image_url": "https://imgsrv.brooklynmuseum.org/collections/objects/83.163_PS2.jpg?width=3840&quality=75",
+    "title": "Brooklyn marble dado panel: epigraphic band over vegetal carving",
+    "date_context": "1 Ramadan505 / 22March1112 per museum",
+    "use_limit": "Persian verse in foliated Kufic. Later than all rulers featured in narration; NOT Ferdowsi autograph or Mahmud-era inscription.",
+    "rights": "Brooklyn Museum photograph; item-specific license scope not established in current page; verify publication rights",
+    "dimensions": [
+      1039,
+      1536
+    ],
+    "bytes": 203209,
+    "sha256": "e447c58d0cf925fcb567c2671d7014a82eac07564d0bdd40d04f66ecfad4f5de",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review_caution": "Museum supports/clamps are modern; white surface does not establish original unpainted appearance"
+  }
+]

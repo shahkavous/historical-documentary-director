@@ -1,0 +1,135 @@
+[
+  {
+    "file": "01_khargird_nizamiyya.jpg",
+    "source_page": "https://www.archnet.org/sites/3867",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/8b85b13f-8bb6-4b10-8933-1d884275c630/iiif",
+    "title": "Khargird Nizamiyya, source image IIR0748",
+    "date_context": "Second half11thcentury; Archnet event1068, exact dating debated",
+    "use_limit": "Not Timurid Ghiyathiyya. Ruins/alterations; full original plan uncertain.",
+    "rights": "Individual reproduction/photographer license not established in fetched page; research reference, verify publication rights.",
+    "dimensions": [
+      640,
+      446
+    ],
+    "bytes": 50631,
+    "sha256": "ba42a64a9d7df9d17e0f632b3df03c2f89ecc20e188095816bb1b402dc6763a6",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review": "عکس سیاه‌وسفید خرابه‌ها؛ جرز بلند و نوار تزئین، خاک‌برداری و دیوار کوتاه؛ برای جزء و بافت، نه نمای سالم کامل.",
+    "reference_role": "limited_positive"
+  },
+  {
+    "file": "02_khargird_nizamiyya.jpg",
+    "source_page": "https://www.archnet.org/sites/3867",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/44a7ab54-7c03-4ad6-bac4-71e029960f51/iiif",
+    "title": "Khargird Nizamiyya, source image IIR0749",
+    "date_context": "Second half11thcentury; source photograph modern-era",
+    "use_limit": "Use surviving fabric/description only; do not infer complete Baghdad Nizamiyya.",
+    "rights": "Individual reproduction/photographer license not established in fetched page; research reference, verify publication rights.",
+    "dimensions": [
+      640,
+      442
+    ],
+    "bytes": 55464,
+    "sha256": "b16d4024b3babcfe3e3ac992c7ffc5f1c9743f1d2e2b001499ab9c0b52553f4f",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review": "عکس سیاه‌وسفید از جهت دیگر؛ بقایای جرز/قوس و نوار کتیبه؛ نقشهٔ کامل یا ارتفاع نهایی احراز نمی‌شود.",
+    "reference_role": "limited_positive"
+  },
+  {
+    "file": "03_isfahan_jami.jpg",
+    "source_page": "https://www.archnet.org/sites/1621",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/a47a9bcc-212a-4859-8460-77f7bae3df69/iiif",
+    "title": "Isfahan Friday Mosque, source image1",
+    "date_context": "Multi-period mosque; Nizam southdome1086–87, Taj northdome1088–89",
+    "use_limit": "Not a Nizamiyya madrasa or1040palace. Inspect actual visible phase before using.",
+    "rights": "Individual reproduction/photographer license not established in fetched page; research reference, verify publication rights.",
+    "dimensions": [
+      1500,
+      977
+    ],
+    "bytes": 231733,
+    "sha256": "48b718b49e29f5425844948413906cf247b78cee3becff944dabe7a303939ce3",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review": "صحن با حوض و ایوان کاشی‌پوش؛ الحاقات متأخر مشهود. مرجع منفی برای ۱۰۴۰، نه محیط سلجوقیِ آمادهٔ استفاده.",
+    "reference_role": "negative_later_phase"
+  },
+  {
+    "file": "04_isfahan_jami.jpg",
+    "source_page": "https://www.archnet.org/sites/1621",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/f9bdfc7b-d086-4095-b0b4-67ce1b188510/iiif",
+    "title": "Isfahan Friday Mosque, source image2",
+    "date_context": "Multi-period; phases must be distinguished",
+    "use_limit": "Do not copy later tilework/arcades into eleventh century.",
+    "rights": "Individual reproduction/photographer license not established in fetched page; research reference, verify publication rights.",
+    "dimensions": [
+      996,
+      1500
+    ],
+    "bytes": 380467,
+    "sha256": "9dcfc3498e6e31b00aedc4c97f70178eff85399e39834e3e2ca584b54816aa71",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review": "کاشی‌های آبی/زرد و کتیبهٔ ورودی جنوب‌شرقی؛ به بازسازی سدهٔ یازدهم منتقل نشود.",
+    "reference_role": "negative_later_phase"
+  },
+  {
+    "file": "05_isfahan_jami.jpg",
+    "source_page": "https://www.archnet.org/sites/1621",
+    "image_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/e0046790-e85c-4d8a-8b71-397af8dc7054/iiif",
+    "title": "Isfahan Friday Mosque, source image3",
+    "date_context": "Multi-period; phases must be distinguished",
+    "use_limit": "Exact component to be visually inspected; not a reference-backed Nizamiyya interior.",
+    "rights": "Individual reproduction/photographer license not established in fetched page; research reference, verify publication rights.",
+    "dimensions": [
+      640,
+      470
+    ],
+    "bytes": 43695,
+    "sha256": "e9300766d472fca69427c4cee0a81e8a422929756d8a69fee5b1e4d49a704898",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review": "نمای بیرونی سیاه‌وسفید گنبد، مناره و ساختمان‌های مجاور؛ جزء دقیق گنبد تعیین نشده. نه فضای داخلی و نه اثبات نمای دست‌نخوردهٔ سلجوقی.",
+    "reference_role": "comparison_unresolved_component"
+  },
+  {
+    "file": "06_khargird_inscription_figure.jpg",
+    "source_page": "https://www.iranicaonline.org/articles/nezam-al-molk/",
+    "image_url": "https://www.iranicaonline.org/wp-content/uploads/2024/10/nezam-al-molk-fig1.jpg",
+    "title": "Khargird Nizamiyya inscription, documentary figure reproduced after Godard1949",
+    "date_context": "Eleventh-century inscription in modern documentation",
+    "use_limit": "Source caption identifies inscription fragment; no authenticated complete wall/campus layout.",
+    "rights": "Individual reproduction/photographer license not established in fetched page; research reference, verify publication rights.",
+    "dimensions": [
+      800,
+      537
+    ],
+    "bytes": 81552,
+    "sha256": "396f2f73cb7e3ff709503c67423781129e9891b9a22e39d5fd9a5c61fe39f6c2",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review": "جزء مستند کتیبهٔ کوفی گیاهی با تزئین و سطح آسیب‌دیده؛ شاهد جزئیات خرگرد، نه نقشهٔ مدرسه.",
+    "reference_role": "limited_positive"
+  },
+  {
+    "file": "07_nishapur_inkwell_40-170-116.jpg",
+    "source_page": "https://www.metmuseum.org/art/collection/search/449810",
+    "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/449810/907333/main-image",
+    "title": "Bronze inkwell, Met40.170.116, named Abdallah ibn al-Hasan Pars",
+    "date_context": "Probably11thcentury; excavated Nishapur",
+    "use_limit": "Small object H4.4cm diameter7cm. Not Nizam al-Mulk personal possession or proof all scribal gear identical.",
+    "rights": "Individual reproduction/photographer license not established in fetched page; research reference, verify publication rights.",
+    "dimensions": [
+      1200,
+      969
+    ],
+    "bytes": 66032,
+    "sha256": "4246041fa928869acea87156bc75c4fc2d494021b30c663e0198aa21072c7bf2",
+    "status": "downloaded_verified",
+    "visually_reviewed": true,
+    "visual_review": "دوات استوانه‌ای کوچک و فرسوده با بدنهٔ کتیبه‌دار؛ مرجع شیء هم‌دورهٔ تقریبی، نه وسیلهٔ شخصی وزیر.",
+    "reference_role": "limited_positive"
+  }
+]

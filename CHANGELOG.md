@@ -2,6 +2,14 @@
 
 All notable changes to this skill are documented here.
 
+## [Unreleased] — 2026-12-29
+
+- Reviewed and verified the Google Drive v18 snapshot (351 source files, 95 images; three complementary ZIPs with matching hashes).
+- Updated the active historical specification with the user-authorized Persian brevity rule and conditional Sasanian soldier/flag reference slots; preserved the pre-brevity snapshot.
+- Added section-aware navigation, late Sasanian and Tahirid/Saffarid decision registers, and updated segmentation/audit workflows.
+- Added `docs/historical-iran-v18/`: professional Persian overview, section register, 12 section folders with documented research/decision gaps, reference metadata, media policy and sanitized verification manifest.
+- Preserved `docs/narration-full.txt` byte-for-byte against the v18 export. No image binaries, private uploads, backup ZIPs, remote story edits or new AI media were published/generated.
+
 ## [1.0.0] — 2026-11-30
 
 - Initial public release as `historical-documentary-director`

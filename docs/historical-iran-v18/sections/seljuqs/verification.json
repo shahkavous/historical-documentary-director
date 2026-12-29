@@ -1,0 +1,61 @@
+{
+  "checked_on": "2026-11-29",
+  "saved_images": 7,
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "file": "01_khargird_nizamiyya.jpg",
+      "sha256_match": true,
+      "bytes_match": true,
+      "image_decode_verified": true,
+      "visually_reviewed": true
+    },
+    {
+      "file": "02_khargird_nizamiyya.jpg",
+      "sha256_match": true,
+      "bytes_match": true,
+      "image_decode_verified": true,
+      "visually_reviewed": true
+    },
+    {
+      "file": "03_isfahan_jami.jpg",
+      "sha256_match": true,
+      "bytes_match": true,
+      "image_decode_verified": true,
+      "visually_reviewed": true
+    },
+    {
+      "file": "04_isfahan_jami.jpg",
+      "sha256_match": true,
+      "bytes_match": true,
+      "image_decode_verified": true,
+      "visually_reviewed": true
+    },
+    {
+      "file": "05_isfahan_jami.jpg",
+      "sha256_match": true,
+      "bytes_match": true,
+      "image_decode_verified": true,
+      "visually_reviewed": true
+    },
+    {
+      "file": "06_khargird_inscription_figure.jpg",
+      "sha256_match": true,
+      "bytes_match": true,
+      "image_decode_verified": true,
+      "visually_reviewed": true
+    },
+    {
+      "file": "07_nishapur_inkwell_40-170-116.jpg",
+      "sha256_match": true,
+      "bytes_match": true,
+      "image_decode_verified": true,
+      "visually_reviewed": true
+    }
+  ],
+  "link_only_failed_download": {
+    "url": "https://isfahanjamehmosque.com/wp-content/uploads/2023/08/20190730_115730_HDR2.jpg",
+    "reason": "SSL connection failed; no local file"
+  },
+  "note": "Research date follows current session date. Previous archive receipts are preserved as written."
+}

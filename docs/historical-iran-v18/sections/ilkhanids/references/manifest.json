@@ -1,0 +1,44 @@
+[
+  {
+    "file": "01_court_shahnama.jpg",
+    "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/451082/900272/main-image",
+    "source_url": "https://www.metmuseum.org/essays/folios-from-the-great-mongol-shahnama-book-of-kings",
+    "bytes": 248632,
+    "sha256": "471a3f868ef07ec3bcbcd92941b2f9ec08863b75634a95101e7319e676143abd",
+    "dimensions": [
+      888,
+      1200
+    ],
+    "limitations": "1330s; epic Nushirvan scene, NOT historical portrait of Hulagu; later than1256; material-culture comparison only.",
+    "visually_reviewed": true,
+    "rights": "Check institutional rights before reuse; no blanket rights assertion."
+  },
+  {
+    "file": "02_funeral_shahnama.jpg",
+    "image_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/448938/904030/main-image",
+    "source_url": "https://www.metmuseum.org/essays/folios-from-the-great-mongol-shahnama-book-of-kings",
+    "bytes": 340716,
+    "sha256": "fb1dcc3de4e009fd9ccb1dd39f400ad3ba6e0d72fc809f43d2e3401cd7b7ccf2",
+    "dimensions": [
+      873,
+      1200
+    ],
+    "limitations": "1330s; epic funeral of Isfandiyar, NOT documented funeral of Abu Said or Chinggis; painted convention not mandatory reconstruction.",
+    "visually_reviewed": true,
+    "rights": "Check institutional rights before reuse; no blanket rights assertion."
+  },
+  {
+    "file": "03_alamut_manuscript.jpg",
+    "image_url": "https://www.mpiwg-berlin.mpg.de/sites/default/files/styles/content_central_image/public/migrated/1256-alamut.jpeg?itok=tqha5Qj0",
+    "source_url": "https://www.mpiwg-berlin.mpg.de/research/projects/maragha-observatory-complex-ilkhanid-iran",
+    "bytes": 67507,
+    "sha256": "f4f17f9817ab0385066c9016c2ce77f28936ad327f8067b11650c634d17d7c6a",
+    "dimensions": [
+      631,
+      461
+    ],
+    "limitations": "BnF Supplement persan1113 per institutional caption; illustration date/folio not verified here. Retrospective manuscript image, NOT measured Alamut plan or contemporary eyewitness image.",
+    "visually_reviewed": true,
+    "rights": "Check institutional rights before reuse; no blanket rights assertion."
+  }
+]

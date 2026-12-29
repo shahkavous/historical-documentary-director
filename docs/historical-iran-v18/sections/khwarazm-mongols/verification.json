@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29",
+  "saved_images": 6,
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "file": "01_kalan_minaret.jpg",
+      "hash_bytes_dimensions_decode": true,
+      "directly_viewed": true
+    },
+    {
+      "file": "02_kalan_context.jpg",
+      "hash_bytes_dimensions_decode": true,
+      "directly_viewed": true
+    },
+    {
+      "file": "03_sanjar_mausoleum.jpg",
+      "hash_bytes_dimensions_decode": true,
+      "directly_viewed": true
+    },
+    {
+      "file": "04_lamellar_helmet.jpg",
+      "hash_bytes_dimensions_decode": true,
+      "directly_viewed": true
+    },
+    {
+      "file": "05_stirrups.jpg",
+      "hash_bytes_dimensions_decode": true,
+      "directly_viewed": true
+    },
+    {
+      "file": "06_inkwell.jpg",
+      "hash_bytes_dimensions_decode": true,
+      "directly_viewed": true
+    }
+  ],
+  "total_image_bytes": 838069,
+  "not_in_backup_version": 11,
+  "source_access_limit": "Iranica detailed search excerpts only; direct article requests hit403botcheck, no bypass attempted."
+}

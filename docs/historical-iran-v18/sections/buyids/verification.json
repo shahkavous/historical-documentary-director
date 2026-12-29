@@ -1,0 +1,35 @@
+{
+  "status": "verified",
+  "checked_on": "2026-11-29",
+  "notes": [
+    "00_SOURCE_NARRATION.md",
+    "01_CLAIM_CHECK.md",
+    "02_HISTORY_PLACES.md",
+    "03_ARCHITECTURE_ENVIRONMENTS.md",
+    "04_PEOPLE_MILITARY_MATERIAL.md",
+    "05_REFERENCE_CATALOG.md",
+    "06_SOURCES_CHECKLIST.md",
+    "README.md"
+  ],
+  "images": [
+    "01_jurjir_portal.jpg",
+    "02_jurjir_archival.jpg",
+    "03_nain_plan.jpg",
+    "04_nain_photo.jpg",
+    "05_iraqi_textile_32-129-2.jpg",
+    "06_bastam_coin_39-40-127-35.jpg",
+    "07_ibn_al_bawwab_quran_1000.jpg",
+    "08_nain_architecture.jpg"
+  ],
+  "image_count": 8,
+  "image_bytes": 1298405,
+  "checks": [
+    "Pillow decode/verify",
+    "dimensions",
+    "byte count",
+    "SHA-256",
+    "direct visual review",
+    "source and caveat fields retained"
+  ],
+  "scope": "Research-image verification. Later scene decisions are recorded in07_SECTION_DECISIONS.md; no AI imagery. v8 predates this pack; see latest backup receipt for current backup."
+}

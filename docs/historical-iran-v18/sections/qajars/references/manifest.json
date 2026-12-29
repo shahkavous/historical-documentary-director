@@ -1,0 +1,129 @@
+{
+  "project": "Qajar preliminary research",
+  "date": "2026-11-29",
+  "asset_count": 6,
+  "ai_generated": false,
+  "publication_rights_cleared": false,
+  "assets": [
+    {
+      "file": "references/01_fath_ali_shah_vam.jpg",
+      "source_id": "S15",
+      "source_page": "https://collections.vam.ac.uk/item/O97147/portrait-of-fath-ali-shah-oil-painting-abdullah-khan/",
+      "download_url": "https://framemark.vam.ac.uk/collections/2006AF6960/full/735,/0/default.jpg",
+      "bytes": 180182,
+      "sha256": "4b12298f2c3e2e06f694bb112d0a231c7f9719b035aebebea80d30d92b23b844",
+      "dimensions": [
+        735,
+        1312
+      ],
+      "format": "JPEG",
+      "visually_reviewed": true,
+      "review_method": "read_file individual image display",
+      "role": "comparative_positive",
+      "observations": "Full-length painted royal portrait; long dark beard, tall jeweled hat, red ceremonial robe and jeweled belt/armlets. Stylized court image, not a field uniform.",
+      "depicted_or_object_date": "1797–1834; gallery label 1800–1830",
+      "rights_and_limits": "V&A; rights not cleared for publication; research reference only.",
+      "user_approved_character_sheet": false
+    },
+    {
+      "file": "references/02_abbas_mirza_iamm.jpg",
+      "source_id": "S16",
+      "source_page": "https://islamicart.museumwnf.org/database_item.php?id=object%3BEPM%3Bmy%3BMus21%3B2%3Ben",
+      "download_url": "https://images.museumwnf.org/zoom/objects/epm/my/21/2/1.jpg",
+      "bytes": 72646,
+      "sha256": "a711b2045c2e9f4cc3f8a1990cb831ec8e9000f6462a9db9af7b76136da947a8",
+      "dimensions": [
+        518,
+        1024
+      ],
+      "format": "JPEG",
+      "visually_reviewed": true,
+      "review_method": "read_file individual image display",
+      "role": "comparative_positive",
+      "observations": "Full-length painted prince with tall dark hat, beard, red long robe, bow and arrow; troops very small at lower left. Portrait cannot establish all troop uniform details or prince appearance in 1804.",
+      "depicted_or_object_date": "circa 1818–1820",
+      "rights_and_limits": "Copyright Islamic Arts Museum Malaysia; visible watermark preserved. No commercial permission obtained.",
+      "user_approved_character_sheet": false
+    },
+    {
+      "file": "references/03_mahd_olya_archive.jpg",
+      "source_id": "S18",
+      "source_page": "http://www.qajarwomen.org/en/items/1261A38.html",
+      "download_url": "https://s3.amazonaws.com/assets.qajarwomen.org/thumbs/it_4594.jpg?1381263068",
+      "bytes": 54285,
+      "sha256": "ceb8fa73c25204c5cb1269d45b2237a250ca890f733de37baef15d0e978628da",
+      "dimensions": [
+        173,
+        173
+      ],
+      "format": "JPEG",
+      "visually_reviewed": true,
+      "review_method": "read_file individual image display",
+      "role": "limited_comparative",
+      "observations": "Tiny black-and-white seated portrait; patterned draped garment, visible face, chair and carpet. Too small for detailed facial design; date too broad to lock appearance in 1851.",
+      "depicted_or_object_date": "mid/late 19th century",
+      "rights_and_limits": "Institute for Iranian Contemporary Historical Studies, repository ع 3-5302, via Women’s Worlds in Qajar Iran. Publication requires repository credit; commercial use requires repository permission.",
+      "user_approved_character_sheet": false
+    },
+    {
+      "file": "references/04_golestan_1813_map.jpg",
+      "source_id": "S06",
+      "source_page": "https://www.iranicaonline.org/articles/golestan-treaty/",
+      "download_url": "https://www.iranicaonline.org/wp-content/uploads/2024/10/golestan-fig1.jpg",
+      "bytes": 86452,
+      "sha256": "a71089f893ac8babbb9533c7d8457bdcd4681ff82926c18c078470efa5624162",
+      "dimensions": [
+        800,
+        495
+      ],
+      "format": "JPEG",
+      "visually_reviewed": true,
+      "review_method": "read_file individual image display",
+      "role": "research_map",
+      "observations": "Black-and-white map labeled approximate 1813 Russo-Persian frontier and Ottoman boundary; shows Golestan in Qarabagh, Erevan, Nakhjavan and Caspian coast. Modern scholarly map, not an in-world period document or 1828 map.",
+      "depicted_or_object_date": "modern map depicting 1813",
+      "rights_and_limits": "Encyclopaedia Iranica; image reuse rights not cleared.",
+      "user_approved_character_sheet": false
+    },
+    {
+      "file": "references/05_naser_later_1871_negative.webp",
+      "source_id": "S19",
+      "source_page": "https://collections.lacma.org/object/64372",
+      "download_url": "https://collections-images.lacma.org/images/64372/64372-1-primary.webp",
+      "bytes": 1358126,
+      "sha256": "cde3b364e6b62e43c7fa059e1ecdcb2b78b1a560ac961ef8e7051217d66c39fa",
+      "dimensions": [
+        1932,
+        2560
+      ],
+      "format": "WEBP",
+      "visually_reviewed": true,
+      "review_method": "read_file individual image display",
+      "role": "negative_temporal_reference",
+      "observations": "Bust portrait with dark jeweled hat, beard/moustache, green sash and heavily decorated uniform within floral border. Current institutional dating is 1871–1872, despite old search labels circa 1850. NOT the accepted 1848–1852 character design.",
+      "depicted_or_object_date": "1288 AH / 1871–1872",
+      "rights_and_limits": "Photo © Museum Associates/LACMA; commercial rights not cleared.",
+      "user_approved_character_sheet": false
+    },
+    {
+      "file": "references/06_fin_plan_archnet.jpg",
+      "source_id": "S11",
+      "source_page": "https://www.archnet.org/sites/4725",
+      "download_url": "https://archnet-3-prod-iiif-cloud-c0fe51f0b9ac.herokuapp.com/public/resources/4fb30c58-68d3-4804-b87f-f5520e3d2fb5/iiif",
+      "bytes": 73378,
+      "sha256": "c7aee9e025d27eed0d44f72a6b209a867d5d23c748e5f20f418c6b62b6dfa4f7",
+      "dimensions": [
+        484,
+        640
+      ],
+      "format": "JPEG",
+      "visually_reviewed": true,
+      "review_method": "read_file individual image display",
+      "role": "architectural_comparative",
+      "observations": "Monochrome garden plan with enclosing walls/towers, axial channels, planting grids and pavilions. No readable labels identifying the murder chamber; does not prove interior bath layout.",
+      "depicted_or_object_date": "drawing date not established; standing complex contains multiple periods",
+      "rights_and_limits": "Archnet image IMG08963; creator/date not established from page, reproduction rights not cleared. Endpoint redirected to archnet.sourceimage.cloud; original downloaded file preserved.",
+      "user_approved_character_sheet": false
+    }
+  ]
+}

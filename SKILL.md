@@ -24,10 +24,11 @@ Every answer separates **TECHNICAL** (what must be true for the shot to exist: r
 ### Authoritative reading order (historical)
 
 1. **This `SKILL.md`** — routing + invocation rules.
-2. **`prompts/historical-documentary/SYSTEM_PROMPT.md`** — segmentation, language protocol, Visual Anchor, 1:1 mapping, hallucination boundary, camera diversity, abstract-visualization routes, emoji rules. **Preserved verbatim — never paraphrased as spec.**
+2. **`prompts/historical-documentary/SYSTEM_PROMPT.md`** — active v18 segmentation, language protocol, Visual Anchor, 1:1 mapping, hallucination boundary, camera diversity, abstract-visualization routes, emoji rules and user additions. **Never paraphrase it as spec.**
 3. **`prompts/historical-documentary/VISUAL_DIRECTION.md`** — workflow, reference map, historical boundaries, what not to invent.
 4. **`prompts/historical-documentary/APPROVED_CREATIVE_LESSONS.md`** — what was *actually* approved, reusable principles, 8-point pre-generation checklist. Read before every new scene batch.
-5. **`SASANIAN_SECTION_NOTES.md` / `ARMENIA_SECTION_NOTES.md`** — latest section staging and exclusions.
+5. **`SASANIAN_SECTION_NOTES.md` / `ARMENIA_SECTION_NOTES.md` / `LATE_SASANIAN_SECTION_NOTES.md` / `TAHIRID_SAFFARID_SECTION_NOTES.md`** — latest section staging and exclusions.
+6. **`PROJECT_INDEX.md`** and the active section's `07_SECTION_DECISIONS.md` under `docs/historical-iran-v18/sections/` — section-specific production state; scene numbering resets per section.
 
 ---
 
@@ -66,7 +67,7 @@ Default: [`workflows/narration_to_shotlist.md`](workflows/narration_to_shotlist.
 | # | Step | Read | Output section | Done when |
 |---|---|---|---|---|
 | 1 | Understand | `core/decision_engine.md` + `core/historical_fidelity.md` + `core/segmentation.md` + mode + adapter | Brief card | intent in user's words, era bounds, reference sheet inventory, ratio 16:9, target |
-| 2 | Structure | — | Beat map | every meaning-based segment has a word/meaning anchor; 3–15 words; causality preserved |
+| 2 | Structure | — | Beat map | every meaning-based segment has a word/meaning anchor; Persian normally 5–12 words, maximum 15; causality preserved |
 | 3 | Emotion | — | Emotion timeline | dominant + secondary + intensity 0–5 per beat |
 | 4 | Visual strategy | `core/visual_storytelling.md`, `colour/colour_direction.md`, `references/historical_boundaries.md` | Ledger / see-hide / motifs / colour script / lens identity | every reveal has a hide; every motif returns |
 | 5 | Shot decisions | Only the domain files each shot needs | Shot list per `templates/shot_blueprint.md` (compressed into Sentence/Scene) | each move passes motive gate; diversity holds; 1 rejected alt on 3 key beats |
@@ -110,7 +111,7 @@ Short paths:
 18. Keep the user's narrative intent.
 
 ### Historical additions (from SYSTEM_PROMPT + VISUAL_DIRECTION + lessons)
-19. **Segment by meaning, not by time.** 3–15 words, cause→effect preserved, zero omission — repeat the implied subject rather than drop a name or detail.
+19. **Segment by meaning, not by time.** Persian normally 5–12 words, hard maximum 15 (otherwise the 3–15 ceiling), cause→effect preserved, zero omission — repeat the implied subject rather than drop a name or detail.
 20. **Visual Anchor is mandatory:** `(Camera) [Civilization | Year | Subject | Location]` in English, most accurate defensible era.
 21. **Character references:** never describe costume/face/hair for named characters — posture, action, eyeline and micro-expression only. 👨/👩 once per name per Scene (anchor+body = one), not in `Sentence`.
 22. **Environment references:** 🏛️ once per setting per Scene on first reference-backed palace/environment; one coherent frame, never a collage; preserve sheet layout.
@@ -125,11 +126,11 @@ Short paths:
 
 ### Historical shot list (default)
 ```
-1 | Sentence: <Persian — the segment as authored, 3–15 words>
+1 | Sentence: <Persian — the segment as authored, normally 5–12 words; maximum 15>
 - Scene: (Wide establishing shot) [Sasanian Empire | 224 CE | Ardashir's deployment | Western frontier] <English cinematic scene …>
 ```
 * Number sequentially. **One** Sentence line + **one** Scene line per item. One blank line between items. No intro/outro text when the user asked for a shot list.
-* `Sentence` = input language. `Scene` = English. Visual Anchor first in every Scene.
+* `Sentence` = input language. `Scene` = English. Visual Anchor first in every Scene. For Persian, follow the v18 practical target of normally 5–12 words and never exceed 15; split at a meaningful grammatical boundary without omitting details.
 * Emoji + reference rules per `SYSTEM_PROMPT.md`.
 
 ### When the user asked for a report (opt-in)
