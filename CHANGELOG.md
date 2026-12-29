@@ -1,8 +1,23 @@
 # Changelog
 
+<!-- Downstream review additions 2026-11-29; previous historical entries retained. -->
+
 All notable changes to this skill are documented here.
 
-## [Unreleased] — 2026-12-29
+## [Unreleased]
+
+### Hardening review — 2026-11-29
+
+- Added schema-first finite/typed timeline validation, strict bounded JSON reads, duplicate-ID/geography checks and complete camera/focus/text-hold intervals; reject malformed CLI inputs without dumping their contents.
+- Added offline regression tests and `projectcheck.py`: private/media/credential/SVG checks, selected live relative links, pinned-CI rules and frozen v18 integrity verification.
+- Hardened CI with full action SHAs, read-only permissions, no persisted checkout credentials, timeout, concurrency and a configured Python 3.11–3.13 matrix. Local verification does not substitute for a remote Actions run.
+- Consolidated both upstream-derived renderer entry points into a validated local implementation: no execution on import, explicit licensed fonts, source metadata preflight, controlled temporary filenames, no clobber, silent output and disabled caption expansion. Real FFmpeg/media rendering remains unverified in this environment.
+- Added NOTICE, rights-scope/release gates, truthful security/privacy limits and maintenance/review guides; strengthened public contribution templates and private-upload ignore rules. No legal-clearance or zero-security-issues guarantee is asserted.
+- Clarified skill-reference paths without changing source narration, authoritative SYSTEM_PROMPT, example edit plans or the 132 manifest-covered v18 archive files.
+
+### Prior entries — recorded date 2026-12-29
+
+The following entries and the original 1.0.0 date below are inherited chronology, not reverified release dates. Their future-dated labels are retained as historical records rather than silently corrected by this review.
 
 - Reviewed and verified the Google Drive v18 snapshot (351 source files, 95 images; three complementary ZIPs with matching hashes).
 - Updated the active historical specification with the user-authorized Persian brevity rule and conditional Sasanian soldier/flag reference slots; preserved the pre-brevity snapshot.

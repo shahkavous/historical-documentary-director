@@ -5,7 +5,11 @@ title: "[bug] "
 labels: bug
 ---
 
-**Narration (paste exact Persian/English input)**
+<!-- Modified downstream: synthetic-only public reports; see SECURITY.md and docs/COMPLIANCE.md. -->
+> **Public issue:** use a minimal synthetic example. Do not paste private narration, personal data, real reference sheets, tokens or unredacted logs. For security/rights/privacy concerns, use the contact described in SECURITY.md first. Submit only material you have permission to publish.
+
+
+**Narration (minimal synthetic Persian/English reproduction)**
 
 ```
 ```
@@ -16,7 +20,7 @@ labels: bug
 - Actual Visual Anchor produced:
 - What is wrong (history / camera / reference leak / adapter) ?
 
-**Reference sheets used (if any)**
+**Reference role and non-sensitive description (do not attach private sheets)**
 
 **cdcheck output (if timeline)**
 

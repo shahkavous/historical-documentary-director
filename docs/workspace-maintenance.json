@@ -77,5 +77,32 @@
     ],
     "merged_with": "0637878, 8f3bfea, fc215c8 (Cloud AI: README redesign, install fixes, claim corrections)",
     "note": "All 105-file backup textual content now present verbatim; 58MB image binaries remain as documented placeholders per user choice (reversible)"
+  },
+  "repository_hardening_review": {
+    "review_date": "2026-11-29",
+    "base_commit": "da13f6ac8f8ef17ccc7b69880f9abdf9e47740b7",
+    "status": "local checks passed; publication and remote CI status are tracked separately in GitHub commit/Actions records",
+    "scope": [
+      "validator/schema robustness and regression tests",
+      "private-file/credential/SVG/link publication guard",
+      "read-only SHA-pinned CI with configured Python 3.11–3.13 matrix",
+      "shared local renderer safety; real media encode unverified",
+      "provenance, rights/privacy gates, truthful security policy and contributor templates"
+    ],
+    "preserved": [
+      "all 132 v18 manifest-covered files",
+      "full narration",
+      "authoritative historical SYSTEM_PROMPT",
+      "all example edit plans and timelines",
+      "original upstream README snapshot"
+    ],
+    "limitations": [
+      "not legal clearance",
+      "not exhaustive security/history audit",
+      "only locally installed Python runtime executed",
+      "no real FFmpeg/source media render",
+      "inherited future-dated chronology retained; not certified"
+    ],
+    "report": "docs/QUALITY_REVIEW.md"
   }
 }

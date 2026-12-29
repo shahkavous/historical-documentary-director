@@ -1,3 +1,4 @@
+# Modified downstream 2026-11-29: least-privilege pinned CI and offline regression matrix.
 name: ci
 
 on:
@@ -5,26 +6,48 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
+
+# Repository-content validation does not need write permission or repository secrets.
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   validate:
+    name: validate (Python ${{ matrix.python }})
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.12', '3.13']
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
-          python-version: "3.11"
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit and regression tests (no network/media rendering)
+        run: python -m unittest discover -s tests -v
       - name: cdcheck selftest
         run: python scripts/cdcheck.py selftest
       - name: cdcheck lint
         run: python scripts/cdcheck.py lint .
-      - name: cdcheck timelines
+      - name: Repository hygiene, links and frozen archive integrity
+        run: python scripts/projectcheck.py
+      - name: Validate all shipped timelines
         run: |
           python scripts/cdcheck.py timeline examples/sasanian_opening/timeline.json
           python scripts/cdcheck.py timeline examples/tears_of_steel/timeline.json
           python scripts/cdcheck.py timeline examples_upstream/tears_of_steel/timeline.json
           python scripts/cdcheck.py timeline examples_upstream/example_timeline.json
-      - name: skill frontmatter size
+      - name: Compile maintained Python without running renderers
+        run: python -m compileall -q scripts tests examples examples_upstream
+      - name: Skill entry stays concise
         run: |
-          test $(wc -l < SKILL.md) -lt 500 || (echo "SKILL.md >= 500 lines" && exit 1)
-          echo "SKILL.md $(wc -l < SKILL.md) lines — ok"
+          test "$(wc -l < SKILL.md)" -lt 500 || (echo 'SKILL.md >= 500 lines' && exit 1)

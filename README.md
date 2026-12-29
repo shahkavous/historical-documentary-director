@@ -1,3 +1,4 @@
+<!-- Downstream maintenance 2026-11-29: tested validator hardening, rights boundary and current CI/renderer documentation. -->
 <div align="center">
 
 <img src="assets/readme/banner.svg" width="100%" alt="Historical Documentary Director — Persian narration → cinematic shot list → AI-ready prompts">
@@ -376,7 +377,7 @@ historical-documentary-director/
 ├── examples/
 │   ├── sasanian_opening/               flagship: approved written scenes + prompts + timeline
 │   └── tears_of_steel/                 upstream demo (Blender Foundation, CC BY 3.0)
-├── examples_upstream/                unmodified upstream examples, validated in CI
+├── examples_upstream/                upstream-derived examples; maintained renderer, validated in CI
 │
 ├── docs/
 │   ├── historical-iran-v18/            sectioned v18 archive
@@ -386,7 +387,7 @@ historical-documentary-director/
 │   ├── narration-full.txt              complete narration
 │   └── workspace-maintenance.json      provenance and upstream revision
 │
-├── uploads/                          your reference sheets — ships empty
+├── uploads/                          local-only reference sheets; only README is tracked
 ├── assets/readme/                    banner and diagram used by this page
 └── .github/                          CI workflow, issue and pull-request templates
 ```
@@ -428,7 +429,7 @@ python scripts/cdcheck.py timeline examples/tears_of_steel/timeline.json
 | Sasanian opening timeline | `timeline: 0 errors, 0 warnings` |
 | Tears of Steel timeline | `timeline: 0 errors, 1 warnings` — a deliberate depth-of-field budget warning |
 
-Every push and pull request to `main` runs the same checks on Python 3.11 through [`ci.yml`](.github/workflows/ci.yml), together with the upstream timelines and a size guard that keeps `SKILL.md` under 500 lines.
+Every push and pull request to `main` runs regression/hygiene checks on Python 3.11–3.13 through [`ci.yml`](.github/workflows/ci.yml), together with the upstream timelines and a size guard that keeps `SKILL.md` under 500 lines.
 
 ---
 
@@ -442,6 +443,10 @@ Every push and pull request to `main` runs the same checks on Python 3.11 throug
 | The skill, its validator and examples | The chat history and the complete archive of every scene prompt |
 
 A file name or hash in a manifest does **not** mean the binary is on GitHub, and access to an image is not a licence to republish it. The v18 update produced no AI-generated historical imagery and edited no remote document; the banner and diagram on this page are hand-written SVG. Details: [`MEDIA_POLICY.md`](docs/historical-iran-v18/MEDIA_POLICY.md).
+
+**License scope:** [Apache-2.0](LICENSE) does not clear third-party quotations, images, full-narration ownership or model-upload permissions. Keep [NOTICE](NOTICE); review [rights and release gates](docs/COMPLIANCE.md) and [security/privacy limits](SECURITY.md). NC/ND/SA sources are research flags, not an Apache sublicense. Owner/rightsholder clearance remains open.
+
+**Engineering hardening:** schema-first finite-input validation, regression tests, private-file/credential/SVG guards, frozen-archive integrity checks, SHA-pinned read-only CI and a shared no-clobber renderer. Run the [maintenance checklist](docs/MAINTENANCE.md); see the [review report](docs/QUALITY_REVIEW.md) for evidence, scope and unverified items. These changes are not legal or security certification.
 
 ---
 
@@ -467,6 +472,8 @@ The archive records five separate states: **requested → selected → delivered
 **«کارگردان مستند تاریخی»** یک Skill برای Claude Code است که روایت تاریخی فارسی یا انگلیسی را به شات‌لیست آمادهٔ تولید تبدیل می‌کند: برای هر جمله، یک صحنهٔ انگلیسی مستقل با دقت تاریخی و تصمیم‌های مستدل دوربین، نور و ترکیب‌بندی. خروجی برای ابزارهای Nano Banana, Veo, Runway, Kling, Luma, Blender و همچنین گروه فیلم‌برداری قابل استفاده است.
 
 ### چه چیزی تازه است؟
+
+- **سخت‌سازی فنی و حقوقی:** اعتبارسنج مقاوم‌تر، تست‌های رگرسیون، کنترل فایل خصوصی و CI محدودشده؛ [گزارش بررسی](docs/QUALITY_REVIEW.md) و [مرز مجوزها و موارد نیازمند تأیید مالک](docs/COMPLIANCE.md). قبولی تست به‌معنای تضمین حقوقی یا تأیید تصاویر نیست.
 
 - **آرشیو بخش‌بندی‌شدهٔ v18** با ۱۶ بخش مستند از آغاز ساسانیان تا پهلوی و ۱۲ پروندهٔ پژوهشی: [شروع از اینجا](docs/historical-iran-v18/README.md)
 - **دستور فعال v18** با قاعدهٔ کوتاه‌نویسی فارسی (معمولاً ۵ تا ۱۲ واژه، حداکثر ۱۵) و اسلات‌های خالی و شرطی سرباز و پرچم: [`SYSTEM_PROMPT.md`](prompts/historical-documentary/SYSTEM_PROMPT.md)
@@ -504,7 +511,7 @@ History fidelity matters more than cleverness. In short:
 
 - **Do not edit `SYSTEM_PROMPT.md`** in a pull request — propose changes through an issue.
 - One sentence, one scene. Never add plot the narration did not state.
-- Run the three validator commands before every pull request.
+- Run the full offline regression, validator and repository-hygiene checks in the maintenance guide before every pull request.
 - New historical regions go into `references/historical_boundaries.md` first, then into section notes.
 
 Full rules: [`CONTRIBUTING.md`](CONTRIBUTING.md) · Sensitive reports: [`SECURITY.md`](SECURITY.md) · Releases: [`CHANGELOG.md`](CHANGELOG.md)
@@ -515,12 +522,12 @@ Full rules: [`CONTRIBUTING.md`](CONTRIBUTING.md) · Sensitive reports: [`SECURIT
 
 - The engine, structure, adapters and the first 18 principles derive from **[cinematography-director](https://github.com/jayaprakash-pixel/cinematography-director)** by [Jayaprakash](https://github.com/jayaprakash-pixel), Apache-2.0. The pinned upstream revision is recorded in [`docs/workspace-maintenance.json`](docs/workspace-maintenance.json).
 - The [Tears of Steel](https://mango.blender.org) demo remains with credit to the Blender Foundation, CC BY 3.0.
-- The historical task specification, approved lessons, reference doctrine, section notes and the v18 archive are the author's own production knowledge.
+- The historical specification, approved lessons, reference doctrine, section notes and v18 archive record the downstream production workflow. This review does not certify authorship or third-party clearance of every included passage.
 - No chat history, credentials or running environment are included.
 
 ## 📄 License
 
-[Apache License 2.0](LICENSE). You may copy, modify and share the skill; keep the attribution above. Research images referenced by the manifests keep their own rights and are not covered by this licence.
+[Apache License 2.0](LICENSE) is the stated project license for contributions their rightsholders can license on those terms. Keep applicable notices, including [NOTICE](NOTICE). Third-party quotations, research/reference material and external media retain their own rights; public narration ownership and intended reuse still need owner confirmation. Read [COMPLIANCE](docs/COMPLIANCE.md); repository publication is not blanket legal clearance.
 
 <div align="center">
 <br>

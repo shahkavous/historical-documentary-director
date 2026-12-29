@@ -5,7 +5,10 @@
   python cdcheck.py lint [skill_dir]           lint SKILL.md + knowledge files (exit 1 on errors)
   python cdcheck.py selftest                   run the built-in checks of this script
 """
+# Modified from cinematography-director (upstream attribution: NOTICE).
+# Hardening: schema-first validation, finite input, safe CLI errors and complete event timing.
 import json, os, re, sys
+from timeline_shape import check_shape, strict_load
 
 MOTIVATIONS = {"FOLLOW", "REVEAL", "APPROACH", "WITHDRAW", "RELATE", "ORIENT", "SUBJECTIVE", "RHYTHM", "EXPRESSIVE"}
 MOVES = {"static", "pan", "tilt", "push_in", "pull_out", "dolly_in", "dolly_out", "track", "truck", "pedestal",
@@ -29,9 +32,28 @@ def side(line, p):
     return 0 if abs(v) < 1e-9 else (1 if v > 0 else -1)
 
 
+def check_event_time(event, shot, tag, tol, required=True):
+    errors = []
+    start, end = 't0' in event, 't1' in event
+    if start != end:
+        return [f'{tag}: provide both t0 and t1, or neither']
+    if start:
+        if event['t1'] <= event['t0']:
+            errors.append(f'{tag}: t1 must be > t0')
+        if event['t0'] < shot['t0'] - tol or event['t1'] > shot['t1'] + tol:
+            errors.append(f'{tag}: event outside the shot')
+    elif required and not event.get('trigger', '').strip():
+        errors.append(f'{tag}: needs t0/t1 or a trigger')
+    if event.get('reason') is not None and not event['reason'].strip():
+        errors.append(f'{tag}: reason must not be blank')
+    return errors
+
+
 def check_timeline(tl):
-    err, warn = [], []
-    fps = tl.get("fps", 30)
+    err, warn = check_shape(tl), []
+    if err:
+        return err, warn
+    fps = tl["fps"]
     tol = 1.0 / fps + 1e-6
     dur = tl.get("duration")
     shots = tl.get("shots", [])
@@ -46,11 +68,22 @@ def check_timeline(tl):
             err.append(f"{a['id']}->{b['id']}: gap/overlap {b['t0'] - a['t1']:+.3f}s (shots must be edge to edge)")
     if abs(shots[-1]["t1"] - dur) > tol:
         err.append(f"last shot ends {shots[-1]['t1']} != duration {dur}")
-    geo = {g["scene"]: g for g in tl.get("geography", [])}
+    ids = [shot['id'] for shot in shots]
+    if len(set(ids)) != len(ids):
+        err.append('shot ids must be unique')
+    geo = {}
+    for g in tl.get('geography', []):
+        if g['scene'] in geo:
+            err.append('geography scene ids must be unique')
+        if g['line'][:2] == g['line'][2:]:
+            err.append('geography line must have two distinct endpoints')
+        geo[g['scene']] = g
     moving = shallow = dz = 0
     prev = None
     for s in shots:
         sid = s.get("id", "?")
+        if s['t1'] > dur + tol:
+            err.append(f'{sid}: shot extends beyond the video duration')
         for k in ("id", "t0", "t1", "type"):
             if k not in s:
                 err.append(f"{sid}: missing '{k}'")
@@ -58,6 +91,9 @@ def check_timeline(tl):
             err.append(f"{sid}: t1 must be > t0")
         holds = [s["hold_for_text"]] if s.get("hold_for_text") and not isinstance(s["hold_for_text"][0], list) \
             else (s.get("hold_for_text") or [])
+        for h in holds:
+            if h[1] <= h[0] or h[0] < s['t0'] - tol or h[1] > s['t1'] + tol:
+                err.append(f'{sid}: hold_for_text must be ordered and inside the shot')
         cam = s.get("camera", [])
         if any(e.get("move", "static") != "static" for e in cam):
             moving += 1
@@ -66,18 +102,14 @@ def check_timeline(tl):
             tag = f"{sid} camera {mv}"
             if mv not in MOVES:
                 err.append(f"{tag}: unknown move (use one of the documented names)")
+            err.extend(check_event_time(e, s, tag, tol, required=mv != 'static'))
             if mv == "static":
                 continue
             if e.get("motivation") not in MOTIVATIONS:
                 err.append(f"{tag}: motivation must be one of {sorted(MOTIVATIONS)}")
             if not e.get("reason"):
                 err.append(f"{tag}: missing 'reason'")
-            if "t0" not in e or "t1" not in e:
-                if "trigger" not in e:
-                    err.append(f"{tag}: needs t0/t1 or a trigger")
-            else:
-                if e["t0"] < s["t0"] - tol or e["t1"] > s["t1"] + tol:
-                    err.append(f"{tag}: event outside the shot")
+            if "t0" in e and "t1" in e:
                 for h in holds:
                     if e["t0"] < h[1] - tol and e["t1"] > h[0] + tol:
                         err.append(f"{tag}: camera moves during hold_for_text {h} (camera must hold while text is read)")
@@ -102,8 +134,7 @@ def check_timeline(tl):
             for k in ("from", "to", "reason"):
                 if not f.get(k):
                     err.append(f"{tag}: missing '{k}'")
-            if "t0" not in f and "trigger" not in f:
-                err.append(f"{tag}: needs t0/t1 or a trigger")
+            err.extend(check_event_time(f, s, tag, tol))
             if adapter == "ai_video" and not f.get("fallback"):
                 warn.append(f"{tag}: rack focus is a hint in AI video - name a 'fallback' (two shots or comp blur)")
             if adapter == "edit_resolve" and not f.get("fallback"):
@@ -140,7 +171,8 @@ TECH_DIRS = ("camera", "focus", "composition", "lighting", "colour", "direction"
 def lint(root):
     err = []
     sk = os.path.join(root, "SKILL.md")
-    text = open(sk, encoding="utf-8").read()
+    with open(sk, encoding="utf-8") as stream:
+        text = stream.read()
     m = re.match(r"---\n(.*?)\n---\n", text, re.S)
     if not m:
         err.append("SKILL.md: missing frontmatter")
@@ -154,8 +186,15 @@ def lint(root):
             err.append("SKILL.md: description missing or longer than 1536 chars")
     if text.count("\n") >= 500:
         err.append("SKILL.md: 500 lines or more")
-    for md in [sk] + [os.path.join(dp, f) for dp, _, fs in os.walk(root) for f in fs if f.endswith(".md")]:
-        body = open(md, encoding="utf-8").read()
+    markdowns = []
+    for dp, dirs, fs in os.walk(root):
+        dirs[:] = [d for d in dirs if d not in {'.git', '.venv', 'venv', '__pycache__', 'node_modules'} and not os.path.islink(os.path.join(dp, d))]
+        markdowns.extend(os.path.join(dp, f) for f in fs if f.endswith('.md'))
+    for md in markdowns:
+        if os.path.islink(md):
+            err.append('Markdown symlinks are not followed'); continue
+        with open(md, encoding="utf-8") as stream:
+            body = stream.read()
         base = os.path.dirname(md)
         for ref in set(re.findall(r"`((?:core|camera|focus|composition|lighting|colour|direction|modes|adapters|workflows|templates|references|scripts)/[\w./-]+?\.(?:md|json|py))`", body)):
             if not os.path.exists(os.path.join(root, ref)):
@@ -171,9 +210,9 @@ def lint(root):
 
 
 def selftest():
-    good = {"duration": 6.0, "fps": 30, "mode": [], "adapter": "blender",
+    good = {"version": 1, "duration": 6.0, "fps": 30, "mode": [], "adapter": "blender",
             "geography": [{"scene": "k", "line": [0, 0, 1, 0], "camera_side": -1}],
-            "beats": [{"t": 3.0, "label": "reveal"}],
+            "beats": [{"t": 3.0, "kind": "reveal", "label": "reveal"}],
             "shots": [{"id": "S1", "t0": 0, "t1": 3, "type": "WS", "scene": "k", "camera_xy": [0.5, -2],
                        "camera": [{"move": "static"}]},
                       {"id": "S2", "t0": 3, "t1": 6, "type": "CU", "scene": "k", "camera_xy": [0.2, -1],
@@ -185,11 +224,11 @@ def selftest():
     assert e == [] and w == [], (e, w)
     bad = json.loads(json.dumps(good))
     bad["shots"][1]["t0"] = 3.5                                   # gap
-    bad["shots"][1]["camera"][0].update(motivation="COOL", reason="cinematic", t1=5.5)  # bad motivation, vague, into hold
+    bad["shots"][1]["camera"][0].update(motivation="FOLLOW", reason="cinematic", t1=5.5)  # vague reason and movement into hold
     bad["shots"][1]["camera_xy"] = [0.2, 1]                        # crosses the line
     e, _ = check_timeline(bad)
     joined = " | ".join(e)
-    for needle in ("gap/overlap", "motivation must be", "vague word", "hold_for_text", "crosses the line"):
+    for needle in ("gap/overlap", "vague word", "hold_for_text", "crosses the line"):
         assert needle in joined, (needle, e)
     twod = json.loads(json.dumps(good)); twod["adapter"] = "motion_graphics_2d"
     _, w = check_timeline(twod)
@@ -200,6 +239,10 @@ def selftest():
     ex = json.loads(json.dumps(good)); ex["mode"] = ["M06"]; ex["shots"][1]["camera"][0]["motivation"] = "EXPRESSIVE"
     e, w = check_timeline(ex)
     assert any("not allowed in educational" in x for x in e) and any("deliberately visible" in x for x in w), (e, w)
+    bad_choice = json.loads(json.dumps(good))
+    bad_choice['shots'][1]['camera'][0]['motivation'] = 'COOL'
+    e, _ = check_timeline(bad_choice)
+    assert e and any('documented choices' in x for x in e), e
     print("selftest ok")
 
 
@@ -213,7 +256,9 @@ def main(argv):
         e = lint(root)
         for x in e: print("ERROR", x)
         print(f"lint: {len(e)} errors"); return 1 if e else 0
-    tl = json.load(open(argv[2], encoding="utf-8"))
+    if len(argv) != 3:
+        print('Usage: python scripts/cdcheck.py timeline <timeline.json>'); return 2
+    tl = strict_load(argv[2])
     e, w = check_timeline(tl)
     for x in e: print("ERROR", x)
     for x in w: print("WARN ", x)
@@ -221,4 +266,9 @@ def main(argv):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv))
+    try:
+        sys.exit(main(sys.argv))
+    except (OSError, ValueError, TypeError, RecursionError) as exc:
+        # Do not dump input contents (which may be private) into terminal/CI logs.
+        print('ERROR input/configuration could not be validated:', type(exc).__name__)
+        sys.exit(2)

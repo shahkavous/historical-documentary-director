@@ -1,32 +1,60 @@
-# Skill local cache
-__pycache__/
-*.pyc
-*.pyo
+# Modified from the upstream starter; private production material must stay local.
+# Ignore rules are prevention, not a way to remove already-tracked/history data.
 .DS_Store
 Thumbs.db
-
-# User reference sheets are private unless explicitly opted-in
-# Uncomment to track them:
-# !uploads/
-
-# Generated timelines (keep examples only)
-timeline.json
-!examples/*/timeline.json
-!examples_upstream/*/timeline.json
-
-# Workspace chatter
-workspace/
-*_workspace.zip
-
-# Local Drive downloads and extracted snapshots (not published)
-.v18/
-google_drive/
-
-# Python venv
+__pycache__/
+*.py[cod]
+.pytest_cache/
 .venv/
 venv/
+.coverage
+htmlcov/
 
-# Editor
-.vscode/
-.idea/
-*.swp
+# Credentials and local configuration (never commit real values).
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.netrc
+.git-credentials
+credentials.json
+client_secret*.json
+
+# Private references, workspace exports and raw media.
+/uploads/*
+!/uploads/README.md
+visual-tests/
+Unselected files/
+backups/
+google_drive/
+.v18/
+*.zip
+*.7z
+*.tar
+*.gz
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.pdf
+*.docx
+*.pptx
+
+# Local renderer files: source film, extracted frames, outputs and filter text.
+_build_*/
+*_frames/
+*_contact*.jpg
+src.mp4
+src.*.mp4
+*.part
+*.filter
+*_drawtext.txt
+*_music*
+*_output*

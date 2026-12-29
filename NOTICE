@@ -1,0 +1,31 @@
+Historical Documentary Director
+
+This project incorporates and adapts cinematography-director by
+jayaprakash-pixel:
+https://github.com/jayaprakash-pixel/cinematography-director
+Recorded upstream revision: 0005e0ad8ebf43b19368f2fb1609578d5afb9598
+The upstream license is Apache License, Version 2.0; see LICENSE.
+
+Historical-documentary routing, production documentation, the v18 archive,
+repository presentation and subsequent hardening are downstream additions.
+The downstream maintainers are responsible for their modifications.
+See CHANGELOG.md, docs/workspace-maintenance.json and docs/QUALITY_REVIEW.md
+for modification scope. docs/upstream_README.md is a preserved historical
+snapshot; some of its original demo-media paths are intentionally absent.
+
+Tears of Steel example provenance:
+(CC) Blender Foundation | mango.blender.org
+https://mango.blender.org/sharing/
+Film material is identified by that project's sharing page as CC BY 3.0
+unless otherwise marked. No film or soundtrack binary is distributed here.
+Example plans describe adapted crops, cuts and captions; renderer output is
+silent. Verify the exact source asset and any separately marked exceptions
+before redistribution. See docs/COMPLIANCE.md for the rights boundary.
+
+Third-party quotations, research materials, image metadata and external
+resources retain their respective rights and notices. Attribution or a
+source link alone does not establish permission for the proposed reuse.
+
+This NOTICE is informational and does not change LICENSE or grant rights
+that the contributors do not hold. No endorsement by upstream authors,
+Blender Foundation or any named service is implied.
