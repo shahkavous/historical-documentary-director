@@ -1,6 +1,6 @@
 ---
 name: historical-documentary-director
-description: Turn Persian or English historical narration into a production-ready cinematic shot list - one self-contained English scene per sentence - with strict historical fidelity, cinematography-grade camera/ light/ blocking, and AI-ready prompts for Nano Banana, VEO, Runway, Kling, Luma, Blender or a real crew. Use for "historical narration to shot list", "حول روایت تاریخی به شات‌لیست", "پرامپت Nano Banana / VEO برای صحنه تاریخی", "DoP this history text", or any request to decide what the audience sees in a historical documentary still or video.
+description: Turn Persian or English historical narration into a production-ready cinematic shot list - one self-contained English scene per sentence - with strict historical fidelity, cinematography-grade camera/ light/ blocking, and AI-ready prompts for Nano Banana, VEO, Runway, Kling, Luma, Blender or a real crew. Use for "historical narration to shot list", "تبدیل روایت تاریخی به شات‌لیست", "پرامپت Nano Banana / VEO برای صحنه تاریخی", "DoP this history text", or any request to decide what the audience sees in a historical documentary still or video.
 ---
 
 # Historical Documentary Director — story before spectacle

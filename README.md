@@ -91,11 +91,11 @@ To update later: `git -C ~/.claude/skills/historical-documentary-director pull`.
 >
 > `در سال ۲۲۴ میلادی، اردشیر بابکان در نبرد هرمزدگان، اردوان چهارم را شکست داد.`
 
-Muse reads `SKILL.md` → loads only the referenced modules → returns the numbered `Sentence / Scene` list (narration language + English scenes).
+Claude reads `SKILL.md` → loads only the referenced modules → returns the numbered `Sentence / Scene` list (narration language + English scenes).
 
 ### 3 · Add references
 
-The `uploads/` folder ships empty (only a README) — drop your own sheets into it, or tell Muse their paths, and declare them once:
+The `uploads/` folder ships empty (only a README) — drop your own sheets into it, or tell Claude their paths, and declare them once:
 
 | File | Role in prompts |
 |---|---|
@@ -114,7 +114,7 @@ The `uploads/` folder ships empty (only a README) — drop your own sheets into 
 
 ## 🗣️ When to use
 
-Ask Muse to use this skill for:
+Ask Claude to use this skill for:
 
 - `historical narration to shot list` · `turn my Persian history text into scenes`
 - `prompt for Nano Banana / VEO / Runway / Kling / Luma` for a historical shot
